@@ -22433,7 +22433,7 @@
       "ar": "كتاب مواقيت الصلاة",
       "en": "Times of the Prayers",
       "first": 521,
-      "last": 588,
+      "last": 589,
       "hadith": [
         {
           "n": 521,
@@ -25233,6 +25233,45 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "Allah's Messenger (ﷺ) forbade the offering of two prayers: -1. after the morning prayer till the sunrises. -2. after the `Asr prayer till the sun sets",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 589,
+          "bab": {
+            "ar": "باب من لم يكره الصلاة إلا بعد العصر والفجر"
+          },
+          "isnad": "حَدَّثَنَا أَبُو النُّعْمَانِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَيُّوبَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ",
+          "matn": "أُصَلِّي كَمَا رَأَيْتُ أَصْحَابِي يُصَلُّونَ، لاَ أَنْهَى أَحَدًا يُصَلِّي بِلَيْلٍ وَلاَ نَهَارٍ مَا شَاءَ، غَيْرَ أَنْ لاَ تَحَرَّوْا طُلُوعَ الشَّمْسِ وَلاَ غُرُوبَهَا.",
+          "gharib": [
+            {
+              "word": "تَحَرَّوْا",
+              "meaning": "تقصِدوا. ذكر ابن حجر أن أصله تتحرّوا.",
+              "source": "فتح الباري ٢/٦٣."
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب مواقيت الصلاة، حديث رقم ٥٨٩",
+            "en": "Sahih al-Bukhari, Times of the Prayers, hadith 589"
+          },
+          "en": {
+            "narrator": "Ibn `Umar",
+            "text": "I pray as I saw my companions praying. I do not forbid praying at any time during the day or night except at sunset and sunrise",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
