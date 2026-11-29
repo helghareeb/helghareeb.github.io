@@ -12,6 +12,8 @@ interface Props {
 
 const { lang, book, h, full = false } = Astro.props;
 const t = hadithLabels[lang];
+const group = h.audio.group;
+const groupRange = group?.length ? `${num(lang, group[0])}–${num(lang, group[group.length - 1])}` : null;
 const mail = `mailto:helghareeb@gmail.com?subject=${encodeURIComponent(`${book.ar} ${h.n}`)}`;
 ---
 
@@ -47,8 +49,13 @@ const mail = `mailto:helghareeb@gmail.com?subject=${encodeURIComponent(`${book.a
           <a class="hadith-audio__external" href={`https://drive.google.com/file/d/${h.audio.player ?? h.audio.id}/view`} target="_blank" rel="noopener noreferrer">{lang === 'ar' ? 'فتح في Drive ↗' : 'Open in Drive ↗'}</a>
         </div>
         {h.audio.reader[lang] && <span class="content-card__meta hadith-audio__reader">{t.reader}: {h.audio.reader[lang]}</span>}
+        {groupRange && <p class="content-card__meta" data-audio-group>{lang === 'ar' ? `يشمل الحديثين ${groupRange}` : `Includes hadiths ${groupRange}`}</p>}
         <div class="hadith-audio__frame" id={`audio-${book.id}-${h.n}`} hidden></div>
       </div>
+    ) : h.audio.groupRef ? (
+      <p class="content-card__meta"><a data-audio-group-ref href={hadithPath(lang, book.id, h.audio.groupRef)}>
+        {lang === 'ar' ? `الصوت مع الحديث ${num(lang, h.audio.groupRef)}` : `Audio with hadith ${num(lang, h.audio.groupRef)}`}
+      </a></p>
     ) : (
       <p class="content-card__meta">{h.audio.reader[lang] ? `${t.reader}: ${h.audio.reader[lang]} — ` : ''}{t.audioSoon}</p>
     )}

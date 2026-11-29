@@ -22,7 +22,7 @@ export type Hadith = {
   grade: Record<Lang, string>;
   takhrij: Record<Lang, string>;
   en: { narrator: string; text: string; source: string };
-  audio: { reader: Record<Lang, string>; id: string | null; player?: string | null };
+  audio: { reader: Record<Lang, string>; id: string | null; player?: string | null; group?: number[]; groupRef?: number };
   video: { id: string; shorts?: string; whatsapp?: string } | null;
   sharh: { ar: string; source?: string } | null;
   fawaid: { ar: string }[];

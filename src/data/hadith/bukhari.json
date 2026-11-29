@@ -11485,7 +11485,7 @@
             "ar": ""
           },
           "isnad": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ،",
-          "matn": "قَالَتْ كَانَ رَسُولُ اللَّهِ ﷺ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ غَسَلَ يَدَيْهِ، وَتَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ثُمَّ اغْتَسَلَ، ثُمَّ يُخَلِّلُ بِيَدِهِ شَعَرَهُ، حَتَّى إِذَا ظَنَّ أَنْ قَدْ أَرْوَى بَشَرَتَهُ، أَفَاضَ عَلَيْهِ الْمَاءَ ثَلاَثَ مَرَّاتٍ، ثُمَّ غَسَلَ سَائِرَ جَسَدِهِ. وَقَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللَّهِ، ﷺ مِنْ إِنَاءٍ وَاحِدٍ نَغْرِفُ مِنْهُ جَمِيعًا.",
+          "matn": "قَالَتْ كَانَ رَسُولُ اللَّهِ ﷺ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ غَسَلَ يَدَيْهِ، وَتَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ثُمَّ اغْتَسَلَ، ثُمَّ يُخَلِّلُ بِيَدِهِ شَعَرَهُ، حَتَّى إِذَا ظَنَّ أَنْ قَدْ أَرْوَى بَشَرَتَهُ، أَفَاضَ عَلَيْهِ الْمَاءَ ثَلاَثَ مَرَّاتٍ، ثُمَّ غَسَلَ سَائِرَ جَسَدِهِ.",
           "gharib": [
             {
               "word": "يُخَلِّلُ",
@@ -11518,7 +11518,7 @@
           },
           "en": {
             "narrator": "Hisham bin `Urwa",
-            "text": "(on the authority of his father) `Aisha said, \"Whenever Allah's Messenger (ﷺ) took the bath of Janaba, he cleaned his hands and performed ablution like that for prayer and then took a bath and rubbed his hair, till he felt that the whole skin of the head had become wet, then he would pour water thrice and wash the rest of the body.\" `Aisha further said, \"I and Allah's Messenger (ﷺ) used to take a bath from a single water container, from which we took water simultaneously",
+            "text": "(on the authority of his father) `Aisha said, \"Whenever Allah's Messenger (ﷺ) took the bath of Janaba, he cleaned his hands and performed ablution like that for prayer and then took a bath and rubbed his hair, till he felt that the whole skin of the head had become wet, then he would pour water thrice and wash the rest of the body.\"",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
@@ -11526,8 +11526,12 @@
               "ar": "د. يوسف بن نوح أحمد",
               "en": "Dr. Yusuf bin Nuh Ahmad"
             },
-            "id": null,
-            "player": null
+            "id": "1xRbU_9kd_cGPBXFxAsFskQaDGKUI-kzy",
+            "player": null,
+            "group": [
+              272,
+              273
+            ]
           },
           "video": null,
           "sharh": null,
@@ -11538,30 +11542,9 @@
           "bab": {
             "ar": ""
           },
-          "isnad": "حَدَّثَنَا عَبْدَانُ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ،",
-          "matn": "قَالَتْ كَانَ رَسُولُ اللَّهِ ﷺ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ غَسَلَ يَدَيْهِ، وَتَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ثُمَّ اغْتَسَلَ، ثُمَّ يُخَلِّلُ بِيَدِهِ شَعَرَهُ، حَتَّى إِذَا ظَنَّ أَنْ قَدْ أَرْوَى بَشَرَتَهُ، أَفَاضَ عَلَيْهِ الْمَاءَ ثَلاَثَ مَرَّاتٍ، ثُمَّ غَسَلَ سَائِرَ جَسَدِهِ. وَقَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللَّهِ، ﷺ مِنْ إِنَاءٍ وَاحِدٍ نَغْرِفُ مِنْهُ جَمِيعًا.",
-          "gharib": [
-            {
-              "word": "يُخَلِّلُ",
-              "meaning": "يدخل أصابعه المبتلة بين الشعر لإيصال الماء إلى أصوله والبشرة.",
-              "source": "ابن حجر، فتح الباري، ط السلفية، ١/٣٦٠، ٣٨٢."
-            },
-            {
-              "word": "أَرْوَى",
-              "meaning": "جعله ريانًا بوصول الماء إليه.",
-              "source": "ابن حجر، فتح الباري، ط السلفية، ١/٣٨٢."
-            },
-            {
-              "word": "بَشَرَتَهُ",
-              "meaning": "الجلد الذي تحت الشعر هنا.",
-              "source": "ابن حجر، فتح الباري، ط السلفية، ١/٣٨٢."
-            },
-            {
-              "word": "سَائِرَ",
-              "meaning": "بقية؛ وذكر الشارح احتمال إرادة الجميع جمعًا بين الروايات.",
-              "source": "ابن حجر، فتح الباري، ط السلفية، ١/٣٨٢."
-            }
-          ],
+          "isnad": "",
+          "matn": "وَقَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللَّهِ، ﷺ مِنْ إِنَاءٍ وَاحِدٍ نَغْرِفُ مِنْهُ جَمِيعًا.",
+          "gharib": [],
           "grade": {
             "ar": "صحيح",
             "en": "Sahih"
@@ -11571,8 +11554,8 @@
             "en": "Sahih al-Bukhari, Bathing (Ghusl), hadith 273"
           },
           "en": {
-            "narrator": "Hisham bin `Urwa",
-            "text": "(on the authority of his father) `Aisha said, \"Whenever Allah's Messenger (ﷺ) took the bath of Janaba, he cleaned his hands and performed ablution like that for prayer and then took a bath and rubbed his hair, till he felt that the whole skin of the head had become wet, then he would pour water thrice and wash the rest of the body.\" `Aisha further said, \"I and Allah's Messenger (ﷺ) used to take a bath from a single water container, from which we took water simultaneously",
+            "narrator": "",
+            "text": "Aisha further said, \"I and Allah's Messenger (ﷺ) used to take a bath from a single water container, from which we took water simultaneously\"",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
@@ -11581,7 +11564,8 @@
               "en": "Dr. Yusuf bin Nuh Ahmad"
             },
             "id": null,
-            "player": null
+            "player": null,
+            "groupRef": 272
           },
           "video": null,
           "sharh": null,
