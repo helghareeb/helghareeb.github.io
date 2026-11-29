@@ -28,7 +28,7 @@ const latestArticles = articles.slice(0, 6);
 const books = (await getCollection('books')).filter(
   (entry) =>
     entry.data.lang === 'ar' &&
-    (entry.data.externalUrl?.includes('alukah.net') || entry.slug === 'muslim-not-humiliated-book-ar'),
+    entry.data.externalUrl?.includes('alukah.net'),
 );
 
 const seoTitle = buildSeoTitle('مقالات الألوكة', {
