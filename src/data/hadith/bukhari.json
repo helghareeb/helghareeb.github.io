@@ -22433,7 +22433,7 @@
       "ar": "كتاب مواقيت الصلاة",
       "en": "Times of the Prayers",
       "first": 521,
-      "last": 589,
+      "last": 590,
       "hadith": [
         {
           "n": 521,
@@ -25272,6 +25272,45 @@
           "en": {
             "narrator": "Ibn `Umar",
             "text": "I pray as I saw my companions praying. I do not forbid praying at any time during the day or night except at sunset and sunrise",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 590,
+          "bab": {
+            "ar": "باب ما يصلى بعد العصر من الفوائت ونحوها"
+          },
+          "isnad": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ أَيْمَنَ، قَالَ حَدَّثَنِي أَبِي أَنَّهُ، سَمِعَ عَائِشَةَ، قَالَتْ",
+          "matn": "وَالَّذِي ذَهَبَ بِهِ مَا تَرَكَهُمَا حَتَّى لَقِيَ اللَّهَ، وَمَا لَقِيَ اللَّهَ تَعَالَى حَتَّى ثَقُلَ عَنِ الصَّلاَةِ، وَكَانَ يُصَلِّي كَثِيرًا مِنْ صَلاَتِهِ قَاعِدًا ـ تَعْنِي الرَّكْعَتَيْنِ بَعْدَ الْعَصْرِ ـ وَكَانَ النَّبِيُّ ﷺ يُصَلِّيهِمَا، وَلاَ يُصَلِّيهِمَا فِي الْمَسْجِدِ مَخَافَةَ أَنْ يُثَقِّلَ عَلَى أُمَّتِهِ، وَكَانَ يُحِبُّ مَا يُخَفَّفُ عَنْهُمْ.",
+          "gharib": [
+            {
+              "word": "وَالَّذِي ذَهَبَ بِهِ",
+              "meaning": "قسمٌ بالله الذي قبض روح النبي ﷺ. وذكر ابن حجر في بعض طرق الخبر لفظ «ذهب بنفسه»، والمراد نفس رسول الله ﷺ.",
+              "source": "فتح الباري ٢/٦٥."
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب مواقيت الصلاة، حديث رقم ٥٩٠",
+            "en": "Sahih al-Bukhari, Times of the Prayers, hadith 590"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "By Allah, Who took away the Prophet. The Prophet (ﷺ) never missed them (two rak`at) after the `Asr prayer till he met Allah and he did not meet Allah till it became heavy for him to pray while standing so he used to offer most of the prayers while sitting. (She meant the two rak`at after `Asr) He used to pray them in the house and never prayed them in the mosque lest it might be hard for his followers and he loved what was easy for them",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
