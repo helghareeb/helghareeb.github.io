@@ -16,10 +16,11 @@ const books = (await getCollection('books'))
 
 // Books are grouped by subject; slides stay in their own group at the end.
 const SLIDES = 'شرائح عرض';
-const groupOrder = ['العقيدة والدعوة', 'القرآن وعلومه', 'أصول الفقه', 'التربية والأدب', 'نظم المعلومات والحوسبة', SLIDES];
+const groupOrder = ['العقيدة والدعوة', 'القرآن وعلومه', 'الحديث وعلومه', 'أصول الفقه', 'التربية والأدب', 'نظم المعلومات والحوسبة', SLIDES];
 const groupId: Record<string, string> = {
   'العقيدة والدعوة': 'creed',
   'القرآن وعلومه': 'quran',
+  'الحديث وعلومه': 'hadith',
   'أصول الفقه': 'usul',
   'التربية والأدب': 'education',
   'نظم المعلومات والحوسبة': 'computing',
@@ -61,7 +62,7 @@ const seoDescription = buildSeoDescription(
       <p class="hero__eyebrow">الكتب</p>
       <h1 class="hero__title">الكتب والمؤلفات</h1>
       <p class="hero__lead">
-        مؤلفات في العقيدة وعلوم القرآن وأصول الفقه، وفي التربية والقصة الاجتماعية، وتفريغات منقحة
+        مؤلفات في العقيدة وعلوم القرآن والحديث وأصول الفقه، وفي التربية والقصة الاجتماعية، وتفريغات منقحة
         لشروح أهل العلم، وكتب أكاديمية في نظم المعلومات، مرتبة حسب الموضوع.
       </p>
     </section>
