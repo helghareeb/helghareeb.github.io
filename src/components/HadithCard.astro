@@ -49,7 +49,7 @@ const mail = `mailto:helghareeb@gmail.com?subject=${encodeURIComponent(`${book.a
           <a class="hadith-audio__external" href={`https://drive.google.com/file/d/${h.audio.player ?? h.audio.id}/view`} target="_blank" rel="noopener noreferrer">{lang === 'ar' ? 'فتح في Drive ↗' : 'Open in Drive ↗'}</a>
         </div>
         {h.audio.reader[lang] && <span class="content-card__meta hadith-audio__reader">{t.reader}: {h.audio.reader[lang]}</span>}
-        {groupRange && <p class="content-card__meta" data-audio-group>{lang === 'ar' ? `يشمل الحديثين ${groupRange}` : `Includes hadiths ${groupRange}`}</p>}
+        {groupRange && <p class="content-card__meta" data-audio-group>{lang === 'ar' ? `يشمل ${group?.length === 2 ? 'الحديثين' : 'الأحاديث'} ${groupRange}` : `Includes hadiths ${groupRange}`}</p>}
         <div class="hadith-audio__frame" id={`audio-${book.id}-${h.n}`} hidden></div>
       </div>
     ) : h.audio.groupRef ? (
