@@ -22433,7 +22433,7 @@
       "ar": "كتاب مواقيت الصلاة",
       "en": "Times of the Prayers",
       "first": 521,
-      "last": 590,
+      "last": 591,
       "hadith": [
         {
           "n": 521,
@@ -25311,6 +25311,50 @@
           "en": {
             "narrator": "`Aisha",
             "text": "By Allah, Who took away the Prophet. The Prophet (ﷺ) never missed them (two rak`at) after the `Asr prayer till he met Allah and he did not meet Allah till it became heavy for him to pray while standing so he used to offer most of the prayers while sitting. (She meant the two rak`at after `Asr) He used to pray them in the house and never prayed them in the mosque lest it might be hard for his followers and he loved what was easy for them",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 591,
+          "bab": {
+            "ar": "باب ما يصلى بعد العصر من الفوائت ونحوها"
+          },
+          "isnad": "حَدَّثَنَا مُسَدَّدٌ، قَالَ حَدَّثَنَا يَحْيَى، قَالَ حَدَّثَنَا هِشَامٌ، قَالَ أَخْبَرَنِي أَبِي قَالَتْ، عَائِشَةُ",
+          "matn": "ابْنَ أُخْتِي مَا تَرَكَ النَّبِيُّ ﷺ السَّجْدَتَيْنِ بَعْدَ الْعَصْرِ عِنْدِي قَطُّ.",
+          "gharib": [
+            {
+              "word": "ابْنَ أُخْتِي",
+              "meaning": "نداءٌ حُذف حرفه، أي يا ابن أختي. وذكر ابن حجر أن الإسماعيلي أثبت حرف النداء في روايته.",
+              "source": "فتح الباري ٢/٦٥."
+            },
+            {
+              "word": "السَّجْدَتَيْنِ",
+              "meaning": "الركعتان بعد العصر، كما يتضح من الروايات التي جمعها البخاري في الباب.",
+              "source": "فتح الباري ٢/٦٤."
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب مواقيت الصلاة، حديث رقم ٥٩١",
+            "en": "Sahih al-Bukhari, Times of the Prayers, hadith 591"
+          },
+          "en": {
+            "narrator": "Hisham's father",
+            "text": "`Aisha (addressing me) said, \"O son of my sister! The Prophet (ﷺ) never missed two prostrations (i.e. rak`at) after the `Asr prayer in my house",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
