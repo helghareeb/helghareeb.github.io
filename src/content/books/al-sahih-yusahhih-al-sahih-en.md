@@ -10,7 +10,7 @@ category: "Islamic Studies"
 externalUrl: "https://www.alukah.net/library/0/186322/"
 ---
 
-**[Read it on this page](#read-the-book)** · **[Download PDF](/books/al-sahih-yusahhih-al-sahih/al-sahih-yusahhih-al-sahih.pdf)** · [On the Alukah library](https://www.alukah.net/library/0/186322/)
+**[Read it on this page](#read-the-book)** · **[Download PDF](https://www.alukah.net/books/files/book_18010/bookfile/rightandright.pdf)** · [On the Alukah library](https://www.alukah.net/library/0/186322/)
 
 - **Arabic title:** *al-Sahih Yusahhih al-Sahih: Qa‘idah fi Naqd Alfaz “Sahih al-Bukhari” bi-Thamaniyat Amthilah min “al-Tawdih lil-Awham al-Waqi‘a fi al-Sahih”*.
 - **Field:** hadith sciences — criticism of hadith texts and the variant transmissions of *Sahih al-Bukhari*.
@@ -50,12 +50,12 @@ This book presents a principle that brings together a group of those places: a w
 
 ## Read the book
 
-<div class="book-embed"><iframe src="/books/al-sahih-yusahhih-al-sahih/al-sahih-yusahhih-al-sahih.pdf#view=FitH" title="The Sahih Corrects the Sahih (Arabic)" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+<div class="book-embed"><iframe src="https://www.alukah.net/books/files/book_18010/bookfile/rightandright.pdf#view=FitH" title="The Sahih Corrects the Sahih (Arabic)" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
 
-[Open the book in a new window](/books/al-sahih-yusahhih-al-sahih/al-sahih-yusahhih-al-sahih.pdf) · [Download PDF](/books/al-sahih-yusahhih-al-sahih/al-sahih-yusahhih-al-sahih.pdf) — if the book does not appear inside the page on a phone, open it from this link.
+[Open the book in a new window](https://www.alukah.net/books/files/book_18010/bookfile/rightandright.pdf) · [Download PDF](https://www.alukah.net/books/files/book_18010/bookfile/rightandright.pdf) — if the book does not appear inside the page on a phone, open it from this link.
 
 ## Connection with the edition of al-Tawdih
 
 The book’s examples are drawn from *al-Tawdih lil-Awham al-Waqi‘a fi al-Sahih* by Abu Dharr Sibt Ibn al-‘Ajami, which the author edited and which was printed for the first time: [the critical edition](/en/critical-editions/al-tawdih-lil-awham/) · [introduction to the book](/en/articles/al-tawdih-lil-awham-al-waqia-fi-al-sahih-by-sibt-ibn-al-ajami/).
 
-The book was published in the [Alukah Network library](https://www.alukah.net/library/0/186322/) on 28 November 2026 (1448 AH); the copy shown here is the Alukah file itself.
+The book was published in the [Alukah Network library](https://www.alukah.net/library/0/186322/) on 28 November 2026 (1448 AH); the copy shown here is the Alukah file itself, displayed directly from Alukah.

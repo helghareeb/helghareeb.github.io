@@ -10,7 +10,7 @@ category: "الحديث وعلومه"
 externalUrl: "https://www.alukah.net/library/0/186322/"
 ---
 
-**[اقرأه في الصفحة](#اقرأ-الكتاب)** · **[تحميل PDF](/books/al-sahih-yusahhih-al-sahih/al-sahih-yusahhih-al-sahih.pdf)** · [صفحته في مكتبة الألوكة](https://www.alukah.net/library/0/186322/)
+**[اقرأه في الصفحة](#اقرأ-الكتاب)** · **[تحميل PDF](https://www.alukah.net/books/files/book_18010/bookfile/rightandright.pdf)** · [صفحته في مكتبة الألوكة](https://www.alukah.net/library/0/186322/)
 
 - **العنوان الفرعي:** قاعدةٌ في نقدِ ألفاظِ «صحيح البخاري»، بثمانيةِ أمثلةٍ من «التوضيح للأوهام الواقعة في الصحيح».
 - **مجال الكتاب:** علوم الحديث — نقد المتون واختلاف روايات «صحيح البخاري».
@@ -50,12 +50,12 @@ externalUrl: "https://www.alukah.net/library/0/186322/"
 
 ## اقرأ الكتاب
 
-<div class="book-embed"><iframe src="/books/al-sahih-yusahhih-al-sahih/al-sahih-yusahhih-al-sahih.pdf#view=FitH" title="الصحيح يصحح الصحيح" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
+<div class="book-embed"><iframe src="https://www.alukah.net/books/files/book_18010/bookfile/rightandright.pdf#view=FitH" title="الصحيح يصحح الصحيح" loading="lazy" allow="fullscreen" allowfullscreen></iframe></div>
 
-[فتح الكتاب في نافذة مستقلة](/books/al-sahih-yusahhih-al-sahih/al-sahih-yusahhih-al-sahih.pdf) · [تحميل PDF](/books/al-sahih-yusahhih-al-sahih/al-sahih-yusahhih-al-sahih.pdf) — إن لم يظهر الكتاب داخل الصفحة على الهاتف فافتحه من هذا الرابط.
+[فتح الكتاب في نافذة مستقلة](https://www.alukah.net/books/files/book_18010/bookfile/rightandright.pdf) · [تحميل PDF](https://www.alukah.net/books/files/book_18010/bookfile/rightandright.pdf) — إن لم يظهر الكتاب داخل الصفحة على الهاتف فافتحه من هذا الرابط.
 
 ## صلته بتحقيق «التوضيح»
 
 أمثلة الكتاب مأخوذة من «التوضيح للأوهام الواقعة في الصحيح» لأبي ذرٍّ سبط ابن العجمي، الذي حقّقه المؤلف وطُبع لأول مرة: [صفحة التحقيق](/ar/editions/al-tawdih-lil-awham/) · [مقال التعريف بالكتاب](/ar/articles/التوضيح-للاوهام-الواقعه-في-الصحيح-لسبط-ابن-العجمي-كتاب-في-خدمه-صحيح-البخاري-يطبع-لاول-مره/).
 
-الكتاب منشور في [مكتبة شبكة الألوكة](https://www.alukah.net/library/0/186322/) في 28 نوفمبر 2026م (1448هـ)، والنسخة المعروضة هنا هي نسخة الألوكة نفسها.
+الكتاب منشور في [مكتبة شبكة الألوكة](https://www.alukah.net/library/0/186322/) في 28 نوفمبر 2026م (1448هـ)، والنسخة المعروضة هنا هي ملف الألوكة نفسه، يُعرض من موقعها مباشرة.
