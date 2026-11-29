@@ -22433,7 +22433,7 @@
       "ar": "كتاب مواقيت الصلاة",
       "en": "Times of the Prayers",
       "first": 521,
-      "last": 591,
+      "last": 592,
       "hadith": [
         {
           "n": 521,
@@ -25355,6 +25355,45 @@
           "en": {
             "narrator": "Hisham's father",
             "text": "`Aisha (addressing me) said, \"O son of my sister! The Prophet (ﷺ) never missed two prostrations (i.e. rak`at) after the `Asr prayer in my house",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 592,
+          "bab": {
+            "ar": "باب ما يصلى بعد العصر من الفوائت ونحوها"
+          },
+          "isnad": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ حَدَّثَنَا عَبْدُ الْوَاحِدِ، قَالَ حَدَّثَنَا الشَّيْبَانِيُّ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ الأَسْوَدِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ",
+          "matn": "رَكْعَتَانِ لَمْ يَكُنْ رَسُولُ اللَّهِ ﷺ يَدَعُهُمَا سِرًّا وَلاَ عَلاَنِيَةً رَكْعَتَانِ قَبْلَ صَلاَةِ الصُّبْحِ، وَرَكْعَتَانِ بَعْدَ الْعَصْرِ.",
+          "gharib": [
+            {
+              "word": "يَدَعُهُمَا",
+              "meaning": "يتركهما. وذكر ابن حجر أن النسائي روى هذا الموضع مع تقييد وقوعهما في البيت.",
+              "source": "فتح الباري ٢/٦٥."
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب مواقيت الصلاة، حديث رقم ٥٩٢",
+            "en": "Sahih al-Bukhari, Times of the Prayers, hadith 592"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "Allah's Messenger (ﷺ) never missed two rak`at before the Fajr prayer and after the `Asr prayer openly and secretly",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
