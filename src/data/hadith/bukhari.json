@@ -25823,6 +25823,59 @@
           "fawaid": []
         }
       ]
+    },
+    {
+      "slug": "al-adhan",
+      "ar": "كتاب الأذان",
+      "en": "Call to Prayers",
+      "first": 603,
+      "last": 603,
+      "hadith": [
+        {
+          "n": 603,
+          "bab": {
+            "ar": "باب بدء الأذان"
+          },
+          "isnad": "حَدَّثَنَا عِمْرَانُ بْنُ مَيْسَرَةَ، حَدَّثَنَا عَبْدُ الْوَارِثِ، حَدَّثَنَا خَالِدٌ الْحَذَّاءُ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَنَسٍ، قَالَ",
+          "matn": "ذَكَرُوا النَّارَ وَالنَّاقُوسَ، فَذَكَرُوا الْيَهُودَ وَالنَّصَارَى، فَأُمِرَ بِلاَلٌ أَنْ يَشْفَعَ الأَذَانَ وَأَنْ يُوتِرَ الإِقَامَةَ.",
+          "gharib": [
+            {
+              "word": "يَشْفَعَ الأَذَانَ",
+              "meaning": "يأتي بألفاظه شفعًا. فصل ابن حجر في شرح الطريق الآتي ما يخرج من عموم التثنية.",
+              "source": "ابن حجر، فتح الباري، ط. دار المعرفة، ٢/٦٢، ٦٤–٦٥، ٦٧"
+            },
+            {
+              "word": "يُوتِرَ الإِقَامَةَ",
+              "meaning": "يأتي بألفاظ الإقامة فرادى في الجملة. وتأتي في الطريق الآخر زيادة استثناء لفظ الإقامة.",
+              "source": "ابن حجر، فتح الباري، ط. دار المعرفة، ٢/٦٢، ٦٤–٦٥، ٦٧"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٠٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 603"
+          },
+          "en": {
+            "narrator": "Anas",
+            "text": "The people mentioned the fire and the bell (they suggested those as signals to indicate the starting of prayers), and by that they mentioned the Jews and the Christians. Then Bilal was ordered to pronounce Adhan for the prayer by saying its wordings twice, and for the Iqama (the call for the actual standing for the prayers in rows) by saying its wordings once. (Iqama is pronounced when the people are ready for the prayer)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        }
+      ]
     }
   ]
 }

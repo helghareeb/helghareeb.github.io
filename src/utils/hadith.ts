@@ -29,13 +29,13 @@ export type Hadith = {
   notesStatus?: 'review' | 'approved';
   projectTranslation?: ProjectTranslation;
   quran?: QuranQuote[];
-  chapterQuran?: QuranCitation;
+  chapterQuran?: QuranCitation | QuranCitation[];
   glossQuran?: QuranCitation;
 };
 export type Kitab = { slug: string; ar: string; en: string; first: number; last: number; hadith: Hadith[] };
 export type Book = { book: { id: string; ar: string; en: string }; kutub: Kitab[] };
 
-type Notes = Record<string, { status: 'review' | 'approved'; sharh?: string; source?: string; fawaid?: string[]; quran?: QuranQuote[]; chapterQuran?: QuranCitation; glossQuran?: QuranCitation; projectTranslation?: ProjectTranslation } | string>;
+type Notes = Record<string, { status: 'review' | 'approved'; sharh?: string; source?: string; fawaid?: string[]; quran?: QuranQuote[]; chapterQuran?: QuranCitation | QuranCitation[]; glossQuran?: QuranCitation; projectTranslation?: ProjectTranslation } | string>;
 
 /** Merge the hand-written commentary and benefits (src/data/hadith/notes/<book>.json) into the records. */
 function withNotes(book: Book, notes: Notes): Book {
