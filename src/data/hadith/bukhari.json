@@ -22433,7 +22433,7 @@
       "ar": "كتاب مواقيت الصلاة",
       "en": "Times of the Prayers",
       "first": 521,
-      "last": 596,
+      "last": 597,
       "hadith": [
         {
           "n": 521,
@@ -25549,6 +25549,45 @@
           "en": {
             "narrator": "Jabir bin `Abdullah",
             "text": "On the day of Al-Khandaq (the battle of trench.) `Umar bin Al-Khattab came cursing the disbelievers of Quraish after the sun had set and said, \"O Allah's Messenger (ﷺ) I could not offer the `Asr prayer till the sun had set.\" The Prophet (ﷺ) said, \"By Allah! I, too, have not prayed.\" So we turned towards Buthan, and the Prophet (ﷺ) performed ablution and we too performed ablution and offered the `Asr prayer after the sun had set, and then he offered the Maghrib prayer",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 597,
+          "bab": {
+            "ar": "باب من نسي صلاة فليصل إذا ذكرها، ولا يعيد إلا تلك الصلاة"
+          },
+          "isnad": "حَدَّثَنَا أَبُو نُعَيْمٍ، وَمُوسَى بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ ﷺ قَالَ",
+          "matn": "مَنْ نَسِيَ صَلاَةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لاَ كَفَّارَةَ لَهَا إِلاَّ ذَلِكَ. {وَأَقِمِ الصَّلاَةَ لِذِكْرِي} قَالَ مُوسَى قَالَ هَمَّامٌ سَمِعْتُهُ يَقُولُ بَعْدُ «وَأَقِمِ الصَّلَاةَ لِلذِّكْرَى». وَقَالَ حَبَّانُ حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا قَتَادَةُ، حَدَّثَنَا أَنَسٌ، عَنِ النَّبِيِّ ﷺ نَحْوَهُ.",
+          "gharib": [
+            {
+              "word": "لاَ كَفَّارَةَ لَهَا إِلاَّ ذَلِكَ",
+              "meaning": "المقصود أداء الصلاة المنسيّة عند تذكّرها.",
+              "source": "ابن حجر، فتح الباري، السلفية ٢/٧٠، ودار المعرفة ٢/٥٨–٥٩."
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب مواقيت الصلاة، حديث رقم ٥٩٧",
+            "en": "Sahih al-Bukhari, Times of the Prayers, hadith 597"
+          },
+          "en": {
+            "narrator": "Anas",
+            "text": "The Prophet (ﷺ) said, \"If anyone forgets a prayer he should pray that prayer when he remembers it. There is no expiation except to pray the same.\" Then he recited: \"Establish prayer for My (i.e. Allah's) remembrance",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

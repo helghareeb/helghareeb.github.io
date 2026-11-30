@@ -6203,5 +6203,27 @@
       "نقل ابن حجر عن الزين بن المنير أن الترجمة تشعر بقرب قضاء العصر من خروج وقتها.",
       "ذكر ابن حجر أن هذا التقرير من رواية جابر رضي الله عنه، وبيّن وجه الاختلاف في بعض طرقه."
     ]
+  },
+  "597": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، السلفية ٢/٧٠، ودار المعرفة ٢/٥٨–٥٩.",
+    "sharh": "يروي أنس رضي الله عنه الأمر بأداء الصلاة المنسيّة عند تذكّرها. وذكر البخاري في ترجمة الباب أثر إبراهيم النخعي. وفي متابعة موسى عند الدارَين «لِلذِّكْرَى»، وقد كرّر المرجع الرقمي «لِذِكْرِي» في الموضعين. وذكر ابن حجر اختلاف الروايات في نسبة الاستشهاد بالآية.",
+    "fawaid": [
+      "يؤدي الناسي الصلاة عند تذكّرها.",
+      "بيّن ابن حجر أن متابعة حَبّان تصرّح بسماع قتادة من أنس."
+    ],
+    "quran": [
+      {
+        "original": "{وَأَقِمِ الصَّلاَةَ لِذِكْرِي}",
+        "uthmani": "وَأَقِمِ ٱلصَّلَوٰةَ لِذِكۡرِيٓ",
+        "reference": "طه، ١٤ (برواية حفص)",
+        "sourceUrl": "https://qurancomplex.gov.sa/quran-dev/"
+      }
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "text": "Anas reported that the Prophet ﷺ said, “Whoever forgets a prayer should pray it when he remembers it. There is no expiation for it except that.” The report then cites, “Establish prayer for My remembrance” (Quran 20:14). In Musa’s follow-up, Hammam relates a variant wording for the phrase about remembrance. Al-Bukhari also records Habban’s chain, in which Qatada says that he heard Anas relate a similar report from the Prophet ﷺ.",
+      "source": "Project translation from Sahih al-Bukhari 597, Dar Tawq al-Najah, 1/122, checked against Fath al-Bari, al-Salafiyyah, 2/70, and Dar al-Marifah, 2/58–59."
+    }
   }
 }
