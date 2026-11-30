@@ -6168,5 +6168,20 @@
       "حمل ابن حجر المواظبة المذكورة على ما بعد واقعة قضاء الركعتين، كما يفيده خبر أم سلمة.",
       "جُعل حديث أم المؤمنين عائشة في باب الفوائت، وجاء حديث بريدة بعده في باب التبكير في يوم غيم."
     ]
+  },
+  "594": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ط السلفية، ٢/٦٦.",
+    "sharh": "حضّ بريدة رضي الله عنه على المبادرة بالصلاة في يوم غيم، واستدلّ بوعيد النبي ﷺ في ترك صلاة العصر.",
+    "fawaid": [
+      "ربط الإسماعيلي ترجمة الباب بقول بريدة، ونقل ابن حجر هذا الوجه.",
+      "أشار ابن حجر إلى تقدّم حديث بريدة في باب من ترك العصر.",
+      "شرح ابن حجر التبكير بالمبادرة أول الوقت، وذكر قولًا آخر في تعجيل العصر وجمعها مع الظهر."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "text": "Abu al-Malih reported: We were with Buraydah on a cloudy day. He said, “Perform the prayer early, for the Prophet ﷺ said, ‘Whoever leaves the afternoon prayer, his deeds come to nothing.’”",
+      "source": "Project translation from Sahih al-Bukhari 594, Dar Tawq al-Najah, 1/122, checked against Fath al-Bari, al-Salafiyyah, 2/66."
+    }
   }
 }
