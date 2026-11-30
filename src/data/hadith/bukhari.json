@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 607,
+      "last": 608,
       "hadith": [
         {
           "n": 603,
@@ -26037,6 +26037,55 @@
           "en": {
             "narrator": "Abu Qilaba",
             "text": "Anas said, \"Bilal was ordered to pronounce the wording of Adhan twice and of Iqama once only.\" The sub narrator Isma`il said, \"I mentioned that to Aiyub and he added (to that), \"Except Iqama (i.e. Qad-qamat-is-salat which should be said twice)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 608,
+          "bab": {
+            "ar": "باب فضل التأذين"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ",
+          "matn": "إِذَا نُودِيَ لِلصَّلاَةِ أَدْبَرَ الشَّيْطَانُ وَلَهُ ضُرَاطٌ حَتَّى لاَ يَسْمَعَ التَّأْذِينَ، فَإِذَا قَضَى النِّدَاءَ أَقْبَلَ، حَتَّى إِذَا ثُوِّبَ بِالصَّلاَةِ أَدْبَرَ، حَتَّى إِذَا قَضَى التَّثْوِيبَ أَقْبَلَ حَتَّى يَخْطُرَ بَيْنَ الْمَرْءِ وَنَفْسِهِ، يَقُولُ اذْكُرْ كَذَا، اذْكُرْ كَذَا. لِمَا لَمْ يَكُنْ يَذْكُرُ، حَتَّى يَظَلَّ الرَّجُلُ لاَ يَدْرِي كَمْ صَلَّى.",
+          "gharib": [
+            {
+              "word": "قَضَى النِّدَاءَ",
+              "meaning": "فرغ من الأذان.",
+              "source": "ابن حجر، فتح الباري، 2/101، https://hadith.dev/service-content/345846"
+            },
+            {
+              "word": "ثُوِّبَ بِالصَّلاَةِ",
+              "meaning": "أقيمت الصلاة، وهو المراد في الحديث عند الجمهور كما نقله ابن حجر.",
+              "source": "ابن حجر، فتح الباري، 2/101، https://hadith.dev/service-content/345846"
+            },
+            {
+              "word": "يَخْطُرَ",
+              "meaning": "يدنو فيمر بين المرء وقلبه فيشغله على ضبط الضم. وضبطه عياض عن المتقنين بالكسر بمعنى يوسوس، كما نقله ابن حجر.",
+              "source": "ابن حجر، فتح الباري، 2/101، https://hadith.dev/service-content/345846"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٠٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 608"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "Allah's Messenger (ﷺ) said, \"When the Adhan is pronounced Satan takes to his heels and passes wind with noise during his flight in order not to hear the Adhan. When the Adhan is completed he comes back and again takes to his heels when the Iqama is pronounced and after its completion he returns again till he whispers into the heart of the person (to divert his attention from his prayer) and makes him remember things which he does not recall to his mind before the prayer and that causes him to forget how much he has prayed",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
