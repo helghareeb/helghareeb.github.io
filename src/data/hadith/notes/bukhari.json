@@ -6183,5 +6183,15 @@
       "text": "Abu al-Malih reported: We were with Buraydah on a cloudy day. He said, “Perform the prayer early, for the Prophet ﷺ said, ‘Whoever leaves the afternoon prayer, his deeds come to nothing.’”",
       "source": "Project translation from Sahih al-Bukhari 594, Dar Tawq al-Najah, 1/122, checked against Fath al-Bari, al-Salafiyyah, 2/66."
     }
+  },
+  "595": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ط السلفية، ٢/٦٦–٦٧.",
+    "sharh": "روى أبو قتادة رضي الله عنه أن بلالًا تعهّد بإيقاظ المسافرين للصلاة، فغلبه النوم كما غلبهم. فلما استيقظوا أمر النبي ﷺ بلالًا بالأذان، ثم صلى بعد ارتفاع الشمس.",
+    "fawaid": [
+      "استُدلّ بالحديث على الأذان للصلاة بعد ذهاب وقتها، وهو عنوان الباب عند البخاري.",
+      "ذكر ابن حجر مراعاة الإمام أسباب فوات العبادة، وأنه يجوز لمن معه أن يعرض عليه ما فيه مصلحة.",
+      "ذكر ابن حجر قبول عذر من اعتذر بأمر سائغ."
+    ]
   }
 }
