@@ -22433,7 +22433,7 @@
       "ar": "كتاب مواقيت الصلاة",
       "en": "Times of the Prayers",
       "first": 521,
-      "last": 592,
+      "last": 593,
       "hadith": [
         {
           "n": 521,
@@ -25403,6 +25403,44 @@
             },
             "id": null,
             "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 593,
+          "bab": {
+            "ar": "باب ما يصلى بعد العصر من الفوائت ونحوها"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ عَرْعَرَةَ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، قَالَ رَأَيْتُ الأَسْوَدَ وَمَسْرُوقًا شَهِدَا عَلَى عَائِشَةَ قَالَتْ",
+          "matn": "مَا كَانَ النَّبِيُّ ﷺ يَأْتِينِي فِي يَوْمٍ بَعْدَ الْعَصْرِ إِلاَّ صَلَّى رَكْعَتَيْنِ.",
+          "gharib": [
+            {
+              "word": "فِي يَوْمٍ بَعْدَ الْعَصْرِ",
+              "meaning": "حمل ابن حجر هذا على المدة التي تلت قضاء النبي ﷺ الركعتين بعد العصر، كما دلّ عليه خبر أم سلمة.",
+              "source": "فتح الباري ٢/٦٦."
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب مواقيت الصلاة، حديث رقم ٥٩٣",
+            "en": "Sahih al-Bukhari, Times of the Prayers, hadith 593"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "Whenever the Prophet (ﷺ) come to me after the `Asr prayer, he always prayed two rak`at",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": "1OQXbcN7QHaAJ8rosE02LM4hKdiUS4oXf"
           },
           "video": null,
           "sharh": null,
