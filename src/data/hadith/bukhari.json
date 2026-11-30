@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 606,
+      "last": 607,
       "hadith": [
         {
           "n": 603,
@@ -25993,6 +25993,50 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "When the number of Muslims increased they discussed the question as to how to know the time for the prayer by some familiar means. Some suggested that a fire be lit (at the time of the prayer) and others put forward the proposal to ring the bell. Bilal was ordered to pronounce the wording of Adhan twice and of the Iqama once only",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 607,
+          "bab": {
+            "ar": "باب الإقامة واحدة إلا قوله قد قامت الصلاة"
+          },
+          "isnad": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا خَالِدٌ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَنَسٍ، قَالَ",
+          "matn": "أُمِرَ بِلاَلٌ أَنْ يَشْفَعَ، الأَذَانَ، وَأَنْ يُوتِرَ الإِقَامَةَ. قَالَ إِسْمَاعِيلُ فَذَكَرْتُ لأَيُّوبَ فَقَالَ إِلاَّ الإِقَامَةَ.",
+          "gharib": [
+            {
+              "word": "يَشْفَعَ",
+              "meaning": "يأتي بألفاظ الأذان شفعًا.",
+              "source": "ابن حجر، فتح الباري، 2/100، https://hadith.dev/service-content/345844"
+            },
+            {
+              "word": "يُوتِرَ",
+              "meaning": "يُفرد ألفاظ الإقامة، مع الاستثناء المذكور في آخر الخبر.",
+              "source": "ابن حجر، فتح الباري، 2/100، https://hadith.dev/service-content/345844"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٠٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 607"
+          },
+          "en": {
+            "narrator": "Abu Qilaba",
+            "text": "Anas said, \"Bilal was ordered to pronounce the wording of Adhan twice and of Iqama once only.\" The sub narrator Isma`il said, \"I mentioned that to Aiyub and he added (to that), \"Except Iqama (i.e. Qad-qamat-is-salat which should be said twice)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
