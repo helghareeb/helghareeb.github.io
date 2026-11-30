@@ -22433,7 +22433,7 @@
       "ar": "كتاب مواقيت الصلاة",
       "en": "Times of the Prayers",
       "first": 521,
-      "last": 599,
+      "last": 600,
       "hadith": [
         {
           "n": 521,
@@ -25671,6 +25671,55 @@
           "en": {
             "narrator": "Abu-l-Minhal",
             "text": "My father and I went to Abi Barza Al-Aslami and my father said to him, \"Tell us how Allah's Messenger (ﷺ) used to offer the compulsory congregational prayers.\" He said, \"He used to pray the Zuhr prayer, which you call the first prayer, as the sun declined at noon, the `Asr at a time when one of US could go to his family at the farthest place in Medina while the sun was still hot. (The narrator forgot what Abu Barza had said about the Maghrib prayer), and the Prophet (ﷺ) preferred to pray the `Isha' late and disliked to sleep before it or talk after it. And he used to return after finishing the morning prayer at such a time when it was possible for one to recognize the person sitting by his side and he (the Prophet) used to recite 60 to 100 'Ayat' (verses) of the Qur'an in it",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 600,
+          "bab": {
+            "ar": "باب السمر في الفقه والخير بعد العشاء"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الصَّبَّاحِ، قَالَ حَدَّثَنَا أَبُو عَلِيٍّ الْحَنَفِيُّ، حَدَّثَنَا قُرَّةُ بْنُ خَالِدٍ، قَالَ",
+          "matn": "انْتَظَرْنَا الْحَسَنَ وَرَاثَ عَلَيْنَا حَتَّى قَرُبْنَا مِنْ وَقْتِ قِيَامِهِ، فَجَاءَ فَقَالَ دَعَانَا جِيرَانُنَا هَؤُلاَءِ. ثُمَّ قَالَ قَالَ أَنَسٌ نَظَرْنَا النَّبِيَّ ﷺ ذَاتَ لَيْلَةٍ حَتَّى كَانَ شَطْرُ اللَّيْلِ يَبْلُغُهُ، فَجَاءَ فَصَلَّى لَنَا، ثُمَّ خَطَبَنَا فَقَالَ  أَلاَ إِنَّ النَّاسَ قَدْ صَلَّوْا ثُمَّ رَقَدُوا، وَإِنَّكُمْ لَمْ تَزَالُوا فِي صَلاَةٍ مَا انْتَظَرْتُمُ الصَّلاَةَ . قَالَ الْحَسَنُ وَإِنَّ الْقَوْمَ لاَ يَزَالُونَ بِخَيْرٍ مَا انْتَظَرُوا الْخَيْرَ. قَالَ قُرَّةُ هُوَ مِنْ حَدِيثِ أَنَسٍ عَنِ النَّبِيِّ ﷺ.",
+          "gharib": [
+            {
+              "word": "وَرَاثَ عَلَيْنَا",
+              "meaning": "أبطأ علينا. ضبطه ابن حجر بالثاء المثلثة ومن غير همز.",
+              "source": "ابن حجر، فتح الباري، ط. دار المعرفة، ٢/٦٠–٦١"
+            },
+            {
+              "word": "نَظَرْنَا",
+              "meaning": "انتظرنا. ذكر ابن حجر أن رواية الكشميهني فيها «انتظرنا».",
+              "source": "ابن حجر، فتح الباري، ط. دار المعرفة، ٢/٦٠–٦١"
+            },
+            {
+              "word": "شَطْرُ اللَّيْلِ",
+              "meaning": "نصف الليل. فسّر ابن حجر «يبلغه» بمقاربة بلوغه.",
+              "source": "ابن حجر، فتح الباري، ط. دار المعرفة، ٢/٦٠–٦١"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب مواقيت الصلاة، حديث رقم ٦٠٠",
+            "en": "Sahih al-Bukhari, Times of the Prayers, hadith 600"
+          },
+          "en": {
+            "narrator": "Qurra bin Khalid",
+            "text": "Once he waited for Al-Hasan and he did not show up till it was about the usual time for him to start his speech; then he came and apologized saying, \"Our neighbors invited us.\" Then he added, \"Narrated Anas, 'Once we waited for the Prophet (ﷺ) till it was midnight or about midnight. He came and led the prayer, and after finishing it, he addressed us and said, 'All the people prayed and then slept and you had been in prayer as long as you were waiting for it.\" Al-Hasan said, \"The people are regarded as performing good deeds as long as they are waiting for doing good deeds.\" Al-Hasan's statement is a portion of Anas's [??] Hadith from the Prophet (ﷺ)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
