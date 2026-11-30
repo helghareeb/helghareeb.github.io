@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 611,
+      "last": 612,
       "hadith": [
         {
           "n": 603,
@@ -26208,6 +26208,45 @@
           "en": {
             "narrator": "Abu Sa`id Al-Khudri",
             "text": "Allah's Messenger (ﷺ) said, \"Whenever you hear the Adhan, say what the Mu'adh-dhin is saying",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 612,
+          "bab": {
+            "ar": "باب ما يقول إذا سمع المنادي"
+          },
+          "isnad": "حَدَّثَنَا مُعَاذُ بْنُ فَضَالَةَ، قَالَ حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ بْنِ الْحَارِثِ، قَالَ حَدَّثَنِي عِيسَى بْنُ طَلْحَةَ،",
+          "matn": "أَنَّهُ سَمِعَ مُعَاوِيَةَ، يَوْمًا فَقَالَ مِثْلَهُ إِلَى قَوْلِهِ \" وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ \".",
+          "gharib": [
+            {
+              "word": "مِثْلَهُ",
+              "meaning": "مثل قول المؤذّن. أورد ابن حجر هذا الطريق مختصرًا وذكر رواية الطيالسي التي تبيّن سياقه.",
+              "source": "ابن حجر، فتح الباري، ٢/١١٠، https://hadith.dev/service-content/345853"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦١٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 612"
+          },
+          "en": {
+            "narrator": "`Isa bin Talha",
+            "text": "that he had heard Muawiya repeating the words of Adhan up to \"Wa ash-hadu anna Muhammadan rasulul-lah (and I testify that Muhammad is Allah's Messenger (ﷺ)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
