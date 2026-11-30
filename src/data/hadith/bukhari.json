@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 604,
+      "last": 605,
       "hadith": [
         {
           "n": 603,
@@ -25905,6 +25905,50 @@
           "en": {
             "narrator": "Ibn `Umar",
             "text": "When the Muslims arrived at Medina, they used to assemble for the prayer, and used to guess the time for it. During those days, the practice of Adhan for the prayers had not been introduced yet. Once they discussed this problem regarding the call for prayer. Some people suggested the use of a bell like the Christians, others proposed a trumpet like the horn used by the Jews, but `Umar was the first to suggest that a man should call (the people) for the prayer; so Allah's Messenger (ﷺ) ordered Bilal to get up and pronounce the Adhan for prayers",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 605,
+          "bab": {
+            "ar": "باب الأذان مثنى مثنى"
+          },
+          "isnad": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، قَالَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ سِمَاكِ بْنِ عَطِيَّةَ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَنَسٍ، قَالَ",
+          "matn": "أُمِرَ بِلاَلٌ أَنْ يَشْفَعَ، الأَذَانَ وَأَنْ يُوتِرَ الإِقَامَةَ إِلاَّ الإِقَامَةَ.",
+          "gharib": [
+            {
+              "word": "يَشْفَعَ",
+              "meaning": "يأتي بألفاظ الأذان شفعًا.",
+              "source": "ابن حجر، فتح الباري، 2/98، https://hadith.dev/service-content/345841"
+            },
+            {
+              "word": "يُوتِرَ",
+              "meaning": "يُفرد كلمات الإقامة، ويستثني منها الجملة المذكورة.",
+              "source": "ابن حجر، فتح الباري، 2/98، https://hadith.dev/service-content/345841"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٠٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 605"
+          },
+          "en": {
+            "narrator": "Anas",
+            "text": "Bilal was ordered to repeat the wording of the Adhan for prayers twice, and to pronounce the wording of the Iqama once except \"Qad-qamat-is-salat",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
