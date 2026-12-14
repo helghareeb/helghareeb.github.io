@@ -6468,5 +6468,20 @@
       "استدلّ زين الدين ابن المنير بجعل نداء ابن أم مكتوم غايةً للأكل والشرب على أن نداءه يقع عند طلوع الفجر.",
       "نبّه ابن حجر إلى أن هذا إسناد آخر لمالك في الحديث، فقد سبق الخبر في الباب قبله من طريق ابن شهاب عن سالم عن أبيه."
     ]
+  },
+  "621": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب الأذان قبل الفجر، ج ٢، ص ١٠٤، https://babelmadina.com/livre/s_fathbari/454",
+    "sharh": "يروي عبد الله بن مسعود أن أذان بلال في الليل كان لتنبيه النائم وردّ القائم، وأنه لا يقطع السحور. ويشرح ابن حجر الإشارة الواردة في الخبر بتمييز الفجر المستطيل من الفجر الصادق الذي ينتشر عرضًا. وتأتي في آخر الرواية إشارة زهير بسبابتيه لبيان الهيئة.",
+    "fawaid": [
+      "يذكر الحديث غرضين لأذان بلال قبل الفجر، وهما تنبيه النائم وردّ القائم.",
+      "فسّر ابن حجر رجوع القائم بانصراف المتهجّد إلى راحته أو استعداده للسحور، وتنبيه النائم بتهيئه لصلاة الصبح.",
+      "ينتهي الحديث بوصف إشارة زهير، وهو من رواة الخبر، وفيها بيان انتشار ضوء الفجر الصادق عرضًا."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "text": "Abdullah ibn Masud reported that the Prophet ﷺ said, “Do not let Bilal’s call to prayer prevent any of you from taking the pre-dawn meal. He gives the call at night so that those standing in prayer may stop and those asleep may wake. It does not indicate that dawn has appeared.” He gestured with his fingers, raising them and lowering them, to show how dawn appears. Zuhayr demonstrated with his index fingers, one above the other, then extended them to his right and left.",
+      "source": "Project translation from Sahih al-Bukhari 621, Dar Tawq al-Najah, 1/127. The attribution to Zuhayr follows the Arabic text and Ibn Hajar’s commentary in Fath al-Bari, 2/104. The English source edition is retained below."
+    }
   }
 }
