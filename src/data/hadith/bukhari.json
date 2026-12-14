@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 617,
+      "last": 618,
       "hadith": [
         {
           "n": 603,
@@ -26477,6 +26477,50 @@
           "en": {
             "narrator": "Salim bin `Abdullah",
             "text": "My father said that Allah's Apostle said, \"Bilal pronounces 'Adhan at night, so keep on eating and drinking (Suhur) till Ibn Um Maktum pronounces Adhan.\" Salim added, \"He was a blind man who would not pronounce the Adhan unless he was told that the day had dawned",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 618,
+          "bab": {
+            "ar": "باب الأذان بعد الفجر"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ أَخْبَرَتْنِي حَفْصَةُ، أَنَّ رَسُولَ اللَّهِ ﷺ",
+          "matn": "كَانَ إِذَا اعْتَكَفَ الْمُؤَذِّنُ لِلصُّبْحِ وَبَدَا الصُّبْحُ صَلَّى رَكْعَتَيْنِ خَفِيفَتَيْنِ قَبْلَ أَنْ تُقَامَ الصَّلاَةُ.",
+          "gharib": [
+            {
+              "word": "اعْتَكَفَ",
+              "meaning": "أصل العكوف الملازمة. وجّه ابن بطّال اللفظ بملازمة ارتقاب الصبح، ورجّح ابن حجر رواية «سكت» أي فرغ من الأذان.",
+              "source": "https://babelmadina.com/livre/s_fathbari/453"
+            },
+            {
+              "word": "بَدَا",
+              "meaning": "ظهر الصبح.",
+              "source": "https://babelmadina.com/livre/s_fathbari/453"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦١٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 618"
+          },
+          "en": {
+            "narrator": "Hafsa",
+            "text": "When the Mu'adh-dhin pronounced the Adhan for Fajr prayer and the dawn became evident the Prophet ordered a two rak`at light prayer (Sunna) before the Iqama of the compulsory (congregational) prayer",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
