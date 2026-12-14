@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 616,
+      "last": 617,
       "hadith": [
         {
           "n": 603,
@@ -26433,6 +26433,50 @@
           "en": {
             "narrator": "`Abdullah bin Al-Harith",
             "text": "Once on a rainy muddy day, Ibn `Abbas delivered a sermon in our presence and when the Mu'adhdhin pronounced the Adhan and said, \"Haiyi `ala-s-sala(t) (come for the prayer)\" Ibn `Abbas ordered him to say 'Pray at your homes.' The people began to look at each other (surprisingly). Ibn `Abbas said. \"It was done by one who was much better than I (i.e. the Prophet (ﷺ) or his Mu'adh-dhin), and it is a license",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 617,
+          "bab": {
+            "ar": "باب أذان الأعمى إذا كان له من يخبره"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ \"",
+          "matn": "إِنَّ بِلاَلاً يُؤَذِّنُ بِلَيْلٍ، فَكُلُوا وَاشْرَبُوا حَتَّى يُنَادِيَ ابْنُ أُمِّ مَكْتُومٍ \". ثُمَّ قَالَ وَكَانَ رَجُلاً أَعْمَى لاَ يُنَادِي حَتَّى يُقَالَ لَهُ أَصْبَحْتَ أَصْبَحْتَ.",
+          "gharib": [
+            {
+              "word": "بِلَيْلٍ",
+              "meaning": "قبل طلوع الفجر.",
+              "source": "https://babelmadina.com/livre/s_fathbari/452"
+            },
+            {
+              "word": "أَصْبَحْتَ",
+              "meaning": "دخلت في الصباح، وحمله جماعة من الشراح على مقاربته. وبحث ابن حجر اتصاله بأول طلوع الفجر.",
+              "source": "https://babelmadina.com/livre/s_fathbari/452"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦١٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 617"
+          },
+          "en": {
+            "narrator": "Salim bin `Abdullah",
+            "text": "My father said that Allah's Apostle said, \"Bilal pronounces 'Adhan at night, so keep on eating and drinking (Suhur) till Ibn Um Maktum pronounces Adhan.\" Salim added, \"He was a blind man who would not pronounce the Adhan unless he was told that the day had dawned",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
