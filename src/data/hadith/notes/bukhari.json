@@ -6483,5 +6483,23 @@
       "text": "Abdullah ibn Masud reported that the Prophet ﷺ said, “Do not let Bilal’s call to prayer prevent any of you from taking the pre-dawn meal. He gives the call at night so that those standing in prayer may stop and those asleep may wake. It does not indicate that dawn has appeared.” He gestured with his fingers, raising them and lowering them, to show how dawn appears. Zuhayr demonstrated with his index fingers, one above the other, then extended them to his right and left.",
       "source": "Project translation from Sahih al-Bukhari 621, Dar Tawq al-Najah, 1/127. The attribution to Zuhayr follows the Arabic text and Ibn Hajar’s commentary in Fath al-Bari, 2/104. The English source edition is retained below."
     }
+  },
+  "622": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب الأذان قبل الفجر، ٢/١٠٥–١٠٦. https://babelmadina.com/livre/s_fathbari/454",
+    "sharh": "يجمع المرجع الرقمي الرقمين ٦٢٢ و٦٢٣ في سياق فيه طريقان ومتن مشترك. أُثبت السياق كما في المرجع. يروي عبيد الله بن عمر في الطريق الأول عن القاسم بن محمد عن عائشة، وعن نافع عن ابن عمر.",
+    "fawaid": [
+      "بيّن ابن حجر أن طريق أبي أسامة يجمع الروايتين عن القاسم ونافع، وكلتاهما عن عبيد الله بن عمر.",
+      "نداء بلال ليلًا مغاير للنداء الذي جعله الخبر غايةً للأكل والشرب."
+    ]
+  },
+  "623": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب الأذان قبل الفجر، ٢/١٠٥–١٠٦. https://babelmadina.com/livre/s_fathbari/454",
+    "sharh": "يجمع المرجع الرقمي الرقمين ٦٢٢ و٦٢٣ في سياق فيه طريقان ومتن مشترك. أُثبت السياق كما في المرجع. وفي الطريق من رواية يوسف بن عيسى اقتصر عبيد الله بن عمر على رواية القاسم بن محمد عن عائشة.",
+    "fawaid": [
+      "نبّه ابن حجر إلى الفرق. جمع الطريق الأول بين روايتي عائشة وابن عمر واقتصر هذا الطريق على رواية عائشة.",
+      "جاء لفظ «حتى يؤذن» في النص المعروض. وذكر ابن حجر «حتى ينادي» في رواية الكُشْمِيهني."
+    ]
   }
 }

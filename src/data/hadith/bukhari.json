@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 621,
+      "last": 623,
       "hadith": [
         {
           "n": 603,
@@ -26658,6 +26658,94 @@
           "en": {
             "narrator": "`Abdullah bin Mas`ud",
             "text": "The Prophet (ﷺ) said, \"The Adhan pronounced by Bilal should not stop you from taking Suhur, for he pronounces the Adhan at night, so that the one offering the late night prayer (Tahajjud) from among you might hurry up and the sleeping from among you might wake up. It does not mean that dawn or morning has started.\" Then he (the Prophet) pointed with his fingers and raised them up (towards the sky) and then lowered them (towards the earth) like this (Ibn Mas`ud imitated the gesture of the Prophet). Az-Zuhri gestured with his two index fingers which he put on each other and then stretched them to the right and left. These gestures illustrate the way real dawn appears. It spreads left and right horizontally. The dawn that appears in the high sky and lowers down is not the real dawn",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 622,
+          "bab": {
+            "ar": "باب الأذان قبل الفجر"
+          },
+          "isnad": "حَدَّثَنَا إِسْحَاقُ، قَالَ أَخْبَرَنَا أَبُو أُسَامَةَ، قَالَ عُبَيْدُ اللَّهِ حَدَّثَنَا عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ،. وَعَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ. ح وَحَدَّثَنِي يُوسُفُ بْنُ عِيسَى الْمَرْوَزِيُّ، قَالَ حَدَّثَنَا الْفَضْلُ، قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ ﷺ أَنَّهُ قَالَ",
+          "matn": "إِنَّ بِلاَلاً يُؤَذِّنُ بِلَيْلٍ، فَكُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ.",
+          "gharib": [
+            {
+              "word": "يُؤَذِّنُ بِلَيْلٍ",
+              "meaning": "ينادي قبل طلوع الفجر، والمراد في هذا الخبر أذان بلال.",
+              "source": "https://babelmadina.com/livre/s_fathbari/454"
+            },
+            {
+              "word": "حَتَّى يُؤَذِّنَ",
+              "meaning": "إلى أن ينادي ابن أم مكتوم. جعل الخبر نداءه غايةً للأكل والشرب.",
+              "source": "https://sunnah.com/bukhari:622"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٢٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 622"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "The Prophet (ﷺ) said, \"Bilal pronounces the Adhan at night, so eat and drink (Suhur) till Ibn Um Maktum pronounces the Adhan",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 623,
+          "bab": {
+            "ar": "باب الأذان قبل الفجر"
+          },
+          "isnad": "حَدَّثَنَا إِسْحَاقُ، قَالَ أَخْبَرَنَا أَبُو أُسَامَةَ، قَالَ عُبَيْدُ اللَّهِ حَدَّثَنَا عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ،. وَعَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ. ح وَحَدَّثَنِي يُوسُفُ بْنُ عِيسَى الْمَرْوَزِيُّ، قَالَ حَدَّثَنَا الْفَضْلُ، قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ ﷺ أَنَّهُ قَالَ",
+          "matn": "إِنَّ بِلاَلاً يُؤَذِّنُ بِلَيْلٍ، فَكُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ.",
+          "gharib": [
+            {
+              "word": "يُؤَذِّنُ بِلَيْلٍ",
+              "meaning": "ينادي قبل طلوع الفجر، والمراد في هذا الخبر أذان بلال.",
+              "source": "https://babelmadina.com/livre/s_fathbari/454"
+            },
+            {
+              "word": "حَتَّى يُؤَذِّنَ",
+              "meaning": "إلى أن ينادي ابن أم مكتوم. جعل الخبر نداءه غايةً للأكل والشرب.",
+              "source": "https://sunnah.com/bukhari:622"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٢٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 623"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "The Prophet (ﷺ) said, \"Bilal pronounces the Adhan at night, so eat and drink (Suhur) till Ibn Um Maktum pronounces the Adhan",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
