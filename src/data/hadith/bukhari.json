@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 612,
+      "last": 613,
       "hadith": [
         {
           "n": 603,
@@ -26247,6 +26247,45 @@
           "en": {
             "narrator": "`Isa bin Talha",
             "text": "that he had heard Muawiya repeating the words of Adhan up to \"Wa ash-hadu anna Muhammadan rasulul-lah (and I testify that Muhammad is Allah's Messenger (ﷺ)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 613,
+          "bab": {
+            "ar": "باب ما يقول إذا سمع المنادي"
+          },
+          "isnad": "حَدَّثَنَا إِسْحَاقُ بْنُ رَاهَوَيْهِ، قَالَ حَدَّثَنَا وَهْبُ بْنُ جَرِيرٍ، قَالَ حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى، نَحْوَهُ. قَالَ يَحْيَى وَحَدَّثَنِي بَعْضُ، إِخْوَانِنَا أَنَّهُ قَالَ",
+          "matn": "لَمَّا قَالَ حَىَّ عَلَى الصَّلاَةِ. قَالَ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ. وَقَالَ هَكَذَا سَمِعْنَا نَبِيَّكُمْ ﷺ يَقُولُ.",
+          "gharib": [
+            {
+              "word": "حَىَّ عَلَى الصَّلاَةِ",
+              "meaning": "هلمّ إلى الصلاة. شرح ابن حجر الفرق بين دعوة المؤذّن وإجابة السامع بالحوقلة.",
+              "source": "ابن حجر، فتح الباري، ٢/١١٠، https://hadith.dev/service-content/345853"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦١٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 613"
+          },
+          "en": {
+            "narrator": "Yahya as above (586) and added",
+            "text": "\"Some of my companions told me that Hisham had said, \"When the Mu'adh-dhin said, \"Haiyi `alassala (come for the prayer).\" Muawiya said, \"La hawla wala quwata illa billah (There is neither might nor any power except with Allah)\" and added, \"We heard your Prophet saying the same",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
