@@ -6501,5 +6501,20 @@
       "نبّه ابن حجر إلى الفرق. جمع الطريق الأول بين روايتي عائشة وابن عمر واقتصر هذا الطريق على رواية عائشة.",
       "جاء لفظ «حتى يؤذن» في النص المعروض. وذكر ابن حجر «حتى ينادي» في رواية الكُشْمِيهني."
     ]
+  },
+  "624": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب كم بين الأذان والإقامة، https://babelmadina.com/livre/s_fathbari/455",
+    "sharh": "يروي عبد الله بن مغفّل أن النبي ﷺ ذكر الصلاة بين الأذان والإقامة. وجاء في آخر الخبر «لمن شاء»، وفيه بيان أن الأمر على سبيل التطوّع.",
+    "fawaid": [
+      "المراد بالأذانين هنا الأذان والإقامة، كما يبيّنه عنوان الباب وشرح ابن حجر.",
+      "التقييد بالمشيئة يدل على أن الصلاة المذكورة ليست واجبة.",
+      "حديث أنس في الرقم التالي شاهد آخر في الباب، وله إسناد مستقل عن رواية عبد الله بن مغفّل."
+    ],
+    "projectTranslation": {
+      "text": "“Between every two calls to prayer there is a prayer.” He said this three times, then added, “For whoever wishes.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 624. The two calls are the adhan and the iqama.",
+      "status": "review"
+    }
   }
 }
