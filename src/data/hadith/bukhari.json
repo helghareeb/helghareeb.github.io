@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 619,
+      "last": 620,
       "hadith": [
         {
           "n": 603,
@@ -26565,6 +26565,50 @@
           "en": {
             "narrator": "`Aisha",
             "text": "The Prophet (ﷺ) used to offer two light rak`at between the Adhan and the Iqama of the Fajr prayer",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 620,
+          "bab": {
+            "ar": "باب الأذان بعد الفجر"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ",
+          "matn": "إِنَّ بِلاَلاً يُنَادِي بِلَيْلٍ، فَكُلُوا وَاشْرَبُوا حَتَّى يُنَادِيَ ابْنُ أُمِّ مَكْتُومٍ.",
+          "gharib": [
+            {
+              "word": "يُنَادِي بِلَيْلٍ",
+              "meaning": "يؤذّن في الليل قبل طلوع الفجر، والمذكور هنا نداء بلال.",
+              "source": "https://babelmadina.com/livre/s_fathbari/453"
+            },
+            {
+              "word": "حَتَّى يُنَادِيَ",
+              "meaning": "جعل نداء ابن أم مكتوم غايةً للأكل والشرب المذكورين في الخبر.",
+              "source": "https://babelmadina.com/livre/s_fathbari/453"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٢٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 620"
+          },
+          "en": {
+            "narrator": "`Abdullah bin `Umar",
+            "text": "Allah's Messenger (ﷺ) said, \"Bilal pronounces the Adhan at night, so keep on eating and drinking (Suhur) till Ibn Um Maktum pronounces the Adhan",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
