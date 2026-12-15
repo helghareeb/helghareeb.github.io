@@ -6958,5 +6958,28 @@
       "source": "Translation from the separately numbered Arabic passages in the Sultanate edition of Sahih al-Bukhari, volume 1, page 132. The source translation below covers the complete 652–654 group.",
       "status": "review"
     }
+  },
+  "655": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٣، https://hadith.dev/service-content/345919",
+    "sharh": "ساق البخاري خطاب النبي ﷺ لبني سَلِمة في احتساب آثارهم. وأتبع الرواية بتفسير مجاهد للآثار بالخُطا في الآية من سورة يس.",
+    "fawaid": [
+      "شرح ابن حجر الاحتساب هنا بطلب الثواب بنية خالصة.",
+      "تفسير الآثار بالخُطا من قول مجاهد. موضع الاقتباس بعد المرفوع في هذه الرواية.",
+      "تأتي حكاية أنس من طريق ابن أبي مريم في الرقم التالي. الترجمة الإنجليزية المرجعية تجمع الروايتين، وترجمة المشروع لهذا الرقم تتبع موضعه المطبوع."
+    ],
+    "quran": [
+      {
+        "original": "{وَنَكْتُبُ مَا قَدَّمُوا وَآثَارَهُمْ}",
+        "uthmani": "وَنَكۡتُبُ مَا قَدَّمُواْ وَءَاثَٰرَهُمۡۚ",
+        "reference": "يس، ١٢ (برواية حفص)",
+        "sourceUrl": "https://qurancomplex.gov.sa/quran-dev/"
+      }
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "text": "Anas reported that the Prophet ﷺ said, “O Banū Salimah, will you not seek the reward for your footsteps?” On the words “We record what they sent ahead and the traces they left,” Mujāhid said that the traces were their footsteps.",
+      "source": "Translation from the numbered Arabic report and al-Bukhārī’s following citation of Mujāhid in the Sultanate edition, volume 1, page 132. The source translation below includes the following report."
+    }
   }
 }

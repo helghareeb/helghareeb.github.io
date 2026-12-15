@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 654,
+      "last": 655,
       "hadith": [
         {
           "n": 603,
@@ -28081,6 +28081,46 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "Allah's Messenger (ﷺ) said, \"While a man was going on a way, he saw a thorny branch and removed it from the way and Allah became pleased by his action and forgave him for that.\" Then the Prophet (ﷺ) said, \"Five are martyrs: One who dies of plague, one who dies of an Abdominal disease, one who dies of drowning, one who is buried alive (and) dies and one who is killed in Allah's cause.\" (The Prophet (ﷺ) further said, \"If the people knew the reward for pronouncing the Adhan and for standing in the first row (in the congregational prayer) and found no other way to get it except by drawing lots they would do so, and if they knew the reward of offering the Zuhr prayer early (in its stated time), they would race for it and if they knew the reward for `Isha' and Fajr prayers in congregation, they would attend them even if they were to crawl",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 655,
+          "bab": {
+            "ar": "باب احتساب الآثار",
+            "en": "Seeking the reward for one’s footsteps"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ حَوْشَبٍ قَالَ: حَدَّثَنَا عَبْدُ الْوَهَّابِ قَالَ: حَدَّثَنَا حُمَيْدٌ ، عَنْ أَنَسٍ قَالَ: قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ:",
+          "matn": "يَا بَنِي سَلِمَةَ ، أَلَا تَحْتَسِبُونَ آثَارَكُمْ؟ وَقَالَ مُجَاهِدٌ فِي قَوْلِهِ: {وَنَكْتُبُ مَا قَدَّمُوا وَآثَارَهُمْ} قَالَ: خُطَاهُمْ .",
+          "gharib": [
+            {
+              "word": "تَحْتَسِبُونَ آثَارَكُمْ",
+              "meaning": "تطلبون ثواب خطواتكم في مشيكم إلى المسجد.",
+              "source": "https://hadith.dev/service-content/345919"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٥٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 655"
+          },
+          "en": {
+            "narrator": "Humaid",
+            "text": "Anas said, \"The Prophet (ﷺ) said, 'O Bani Salima! Don't you think that for every step of yours (that you take towards the mosque) there is a reward (while coming for prayer)?\" Mujahid said: \"Regarding Allah's Statement: \"We record that which they have sent before (them), and their traces\" (36.12). 'Their traces' means 'their steps.' \" And Anas said that the people of Bani Salima wanted to shift to a place near the Prophet (ﷺ) but Allah's Messenger (ﷺ) disliked the idea of leaving their houses uninhabited and said, \"Don't you think that you will get the reward for your footprints.\" Mujahid said, \"Their foot prints mean their foot steps and their going on foot",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
