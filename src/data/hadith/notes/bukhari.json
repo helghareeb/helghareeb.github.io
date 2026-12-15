@@ -7087,5 +7087,21 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 662. Sultanate edition, vol. 1, p. 133.",
       "text": "Whoever goes to the mosque in the morning and in the afternoon, Allah prepares a welcome for him in Paradise each time he goes in the morning or in the afternoon."
     }
+  },
+  "663": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٧٤، https://hadith.dev/service-content/345931",
+    "sharh": "ساق البخاري أول خبر المرور برجل من طريق إبراهيم بن سعد، ثم انتقل إلى طريق شعبة فساق فيه القصة. أنكر النبي ﷺ على مَن صلّى ركعتين بعد إقامة الصبح، وكرّر الاستفهام توكيدًا للإنكار. بيّن ابن حجر أن لفظ ترجمة الباب حديث أبي هريرة الذي أخرجه مسلم.",
+    "fawaid": [
+      "نقل ابن حجر اختلاف الطرق في مرجع الضمير في «لاث به الناس». ظاهر طريق شعبة أنه يعود إلى النبي ﷺ، ويقتضي طريق إبراهيم بن سعد أنه يعود إلى الرجل.",
+      "حفظ البخاري تسمية «مالك ابن بحينة» في طريق شعبة، وأتبعها بوجوه الرواية. ونقل ابن حجر عن الحفاظ أن الصحبة والرواية لعبد الله، وأن بُحينة أمّه.",
+      "تُقرأ متابعتا غندر ومعاذ وقولا ابن إسحاق وحماد بعد المتن بوصفها من كلام المصنّف في طرق الخبر.",
+      "متابعات البخاري عقب المتن. تَابَعَهُ غُنْدَرٌ وَمُعَاذٌ ، عَنْ شُعْبَةَ فِي مَالِكٍ . وَقَالَ ابْنُ إِسْحَاقَ ، عَنْ سَعْدٍ ، عَنْ حَفْصٍ ، عَنْ عَبْدِ اللهِ ابْنِ بُحَيْنَةَ . وَقَالَ حَمَّادٌ : أَخْبَرَنَا سَعْدٌ ، عَنْ حَفْصٍ ، عَنْ مَالِكٍ ."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 663. Sultanate edition, vol. 1, pp. 133.",
+      "text": "In the first chain, ʿAbd Allāh ibn Mālik ibn Buḥayna said: The Prophet ﷺ passed by a man. Al-Bukhārī then gives a second chain through Shuʿba, in which Ḥafṣ ibn ʿĀṣim said he heard a man of al-Azd called Mālik ibn Buḥayna report that Allah’s Messenger ﷺ saw a man praying two units after the call to begin the prayer had been given. When Allah’s Messenger ﷺ finished, the people gathered around him. Allah’s Messenger ﷺ said to the man, “The dawn prayer, four units? The dawn prayer, four units?” Al-Bukhārī notes that Ghundar and Muʿādh followed Shuʿba in naming Mālik. Ibn Isḥāq transmitted from Saʿd, from Ḥafṣ, from ʿAbd Allāh ibn Buḥayna. Ḥammād said that Saʿd informed him, from Ḥafṣ, from Mālik."
+    }
   }
 }

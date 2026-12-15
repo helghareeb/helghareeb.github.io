@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 662,
+      "last": 663,
       "hadith": [
         {
           "n": 603,
@@ -28421,6 +28421,51 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "The Prophet (ﷺ) said, \"Allah will prepare for him who goes to the mosque (every) morning and in the afternoon (for the congregational prayer) an honorable place in Paradise with good hospitality for (what he has done) every morning and afternoon goings",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 663,
+          "bab": {
+            "ar": "باب إذا أقيمت الصلاة فلا صلاة إلا المكتوبة",
+            "en": "When the call to begin the prayer is given, only the prescribed prayer is performed"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللهِ قَالَ: حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ ، عَنْ أَبِيهِ ، عَنْ حَفْصِ بْنِ عَاصِمٍ ، عَنْ عَبْدِ اللهِ بْنِ مَالِكٍ ابْنِ بُحَيْنَةَ قَالَ: مَرَّ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِرَجُلٍ قَالَ: وَحَدَّثَنِي عَبْدُ الرَّحْمَنِ ، قَالَ: حَدَّثَنَا بَهْزُ بْنُ أَسَدٍ قَالَ: حَدَّثَنَا شُعْبَةُ قَالَ: أَخْبَرَنِي سَعْدُ بْنُ إِبْرَاهِيمَ قَالَ: سَمِعْتُ حَفْصَ بْنَ عَاصِمٍ قَالَ: سَمِعْتُ رَجُلًا مِنَ الْأَزْدِ يُقَالُ لَهُ: مَالِكٌ ابْنُ بُحَيْنَةَ :",
+          "matn": "أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَأَى رَجُلًا وَقَدْ أُقِيمَتِ الصَّلَاةُ ، يُصَلِّي رَكْعَتَيْنِ ، فَلَمَّا انْصَرَفَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَاثَ بِهِ النَّاسُ ، وَقَالَ لَهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: الصُّبْحَ أَرْبَعًا ، الصُّبْحَ أَرْبَعًا",
+          "gharib": [
+            {
+              "word": "لَاثَ بِهِ النَّاسُ",
+              "meaning": "أحاطوا به واجتمعوا حوله. ناقش ابن حجر اختلاف مرجع الضمير بحسب طريقي الخبر.",
+              "source": "https://hadith.dev/service-content/345931"
+            },
+            {
+              "word": "الصُّبْحَ أَرْبَعًا",
+              "meaning": "استفهام إنكار؛ تقديره أتصلّي الصبح أربع ركعات؟ وكرّره للتأكيد كما بيّن ابن حجر.",
+              "source": "https://hadith.dev/service-content/345931"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٦٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 663"
+          },
+          "en": {
+            "narrator": "Malik Ibn Buhaina",
+            "text": "Allah's Messenger (ﷺ) passed by a man praying two rak`at after the Iqama (had been pronounced). When Allah's Messenger (ﷺ) completed the prayer, the people gathered around him (the Prophet) or that man and Allah's Messenger (ﷺ) said to him (protesting), Are there four rak`at in Fajr prayer? Are there four rak`at in Fajr prayer?",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
