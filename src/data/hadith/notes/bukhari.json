@@ -6710,5 +6710,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 637.",
       "status": "review"
     }
+  },
+  "638": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، طبعة السلفية، باب السكينة عند القيام، https://turath.io/book/1673?page=1199",
+    "sharh": "جمع الحديث بين انتظار رؤية الإمام عند الإقامة والوصية بالسكينة عند القيام.",
+    "fawaid": [
+      "تزيد هذه الرواية على متن الباب السابق الوصية بالسكينة.",
+      "أُثبتت متابعة علي بن المبارك في فتح الباري وفي ملف المرجع بعد المتن، ويُحفظ لفظها خارج المتن المرفوع.",
+      "نصّ المتابعة بعد المرفوع في المرجع: «تابعه علي بن المبارك»."
+    ],
+    "projectTranslation": {
+      "text": "When the iqāmah is called, do not stand until you see me, and rise calmly.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 638.",
+      "status": "review"
+    }
   }
 }

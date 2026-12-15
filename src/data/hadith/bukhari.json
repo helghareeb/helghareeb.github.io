@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 637,
+      "last": 638,
       "hadith": [
         {
           "n": 603,
@@ -27382,6 +27382,50 @@
           "en": {
             "narrator": "`Abdullah bin Abi Qatada",
             "text": "My father said. \"Allah's Messenger (ﷺ) said, 'If the Iqama is pronounced then do not stand for the prayer till you see me (in front of you)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 638,
+          "bab": {
+            "ar": "باب لا يسعى إلى الصلاة مستعجلا وليقم بالسكينة والوقار"
+          },
+          "isnad": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ﷺ",
+          "matn": "إِذَا أُقِيمَتِ الصَّلاَةُ فَلاَ تَقُومُوا حَتَّى تَرَوْنِي وَعَلَيْكُمْ بِالسَّكِينَةِ.",
+          "gharib": [
+            {
+              "word": "أُقِيمَتِ الصَّلاَةُ",
+              "meaning": "قيلت ألفاظ الإقامة للصلاة.",
+              "source": "https://turath.io/book/1673?page=1199"
+            },
+            {
+              "word": "بِالسَّكِينَةِ",
+              "meaning": "بالطمأنينة وترك العجلة عند القيام.",
+              "source": "https://turath.io/book/1673?page=1199"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٣٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 638"
+          },
+          "en": {
+            "narrator": "`Abdullah bin Abi Qatada",
+            "text": "My father said, \"Allah's Messenger (ﷺ) said, 'If the Iqama is pronounced, then do not stand for the prayer till you see me (in front of you) and do it calmly",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
