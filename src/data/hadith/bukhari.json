@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 641,
+      "last": 642,
       "hadith": [
         {
           "n": 603,
@@ -27563,6 +27563,45 @@
           "en": {
             "narrator": "Jabir bin `Abdullah",
             "text": "On the day of Al-Khandaq (the trench), `Umar bin Al-Khattab went to the Prophet (ﷺ) and said, \"O Allah's Messenger (ﷺ)! By Allah, I could not pray (the `Asr) till the sun had set.\" `Umar told this to the Prophet at the time when a fasting person had done Iftar (taken his meals). The Prophet (ﷺ) then went to Buthan and I was with him. He performed ablution and offered the `Asr prayer after the sun had set and then the Maghrib prayer",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 642,
+          "bab": {
+            "ar": "باب الإمام تعرض له الحاجة بعد الإقامة"
+          },
+          "isnad": "حَدَّثَنَا أَبُو مَعْمَرٍ عَبْدُ اللَّهِ بْنُ عَمْرٍو، قَالَ حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ صُهَيْبٍ، عَنْ أَنَسٍ، قَالَ",
+          "matn": "أُقِيمَتِ الصَّلاَةُ وَالنَّبِيُّ ﷺ يُنَاجِي رَجُلاً فِي جَانِبِ الْمَسْجِدِ، فَمَا قَامَ إِلَى الصَّلاَةِ حَتَّى نَامَ الْقَوْمُ.",
+          "gharib": [
+            {
+              "word": "يُنَاجِي",
+              "meaning": "يحادث الرجل على انفراد.",
+              "source": "https://turath.io/book/1673?page=1203"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٤٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 642"
+          },
+          "en": {
+            "narrator": "Anas",
+            "text": "Once the Iqama was pronounced and the Prophet (ﷺ) was talking to a man (in a low voice) in a corner of the mosque and he did not lead the prayer till (some of) the people had slept (dozed in a sitting posture)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

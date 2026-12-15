@@ -6768,5 +6768,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 641.",
       "status": "review"
     }
+  },
+  "642": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٢٤، https://turath.io/book/1673?page=1203",
+    "sharh": "أقيمت الصلاة والنبي ﷺ يحدّث رجلًا في جانب المسجد، وتأخر قيامه إلى الصلاة حتى نام القوم.",
+    "fawaid": [
+      "استدل ابن حجر بالحديث على جواز الفصل بين الإقامة وتكبيرة الإحرام لحاجة.",
+      "بيّن ابن حجر أن المراد صلاة العشاء، وعزا بيانها إلى طريق ثابت عن أنس عند مسلم."
+    ],
+    "projectTranslation": {
+      "text": "The iqāmah was called while the Prophet ﷺ was speaking privately with a man at one side of the mosque. He did not rise for the prayer until the people had fallen asleep.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 642.",
+      "status": "review"
+    }
   }
 }
