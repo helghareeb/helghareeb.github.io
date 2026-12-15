@@ -6547,5 +6547,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 626. For “the first call,” see Ibn Ḥajar, Fatḥ al-Bārī, chapter on waiting for the iqāmah.",
       "status": "review"
     }
+  },
+  "627": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب بين كل أذانين صلاة، https://babelmadina.com/livre/s_fathbari/457، وإحالته إلى الشرح السابق https://babelmadina.com/livre/s_fathbari/455",
+    "sharh": "يروي عبد الله بن مغفّل الصلاة بين الأذان والإقامة. وفي طريق كهمس بيان تكرار الجملة وتقييدها بالمشيئة في المرة الثالثة.",
+    "fawaid": [
+      "يفصّل هذا الطريق موضع قول «لمن شاء» في الحديث.",
+      "بيّن ابن حجر أن التقييد بالمشيئة يدل على التطوع، وأن التكرار للتأكيد.",
+      "الطريق هنا عن كهمس بن الحسن، وطريق ٦٢٤ عن الجريري."
+    ],
+    "projectTranslation": {
+      "text": "The Prophet said, “There is a prayer between every two calls to prayer. There is a prayer between every two calls to prayer.” The third time he added, “For whoever wishes.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 627. Here the two calls are the adhān and the iqāmah, as explained in Fatḥ al-Bārī.",
+      "status": "review"
+    }
   }
 }

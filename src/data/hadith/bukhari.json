@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 626,
+      "last": 627,
       "hadith": [
         {
           "n": 603,
@@ -26878,6 +26878,50 @@
           "en": {
             "narrator": "`Aisha",
             "text": "Allah's Messenger (ﷺ) used to pray two light rak`at before the morning (compulsory) prayer after the day dawned and the Mu'adh-dhin had finished his Adhan. He then would lie on his right side till the Mu'adh-dhin came to pronounce the Iqama",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 627,
+          "bab": {
+            "ar": "باب بين كل أذانين صلاة لمن شاء"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ، قَالَ حَدَّثَنَا كَهْمَسُ بْنُ الْحَسَنِ، عَنْ عَبْدِ اللَّهِ بْنِ بُرَيْدَةَ، عَنْ عَبْدِ اللَّهِ بْنِ مُغَفَّلٍ، قَالَ قَالَ النَّبِيُّ ﷺ",
+          "matn": "بَيْنَ كُلِّ أَذَانَيْنِ صَلاَةٌ بَيْنَ كُلِّ أَذَانَيْنِ صَلاَةٌ ـ ثُمَّ قَالَ فِي الثَّالِثَةِ ـ لِمَنْ شَاءَ.",
+          "gharib": [
+            {
+              "word": "أَذَانَيْنِ",
+              "meaning": "الأذان والإقامة في هذا السياق، كما فسّره ابن حجر.",
+              "source": "https://babelmadina.com/livre/s_fathbari/455"
+            },
+            {
+              "word": "لِمَنْ شَاءَ",
+              "meaning": "لمن أراد التنفّل بين الأذان والإقامة.",
+              "source": "https://babelmadina.com/livre/s_fathbari/455"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٢٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 627"
+          },
+          "en": {
+            "narrator": "`Abdullah bin Mughaffal",
+            "text": "The prophet said, \"There is a prayer between the two Adhans (Adhan and Iqama), there is a prayer between the two Adhans.\" And then while saying it the third time he added, \"For the one who wants to (pray)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
