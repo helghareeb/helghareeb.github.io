@@ -7103,5 +7103,23 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 663. Sultanate edition, vol. 1, pp. 133.",
       "text": "In the first chain, ʿAbd Allāh ibn Mālik ibn Buḥayna said: The Prophet ﷺ passed by a man. Al-Bukhārī then gives a second chain through Shuʿba, in which Ḥafṣ ibn ʿĀṣim said he heard a man of al-Azd called Mālik ibn Buḥayna report that Allah’s Messenger ﷺ saw a man praying two units after the call to begin the prayer had been given. When Allah’s Messenger ﷺ finished, the people gathered around him. Allah’s Messenger ﷺ said to the man, “The dawn prayer, four units? The dawn prayer, four units?” Al-Bukhārī notes that Ghundar and Muʿādh followed Shuʿba in naming Mālik. Ibn Isḥāq transmitted from Saʿd, from Ḥafṣ, from ʿAbd Allāh ibn Buḥayna. Ḥammād said that Saʿd informed him, from Ḥafṣ, from Mālik."
     }
+  },
+  "664": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٧٧، https://hadith.dev/service-content/345933",
+    "sharh": "حكت أم المؤمنين عائشة رضي الله عنها تقديم أبي بكر للصلاة في مرض النبي ﷺ وخروج النبي حين وجد خفّة، معتمدًا على رجلين. وبعد خبرها يأتي سؤال الأعمش عن صفة الاقتداء، ثم متابعة أبي داود وزيادة أبي معاوية.",
+    "fawaid": [
+      "ذكر ابن حجر في ترجمة الباب معنى الحضّ على شهود الجماعة، ونقل عن ابن رُشيد تفسيرها بحدّ القدرة على الخروج. واستدلّ ابن رُشيد بخروجه ﷺ معتمدًا على غيره عند شدة الضعف.",
+      "فسّر ابن حجر «أسيف» برقيق القلب، وذكر الرواية التي تبيّن أن البكاء يغلب أبا بكر عند القراءة.",
+      "أجاب الأعمش بالإشارة عند سؤاله عن صفة اقتداء أبي بكر والناس. وفي رواية أبي معاوية بيان موضع جلوس النبي ﷺ إلى يسار أبي بكر.",
+      "أُثبت «قال الأسود» من سطر السلطانية في ١/١٣٣. وفي الحاشية (٢٣) «عن الأسود»، وهو اللفظ الذي يظهر في نص الجامع الرقمي لهذا الإسناد.",
+      "سؤال الأعمش وجوابه بعد رواية عائشة. قِيلَ لِلْأَعْمَشِ : وَكَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي ، وَأَبُو بَكْرٍ يُصَلِّي بِصَلَاتِهِ وَالنَّاسُ يُصَلُّونَ بِصَلَاةِ أَبِي بَكْرٍ؟ فَقَالَ بِرَأْسِهِ: نَعَمْ .",
+      "متابعة أبي داود وزيادة أبي معاوية. رَوَاهُ أَبُو دَاوُدَ ، عَنْ شُعْبَةَ ، عَنِ الْأَعْمَشِ : بَعْضَهُ. وَزَادَ أَبُو مُعَاوِيَةَ : جَلَسَ عَنْ يَسَارِ أَبِي بَكْرٍ ، فَكَانَ أَبُو بَكْرٍ يُصَلِّي قَائِمًا ."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 664. Sultanate edition, vol. 1, pp. 133–134.",
+      "text": "Al-Aswad said: We were with ʿĀʾisha, may Allah be pleased with her, and spoke of keeping up the prayer and honoring it. She said: When Allah’s Messenger ﷺ fell ill with the illness in which he died, the time for prayer came and the call was made. He said, “Tell Abū Bakr to lead the people in prayer.” The reply came that Abū Bakr was tender-hearted and would be unable to lead the people if he stood in the Prophet’s place. He repeated his instruction and they repeated their reply. On the third occasion he said, “You are the women of Joseph’s story. Tell Abū Bakr to lead the people in prayer.” Abū Bakr went out and prayed. Feeling some relief, the Prophet ﷺ came out supported by two men. It is as though I can see his feet dragging from the pain. Abū Bakr began to step back, but the Prophet ﷺ gestured to him to stay where he was. He was then brought forward until he sat beside him. Al-Aʿmash was asked whether the Prophet ﷺ prayed while Abū Bakr followed his prayer and the people followed Abū Bakr. He nodded yes. Abū Dāwūd transmitted part of the report from Shuʿba, from al-Aʿmash. Abū Muʿāwiya added that the Prophet sat on Abū Bakr’s left and that Abū Bakr prayed standing."
+    }
   }
 }
