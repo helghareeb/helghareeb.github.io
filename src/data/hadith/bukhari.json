@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 649,
+      "last": 650,
       "hadith": [
         {
           "n": 603,
@@ -27882,6 +27882,46 @@
           "en": {
             "narrator": "`Abdullah bin `Umar",
             "text": "The reward of the congregational prayer is twenty seven times greater (than that of the prayer offered by a person alone)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 650,
+          "bab": {
+            "ar": "باب فضل صلاة الفجر في جماعة",
+            "en": "The merit of the Fajr prayer in congregation"
+          },
+          "isnad": "حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ، قَالَ حَدَّثَنَا أَبِي قَالَ، حَدَّثَنَا الأَعْمَشُ، قَالَ سَمِعْتُ سَالِمًا، قَالَ سَمِعْتُ أُمَّ الدَّرْدَاءِ، تَقُولُ",
+          "matn": "دَخَلَ عَلَىَّ أَبُو الدَّرْدَاءِ وَهْوَ مُغْضَبٌ فَقُلْتُ مَا أَغْضَبَكَ فَقَالَ وَاللَّهِ مَا أَعْرِفُ مِنْ أُمَّةِ مُحَمَّدٍ ﷺ شَيْئًا إِلاَّ أَنَّهُمْ يُصَلُّونَ جَمِيعًا.",
+          "gharib": [
+            {
+              "word": "يُصَلُّونَ جَمِيعًا",
+              "meaning": "يصلّون مجتمعين.",
+              "source": "https://hadith.dev/service-content/345914"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٥٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 650"
+          },
+          "en": {
+            "narrator": "Salim",
+            "text": "I heard Um Ad-Darda' saying, \"Abu Ad-Darda' entered the house in an angry mood. I said to him. 'What makes you angry?' He replied, 'By Allah! I do not find the followers of Muhammad doing those good things (which they used to do before) except the offering of congregational prayer.\" (This happened in the last days of Abu Ad-Darda' during the rule of `Uthman)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

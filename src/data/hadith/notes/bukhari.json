@@ -6888,5 +6888,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 649.",
       "status": "review"
     }
+  },
+  "650": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦١، https://hadith.dev/service-content/345914",
+    "sharh": "تحكي أم الدرداء الصغرى ما رأت من غضب أبي الدرداء وإنكاره تغيّر أحوال الناس. وفسّر ابن حجر قوله «يصلّون جميعًا» بأنهم يصلّون مجتمعين.",
+    "fawaid": [
+      "عيّن ابن حجر سالِمًا في الإسناد بأنه ابن أبي الجعد، وأم الدرداء بأنها الصغرى التابعية.",
+      "ذكر ابن حجر اختلاف ألفاظ الروايات بين «مِن أُمَّةِ محمد» و«مِن محمد» و«مِن أَمْرِ محمد». لفظ «مِن أُمَّةِ محمد» هو الوارد في النص المرجعي لهذه الصفحة."
+    ],
+    "projectTranslation": {
+      "text": "Sālim heard Umm al-Dardāʾ say: Abū al-Dardāʾ came in to see me, visibly angry. I asked what had angered him. He replied, ‘By God, I recognize nothing among the community of Muḥammad except that they pray together.’",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 650.",
+      "status": "review"
+    }
   }
 }
