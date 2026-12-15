@@ -7011,5 +7011,21 @@
       "text": "Abu Hurayra reported that the Prophet ﷺ said, “No prayer is more burdensome for the hypocrites than Fajr and ʿIshāʾ. If they knew what those prayers hold, they would come to them even if they had to crawl. I considered telling the caller to announce the start of the prayer, then asking a man to lead the people, then taking flames of fire to burn the homes of those who still would not come out for prayer.”",
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 657. Sultanate edition, vol. 1, p. 132."
     }
+  },
+  "658": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٦، https://hadith.dev/service-content/345923",
+    "sharh": "أمر النبي ﷺ الرجلين بالأذان والإقامة إذا حضرت الصلاة، ثم أن يؤمَّهما أكبرهما.",
+    "fawaid": [
+      "استنبط ابن حجر وجه تبويب البخاري من أمر أحد الرجلين أن يؤمّ الآخر، فهذه دلالة فعل الجماعة في المتن.",
+      "فرّق ابن حجر بين لفظ عنوان الباب، الذي ورد من طرق وصفها بالضعف، وبين حديث مالك بن الحويرث الذي استدلّ به البخاري.",
+      "في سطر السلطانية «خالد»، وعيّنته الحاشية (٢٥) بالحذّاء. صحيح البخاري، الطبعة السلطانية، ١/١٣٢.",
+      "يأتي حديث مالك بن الحويرث في رقم ٦٣٠ أيضًا، وفيه ذكر الرجلين والسفر، بسند محمد بن يوسف عن سفيان. لهذا الموضع سنده ولفظه. صحيح البخاري، الطبعة السلطانية، ١/١٢٨ و١/١٣٢."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "text": "Mālik ibn al-Ḥuwayrith reported that the Prophet ﷺ said, “When the time for prayer comes, you two should give the call to prayer and the call to begin it. Then let the older of you lead the prayer.”",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 658. Sultanate edition, vol. 1, p. 132."
+    }
   }
 }

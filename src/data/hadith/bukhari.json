@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 657,
+      "last": 658,
       "hadith": [
         {
           "n": 603,
@@ -28201,6 +28201,46 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "The Prophet (ﷺ) said, \"No prayer is heavier upon the hypocrites than the Fajr and the `Isha' prayers and if they knew what is in them (in reward), they would have attended them, even if (it was) crawling. Certainly, I felt the urge to order the Mu'adh-dhin (call-maker) so that he would pronounce Iqama, then order a man to lead the people (in prayer), then take a flame of fire so that I burn (the houses) upon those who had not left for the prayer yet",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 658,
+          "bab": {
+            "ar": "باب اثنان فما فوقهما جماعة",
+            "en": "Two or more people form a congregation"
+          },
+          "isnad": "حَدَّثَنَا مُسَدَّدٌ قَالَ: حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ قَالَ: حَدَّثَنَا خَالِدٌ ، عَنْ أَبِي قِلَابَةَ ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "إِذَا حَضَرَتِ الصَّلَاةُ فَأَذِّنَا وَأَقِيمَا ، ثُمَّ لْيَؤُمَّكُمَا أَكْبَرُكُمَا .",
+          "gharib": [
+            {
+              "word": "لِيَؤُمَّكُمَا",
+              "meaning": "ليتقدّم أحدكما إمامًا للآخر في الصلاة.",
+              "source": "https://hadith.dev/service-content/345923"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٥٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 658"
+          },
+          "en": {
+            "narrator": "Malik bin Huwairith",
+            "text": "Prophet said (to two persons), \"Whenever the prayer time becomes due, you should pronounce Adhan and then Iqama and the older of you should lead the prayer",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
