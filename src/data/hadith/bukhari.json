@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 655,
+      "last": 656,
       "hadith": [
         {
           "n": 603,
@@ -28117,6 +28117,46 @@
           "takhrij": {
             "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٥٥",
             "en": "Sahih al-Bukhari, Call to Prayers, hadith 655"
+          },
+          "en": {
+            "narrator": "Humaid",
+            "text": "Anas said, \"The Prophet (ﷺ) said, 'O Bani Salima! Don't you think that for every step of yours (that you take towards the mosque) there is a reward (while coming for prayer)?\" Mujahid said: \"Regarding Allah's Statement: \"We record that which they have sent before (them), and their traces\" (36.12). 'Their traces' means 'their steps.' \" And Anas said that the people of Bani Salima wanted to shift to a place near the Prophet (ﷺ) but Allah's Messenger (ﷺ) disliked the idea of leaving their houses uninhabited and said, \"Don't you think that you will get the reward for your footprints.\" Mujahid said, \"Their foot prints mean their foot steps and their going on foot",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 656,
+          "bab": {
+            "ar": "باب احتساب الآثار",
+            "en": "Seeking the reward for one’s footsteps"
+          },
+          "isnad": "وَقَالَ ابْنُ أَبِي مَرْيَمَ : أَخْبَرَنَا يَحْيَى بْنُ أَيُّوبَ : حَدَّثَنِي حُمَيْدٌ : حَدَّثَنِي أَنَسٌ :",
+          "matn": "أَنَّ بَنِي سَلِمَةَ أَرَادُوا أَنْ يَتَحَوَّلُوا عَنْ مَنَازِلِهِمْ ، فَيَنْزِلُوا قَرِيبًا مِنَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، قَالَ: فَكَرِهَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يُعْرُوا ، فَقَالَ: أَلَا تَحْتَسِبُونَ آثَارَكُمْ؟ قَالَ مُجَاهِدٌ : خُطَاهُمْ آثَارُهُمْ ، أَنْ يُمْشَى فِي الْأَرْضِ بِأَرْجُلِهِمْ .",
+          "gharib": [
+            {
+              "word": "يُعْرُوا",
+              "meaning": "يتركوا نواحي المدينة خالية من السكان. ولفظ «المدينة» في حاشية الشاهد المطبوع.",
+              "source": "https://hadith.dev/service-content/345919"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٥٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 656"
           },
           "en": {
             "narrator": "Humaid",

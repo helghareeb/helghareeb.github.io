@@ -6981,5 +6981,20 @@
       "text": "Anas reported that the Prophet ﷺ said, “O Banū Salimah, will you not seek the reward for your footsteps?” On the words “We record what they sent ahead and the traces they left,” Mujāhid said that the traces were their footsteps.",
       "source": "Translation from the numbered Arabic report and al-Bukhārī’s following citation of Mujāhid in the Sultanate edition, volume 1, page 132. The source translation below includes the following report."
     }
+  },
+  "656": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٣ وما بعدها، https://hadith.dev/service-content/345919",
+    "sharh": "أراد بنو سَلِمة الانتقال من منازلهم البعيدة ليقربوا من النبي ﷺ، فبيّن لهم أن خُطاهم مما يُحتسب. وفسّر مجاهد آثارهم في هذه الرواية بخطاهم في الأرض.",
+    "fawaid": [
+      "ذكر ابن حجر أن طريق ابن أبي مريم عقب الطريق السابق يُبيّن تصريح حُميد بالسماع من أنس.",
+      "تُحفظ رواية «أَنْ يُعْرُوا» كما في سطر السلطانية، ولفظ «المدينة» في حاشيتها وفي متن فتح الباري. وذكر ابن حجر لفظ «منازلهم» في رواية الكُشْمِيهَني.",
+      "أورد البخاري قصة بني سَلِمة أيضًا في كتاب فضائل المدينة، وبيّن ابن حجر وجه اختلاف الترجمتين هناك."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "text": "Anas reported that Banū Salimah wanted to leave their homes and settle nearer the Prophet ﷺ. The Messenger of God ﷺ disliked that they should leave the area deserted and said, “Will you not seek reward for your footsteps?” Mujāhid explained that their traces were their footsteps as they walked on the ground.",
+      "source": "Translation of the separate report in the Sultanate edition, vol. 1, p. 132."
+    }
   }
 }
