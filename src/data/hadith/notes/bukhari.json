@@ -6852,5 +6852,27 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 647.",
       "status": "review"
     }
+  },
+  "648": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٣٧، https://turath.io/book/1673?page=1216",
+    "sharh": "روى أبو هريرة فضل صلاة الجماعة واجتماع ملائكة الليل والنهار في صلاة الفجر، ثم قرأ من سورة الإسراء استشهادًا بذلك.",
+    "fawaid": [
+      "بيّن ابن حجر أن ذكر اجتماع الملائكة هو وجه تخصيص صلاة الفجر في ترجمة هذا الباب.",
+      "الاستشهاد بآخر الآية الثامنة والسبعين من سورة الإسراء من كلام أبي هريرة بعد المتن المرفوع. تليه رواية ابن عمر برقم مستقل."
+    ],
+    "quran": [
+      {
+        "original": "{إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا}",
+        "uthmani": "إِنَّ قُرۡءَانَ ٱلۡفَجۡرِ كَانَ مَشۡهُودࣰا",
+        "reference": "الإسراء، ٧٨ (برواية حفص)",
+        "sourceUrl": "https://qurancomplex.gov.sa/quran-dev/"
+      }
+    ],
+    "projectTranslation": {
+      "text": "Abū Hurayrah heard the Messenger of Allah ﷺ say: “Prayer together surpasses the prayer of one of you alone by twenty-five parts. The angels of the night and the angels of the day gather at the Fajr prayer.” Abū Hurayrah then said, “Recite, if you wish: Indeed, the recitation at dawn is witnessed.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 648.",
+      "status": "review"
+    }
   }
 }

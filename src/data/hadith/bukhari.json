@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 647,
+      "last": 648,
       "hadith": [
         {
           "n": 603,
@@ -27802,6 +27802,46 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "Allah's Messenger (ﷺ) said, \"The reward of the prayer offered by a person in congregation is twenty five times greater than that of the prayer offered in one's house or in the market (alone). And this is because if he performs ablution and does it perfectly and then proceeds to the mosque with the sole intention of praying, then for every step he takes towards the mosque, he is upgraded one degree in reward and his one sin is taken off (crossed out) from his accounts (of deeds). When he offers his prayer, the angels keep on asking Allah's Blessings and Allah's forgiveness for him as long as he is (staying) at his Musalla. They say, 'O Allah! Bestow Your blessings upon him, be Merciful and kind to him.' And one is regarded in prayer as long as one is waiting for the prayer",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 648,
+          "bab": {
+            "ar": "باب فضل صلاة الفجر في جماعة",
+            "en": "The merit of the Fajr prayer in congregation"
+          },
+          "isnad": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي سَعِيدُ بْنُ الْمُسَيَّبِ، وَأَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ أَنَّ أَبَا هُرَيْرَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ",
+          "matn": "تَفْضُلُ صَلاَةُ الْجَمِيعِ صَلاَةَ أَحَدِكُمْ وَحْدَهُ بِخَمْسٍ وَعِشْرِينَ جُزْءًا، وَتَجْتَمِعُ مَلاَئِكَةُ اللَّيْلِ وَمَلاَئِكَةُ النَّهَارِ فِي صَلاَةِ الْفَجْرِ . ثُمَّ يَقُولُ أَبُو هُرَيْرَةَ فَاقْرَءُوا إِنْ شِئْتُمْ {إِنَّ قُرْآنَ الْفَجْرِ كَانَ مَشْهُودًا}",
+          "gharib": [
+            {
+              "word": "صَلَاةُ الْجَمِيعِ",
+              "meaning": "صلاة الجماعة.",
+              "source": "https://turath.io/book/1673?page=1216"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٤٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 648"
+          },
+          "en": {
+            "narrator": "Abu Salama bin `Abdur Rahman",
+            "text": "Abu Huraira said, \"I heard Allah's Messenger (ﷺ) saying, 'The reward of a prayer in congregation is twenty five times greater than that of a prayer offered by a person alone. The angels of the night and the angels of the day gather at the time of Fajr prayer.' \" Abu Huraira then added, \"Recite the Holy Book if you wish, for \"Indeed, the recitation of the Qur'an in the early dawn (Fajr prayer) is ever witnessed.\" (17:)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
