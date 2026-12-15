@@ -6838,5 +6838,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 646.",
       "status": "review"
     }
+  },
+  "647": {
+    "status": "review",
+    "source": "صحيح البخاري، حديث ٦٤٧، https://sunnah.com/bukhari:647، وفتح الباري، ٢/١٣١، https://turath.io/book/1673?page=1210",
+    "sharh": "يروي أبو هريرة فضل صلاة الجماعة، ويذكر رفع الدرجات وحط الخطايا لمن أحسن الوضوء وقصد الصلاة، ودعاء الملائكة للمصلّي في مصلاه.",
+    "fawaid": [
+      "ذُكر إحسان الوضوء وقصد الصلاة قبل ذكر فضل الخطوات إلى المسجد.",
+      "شبّه الحديث منتظر الصلاة بالمصلّي في الأجر، ونصّ على دعاء الملائكة له ما دام في مصلاه."
+    ],
+    "projectTranslation": {
+      "text": "Abū Hurayrah reported that the Messenger of Allah ﷺ said: “A man’s prayer in congregation is multiplied twenty-five times over his prayer at home or in the market. When he performs ablution well and goes out to the mosque solely to pray, every step raises him a degree and removes a sin. Once he prays, the angels continue to pray for him as long as he remains where he prayed, saying, ‘O Allah, bless him. O Allah, have mercy on him.’ Each of you remains in prayer for as long as he waits for the prayer.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 647.",
+      "status": "review"
+    }
   }
 }
