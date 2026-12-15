@@ -6696,5 +6696,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 636.",
       "status": "review"
     }
+  },
+  "637": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب متى يقوم الناس إذا رأوا الإمام، https://babelmadina.com/livre/s_fathbari/462",
+    "sharh": "نهى النبي ﷺ المصلّين عن القيام بمجرد الإقامة حتى يروه خارجًا إليهم.",
+    "fawaid": [
+      "الإقامة قد تبدأ قبل أن يرى المصلّون الإمام.",
+      "ذكر ابن حجر أن الحديث لم يخصّ القيام بكلمة معينة من الإقامة عند رؤية الإمام."
+    ],
+    "projectTranslation": {
+      "text": "When the iqāmah is called, do not stand until you see me.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 637.",
+      "status": "review"
+    }
   }
 }

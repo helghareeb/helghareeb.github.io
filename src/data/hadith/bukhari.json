@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 636,
+      "last": 637,
       "hadith": [
         {
           "n": 603,
@@ -27338,6 +27338,50 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "The Prophet (ﷺ) said, \"When you hear the Iqama, proceed to offer the prayer with calmness and solemnity and do not make haste. And pray whatever you are able to pray and complete whatever you have missed",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 637,
+          "bab": {
+            "ar": "باب متى يقوم الناس إذا رأوا الإمام عند الإقامة"
+          },
+          "isnad": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، قَالَ حَدَّثَنَا هِشَامٌ، قَالَ كَتَبَ إِلَىَّ يَحْيَى عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ﷺ",
+          "matn": "إِذَا أُقِيمَتِ الصَّلاَةُ فَلاَ تَقُومُوا حَتَّى تَرَوْنِي.",
+          "gharib": [
+            {
+              "word": "أُقِيمَتِ الصَّلاَةُ",
+              "meaning": "قيلت ألفاظ الإقامة للصلاة.",
+              "source": "https://babelmadina.com/livre/s_fathbari/462"
+            },
+            {
+              "word": "حَتَّى تَرَوْنِي",
+              "meaning": "حتى تروني خارجًا إليكم.",
+              "source": "https://babelmadina.com/livre/s_fathbari/462"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٣٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 637"
+          },
+          "en": {
+            "narrator": "`Abdullah bin Abi Qatada",
+            "text": "My father said. \"Allah's Messenger (ﷺ) said, 'If the Iqama is pronounced then do not stand for the prayer till you see me (in front of you)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
