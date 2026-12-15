@@ -6532,5 +6532,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 625. Ibn Ḥajar explains the short interval in Fatḥ al-Bārī, 2/106 and following.",
       "status": "review"
     }
+  },
+  "626": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب من انتظر الإقامة، https://babelmadina.com/livre/s_fathbari/456",
+    "sharh": "تذكر عائشة أن النبي ﷺ كان يصلّي ركعتي الفجر بعد تبيّن الصبح وفراغ المؤذن من الأذان، ثم يضطجع حتى يأتيه المؤذّن للإقامة.",
+    "fawaid": [
+      "وصف الحديث ركعتي الفجر بالخفة، وذكر أنهما بعد تبيّن الفجر.",
+      "موضع الشاهد للباب انتظار النبي ﷺ مجيء المؤذّن للإقامة بعد الركعتين.",
+      "فسّر ابن حجر الأولى بأذان دخول الوقت باعتبار الإقامة، مع تمييزه عن النداء قبل الفجر."
+    ],
+    "projectTranslation": {
+      "text": "ʿĀʾishah reported that after dawn had become clear, when the caller finished the dawn call to prayer, the Messenger of Allah stood and prayed two brief rakʿahs before the dawn prayer. He then lay on his right side until the caller came to him for the iqāmah.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 626. For “the first call,” see Ibn Ḥajar, Fatḥ al-Bārī, chapter on waiting for the iqāmah.",
+      "status": "review"
+    }
   }
 }

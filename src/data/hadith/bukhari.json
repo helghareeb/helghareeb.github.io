@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 625,
+      "last": 626,
       "hadith": [
         {
           "n": 603,
@@ -26834,6 +26834,50 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "\"When the Mu'adh-dhin pronounced the Adhan, some of the companions of the Prophet (ﷺ) would proceed to the pillars of the mosque (for the prayer) till the Prophet (ﷺ) arrived and in this way they used to pray two rak`at before the Maghrib prayer. There used to be a little time between the Adhan and the Iqama.\" Shu`ba said, \"There used to be a very short interval between the two (Adhan and Iqama)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 626,
+          "bab": {
+            "ar": "باب من انتظر الإقامة"
+          },
+          "isnad": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، أَنَّ عَائِشَةَ، قَالَتْ",
+          "matn": "كَانَ رَسُولُ اللَّهِ ﷺ إِذَا سَكَتَ الْمُؤَذِّنُ بِالأُولَى مِنْ صَلاَةِ الْفَجْرِ قَامَ فَرَكَعَ رَكْعَتَيْنِ خَفِيفَتَيْنِ قَبْلَ صَلاَةِ الْفَجْرِ بَعْدَ أَنْ يَسْتَبِينَ الْفَجْرُ، ثُمَّ اضْطَجَعَ عَلَى شِقِّهِ الأَيْمَنِ حَتَّى يَأْتِيَهُ الْمُؤَذِّنُ لِلإِقَامَةِ.",
+          "gharib": [
+            {
+              "word": "سَكَتَ الْمُؤَذِّنُ",
+              "meaning": "فرغ المؤذّن من الأذان وسكت بعده.",
+              "source": "https://babelmadina.com/livre/s_fathbari/456"
+            },
+            {
+              "word": "بِالأُولَى",
+              "meaning": "أذان دخول وقت الفجر، وهو النداء الأول باعتبار الإقامة.",
+              "source": "https://babelmadina.com/livre/s_fathbari/456"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٢٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 626"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "Allah's Messenger (ﷺ) used to pray two light rak`at before the morning (compulsory) prayer after the day dawned and the Mu'adh-dhin had finished his Adhan. He then would lie on his right side till the Mu'adh-dhin came to pronounce the Iqama",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
