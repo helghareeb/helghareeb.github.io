@@ -6824,5 +6824,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 645.",
       "status": "review"
     }
+  },
+  "646": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٣١، https://turath.io/book/1673?page=1210، وصحيح البخاري، حديث ٦٤٦، https://sunnah.com/bukhari:646",
+    "sharh": "في رواية أبي سعيد الخدري أن صلاة الجماعة تزيد على صلاة المنفرد بخمس وعشرين درجة.",
+    "fawaid": [
+      "إسناد هذا الحديث من طريق الليث عن ابن الهاد عن عبد الله بن خباب. وهو طريق مستقل عن حديث ابن عمر قبله.",
+      "يرد في الرواية التالية، عن أبي هريرة، لفظ خمسة وعشرين ضعفًا مع تفصيل فضل الوضوء والخطوات وانتظار الصلاة."
+    ],
+    "projectTranslation": {
+      "text": "Abū Saʿīd al-Khudrī heard the Prophet ﷺ say: “Prayer in congregation surpasses the prayer of someone praying alone by twenty-five degrees.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 646.",
+      "status": "review"
+    }
   }
 }

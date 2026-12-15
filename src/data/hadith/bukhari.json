@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 645,
+      "last": 646,
       "hadith": [
         {
           "n": 603,
@@ -27724,6 +27724,45 @@
           "en": {
             "narrator": "`Abdullah bin `Umar",
             "text": "Allah's Messenger (ﷺ) said, \"The prayer in congregation is twenty seven times superior to the prayer offered by a person alone",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 646,
+          "bab": {
+            "ar": "باب فضل صلاة الجماعة"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا اللَّيْثُ، حَدَّثَنِي ابْنُ الْهَادِ، عَنْ عَبْدِ اللَّهِ بْنِ خَبَّابٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّهُ سَمِعَ النَّبِيَّ ﷺ يَقُولُ",
+          "matn": "صَلاَةُ الْجَمَاعَةِ تَفْضُلُ صَلاَةَ الْفَذِّ بِخَمْسٍ وَعِشْرِينَ دَرَجَةً.",
+          "gharib": [
+            {
+              "word": "الْفَذِّ",
+              "meaning": "المنفرد في صلاته.",
+              "source": "https://turath.io/book/1673?page=1210"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٤٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 646"
+          },
+          "en": {
+            "narrator": "Abu Sa`id Al-Khudri",
+            "text": "The Prophet (ﷺ) said, \"The prayer in congregation is twenty five times superior to the prayer offered by a person alone",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
