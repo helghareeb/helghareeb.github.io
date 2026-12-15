@@ -6916,5 +6916,47 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 651.",
       "status": "review"
     }
+  },
+  "652": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٢، https://hadith.dev/service-content/345917",
+    "sharh": "ذكر البخاري في أول سياق قتيبة عن مالك قصة الرجل الذي أخّر غصنَ الشوك عن الطريق، فغفر الله له.",
+    "fawaid": [
+      "هذه القصة أول الأحاديث الثلاثة التي جمعها قتيبة في هذا السياق، كما بيّن ابن حجر.",
+      "هذا الموضع جزء من سياق واحد بإسناد قتيبة عن مالك في الأحاديث ٦٥٢–٦٥٤. تظهر هنا قطعة المتن بحسب ترقيم الشاهد، وتبقى الترجمة الإنجليزية المرجعية بنصها المجموع."
+    ],
+    "projectTranslation": {
+      "text": "While a man was walking along a road, he found a thorny branch in the road and moved it aside. God accepted his deed and forgave him.",
+      "source": "Translation from the separately numbered Arabic passages in the Sultanate edition of Sahih al-Bukhari, volume 1, page 132. The source translation below covers the complete 652–654 group.",
+      "status": "review"
+    }
+  },
+  "653": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٢، https://hadith.dev/service-content/345917",
+    "sharh": "جمع هذا الموضع ذكرَ أصنافٍ من الشهداء، ثم الترغيبَ في الأذان والصف الأول.",
+    "fawaid": [
+      "يتصل قوله «ولو يعلمون ما في التهجير» في الرقم التالي بسياق الترغيب هنا.",
+      "هذا الموضع جزء من سياق واحد بإسناد قتيبة عن مالك في الأحاديث ٦٥٢–٦٥٤. تظهر هنا قطعة المتن بحسب ترقيم الشاهد، وتبقى الترجمة الإنجليزية المرجعية بنصها المجموع."
+    ],
+    "projectTranslation": {
+      "text": "Then he said, ‘The martyrs are five: one who dies of plague, one who dies of a disease of the abdomen, one who drowns, one who dies under a collapse, and one who is martyred in the cause of God.’ He also said, ‘If people knew the reward for the call to prayer and the first row, and could obtain them only by drawing lots, they would draw lots for them.’",
+      "source": "Translation from the separately numbered Arabic passages in the Sultanate edition of Sahih al-Bukhari, volume 1, page 132. The source translation below covers the complete 652–654 group.",
+      "status": "review"
+    }
+  },
+  "654": {
+    "status": "review",
+    "source": "ابن رجب، فتح الباري، ٤/٤٠، https://hadith.dev/service-content/391136",
+    "sharh": "هذا تمام السياق الذي بدأ في ٦٥٣ بفضل الأذان والصف الأول. وفيه فضل التبكير للظهر وشهود العشاء والفجر.",
+    "fawaid": [
+      "فسّر ابن رجب التهجير في هذا الموضع بالتبكير إلى المساجد لصلاة الظهر.",
+      "هذا الموضع جزء من سياق واحد بإسناد قتيبة عن مالك في الأحاديث ٦٥٢–٦٥٤. تظهر هنا قطعة المتن بحسب ترقيم الشاهد، وتبقى الترجمة الإنجليزية المرجعية بنصها المجموع."
+    ],
+    "projectTranslation": {
+      "text": "‘If they knew the reward for going early to the noon prayer, they would race to it. And if they knew the reward for the night and dawn prayers, they would come to them even if they had to crawl.’",
+      "source": "Translation from the separately numbered Arabic passages in the Sultanate edition of Sahih al-Bukhari, volume 1, page 132. The source translation below covers the complete 652–654 group.",
+      "status": "review"
+    }
   }
 }
