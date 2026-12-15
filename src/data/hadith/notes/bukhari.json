@@ -6592,5 +6592,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 629.",
       "status": "review"
     }
+  },
+  "630": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١١١، https://www.islamweb.net/ar/library/content/52/1183/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة",
+    "sharh": "أتى مالك بن الحويرث وصاحبه النبي ﷺ وهما يريدان السفر، فأرشدهما إلى الأذان ثم الإقامة، وإلى أن يتقدّم أكبرهما للإمامة.",
+    "fawaid": [
+      "ذكر الأذان ثم الإقامة عند الصلاة في السفر.",
+      "تقديم الأكبر للإمامة في هذه الواقعة.",
+      "بيّن ابن حجر أن أحد الرجلين مالك، وذكر أنه لم يقف على تسمية صاحبه في طرق الحديث."
+    ],
+    "projectTranslation": {
+      "text": "Two men came to the Prophet intending to travel. He said, “When you two set out, give the call to prayer, then give the iqāmah, and let the elder of you two lead the prayer.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 630.",
+      "status": "review"
+    }
   }
 }

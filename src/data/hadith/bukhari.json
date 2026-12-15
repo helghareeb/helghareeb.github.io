@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 629,
+      "last": 630,
       "hadith": [
         {
           "n": 603,
@@ -27015,6 +27015,55 @@
           "en": {
             "narrator": "Abu Dhar",
             "text": "We were in the company of the Prophet (ﷺ) on a journey and the Mu'adh-dhin wanted to pronounce the Adhan for the (Zuhr) prayer. The Prophet (ﷺ) said to him, \"Let it become cooler.\" Then he again wanted to pronounce the Adhan but the Prophet; said to him, \"Let it become cooler.\" The Mu'adh-dhin again wanted to pronounce the Adhan for the prayer but the Prophet (ﷺ) said, \"Let it become cooler,\" till the shadows of the hillocks become equal to their sizes. The Prophet (ﷺ) added, \"The severity of the heat is from the raging of Hell",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 630,
+          "bab": {
+            "ar": "باب الأذان للمسافر إذا كانوا جماعة والإقامة وكذلك بعرفة وجمع وقول المؤذن الصلاة في الرحال في الليلة الباردة أو المطيرة"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلاَبَةَ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ، قَالَ",
+          "matn": "أَتَى رَجُلاَنِ النَّبِيَّ ﷺ يُرِيدَانِ السَّفَرَ فَقَالَ النَّبِيُّ ﷺ  إِذَا أَنْتُمَا خَرَجْتُمَا فَأَذِّنَا ثُمَّ أَقِيمَا ثُمَّ لِيَؤُمَّكُمَا أَكْبَرُكُمَا.",
+          "gharib": [
+            {
+              "word": "فَأَذِّنَا",
+              "meaning": "أعلنا وقت الصلاة بالأذان.",
+              "source": "https://www.islamweb.net/amp/ar/library/content/302/888/باب-الأذان-للمسافرين-إذا-كانوا-جماعة-والإقامة-وكذلك-بعرفة-وجمع-وقول-المؤذن-الصلاة-في-الرحال"
+            },
+            {
+              "word": "أَقِيمَا",
+              "meaning": "أتيا بالإقامة قبل الشروع في الصلاة.",
+              "source": "https://www.islamweb.net/amp/ar/library/content/302/888/باب-الأذان-للمسافرين-إذا-كانوا-جماعة-والإقامة-وكذلك-بعرفة-وجمع-وقول-المؤذن-الصلاة-في-الرحال"
+            },
+            {
+              "word": "لِيَؤُمَّكُمَا",
+              "meaning": "ليتقدّم أحدكما للصلاة إمامًا.",
+              "source": "https://www.islamweb.net/ar/library/content/52/1183/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٣٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 630"
+          },
+          "en": {
+            "narrator": "Malik bin Huwairith",
+            "text": "Two men came to the Prophet (ﷺ) with the intention of a journey. The Prophet (ﷺ) said, \"When (both of) you set out, pronounce Adhan and then Iqama and the oldest of you should lead the prayer",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
