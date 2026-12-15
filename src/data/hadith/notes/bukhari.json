@@ -6652,5 +6652,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 633.",
       "status": "review"
     }
+  },
+  "634": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب التفات المؤذّن، https://scribetools.com/ar/library/six-books/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-%D9%84%D8%A7%D8%A8%D9%86-%D8%AD%D8%AC%D8%B1/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-4-fcbc20d4/text/0004",
+    "sharh": "رأى أبو جحيفة بلالًا يؤذّن، فتابع ببصره حركة فمه إلى الناحيتين.",
+    "fawaid": [
+      "بيّن ابن حجر أن الناحيتين هما اليمين والشمال.",
+      "ذكرت رواية وكيع عند مسلم أن الالتفات يقع عند الحيعلتين.",
+      "آثار صدر الباب شواهد لفهم الترجمة، ولكل واحد منها عزوه."
+    ],
+    "projectTranslation": {
+      "text": "He saw Bilāl giving the call to prayer, and he watched Bilāl turn his mouth from side to side as he called. He told us that, on a cold or rainy night while travelling, the Messenger of God would tell the caller to give the call to prayer and then say, “Pray where you are staying.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 634.",
+      "status": "review"
+    }
   }
 }

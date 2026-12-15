@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 633,
+      "last": 634,
       "hadith": [
         {
           "n": 603,
@@ -27206,6 +27206,50 @@
           "en": {
             "narrator": "`Aun bin Abi Juhaifa",
             "text": "My father said, \"I saw Allah's Messenger (ﷺ) at a place called Al-Abtah. Bilal came and informed him about the prayer and then came out with a short spear (or stick) and planted it in front of Allah's Messenger (ﷺ) at Al-Abtah and pronounced the Iqama",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 634,
+          "bab": {
+            "ar": "باب هل يتتبع المؤذن فاه ها هنا وها هنا وهل يلتفت في الأذان"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ عَوْنِ بْنِ أَبِي جُحَيْفَةَ، عَنْ أَبِيهِ،",
+          "matn": "أَنَّهُ رَأَى بِلاَلاً يُؤَذِّنُ فَجَعَلْتُ أَتَتَبَّعُ فَاهُ هَا هُنَا وَهَا هُنَا بِالأَذَانِ.",
+          "gharib": [
+            {
+              "word": "أَتَتَبَّعُ فَاهُ",
+              "meaning": "أتابع ببصري حركة فمه في أذانه.",
+              "source": "https://scribetools.com/ar/library/six-books/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-%D9%84%D8%A7%D8%A8%D9%86-%D8%AD%D8%AC%D8%B1/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-4-fcbc20d4/text/0004"
+            },
+            {
+              "word": "هَا هُنَا وَهَا هُنَا",
+              "meaning": "إلى جهة اليمين وإلى جهة الشمال.",
+              "source": "https://scribetools.com/ar/library/six-books/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-%D9%84%D8%A7%D8%A8%D9%86-%D8%AD%D8%AC%D8%B1/%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-4-fcbc20d4/text/0004"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٣٤",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 634"
+          },
+          "en": {
+            "narrator": "`Aun bin Abi Juhaifa",
+            "text": "My father said, \"I saw Bilal turning his face from side to side while pronouncing the Adhan for the prayer",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
