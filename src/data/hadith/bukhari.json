@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 627,
+      "last": 628,
       "hadith": [
         {
           "n": 603,
@@ -26922,6 +26922,50 @@
           "en": {
             "narrator": "`Abdullah bin Mughaffal",
             "text": "The prophet said, \"There is a prayer between the two Adhans (Adhan and Iqama), there is a prayer between the two Adhans.\" And then while saying it the third time he added, \"For the one who wants to (pray)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 628,
+          "bab": {
+            "ar": "باب من قال ليؤذن في السفر مؤذن واحد"
+          },
+          "isnad": "حَدَّثَنَا مُعَلَّى بْنُ أَسَدٍ، قَالَ حَدَّثَنَا وُهَيْبٌ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلاَبَةَ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ،",
+          "matn": "أَتَيْتُ النَّبِيَّ ﷺ فِي نَفَرٍ مِنْ قَوْمِي فَأَقَمْنَا عِنْدَهُ عِشْرِينَ لَيْلَةً، وَكَانَ رَحِيمًا رَفِيقًا، فَلَمَّا رَأَى شَوْقَنَا إِلَى أَهَالِينَا قَالَ  ارْجِعُوا فَكُونُوا فِيهِمْ وَعَلِّمُوهُمْ وَصَلُّوا، فَإِذَا حَضَرَتِ الصَّلاَةُ فَلْيُؤَذِّنْ لَكُمْ أَحَدُكُمْ وَلْيَؤُمَّكُمْ أَكْبَرُكُمْ.",
+          "gharib": [
+            {
+              "word": "نَفَرٍ",
+              "meaning": "جماعة قليلة من قوم مالك بن الحويرث.",
+              "source": "https://babelmadina.com/livre/s_fathbari/457"
+            },
+            {
+              "word": "وَلْيَؤُمَّكُمْ أَكْبَرُكُمْ",
+              "meaning": "ليتقدّم أكبركم سنًّا للإمامة. يذكر ابن حجر ذلك في سياق القوم المذكورين في الخبر.",
+              "source": "https://babelmadina.com/livre/s_fathbari/457"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٢٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 628"
+          },
+          "en": {
+            "narrator": "Malik bin Huwairith",
+            "text": "I came to the Prophet (ﷺ) with some men from my tribe and stayed with him for twenty nights. He was kind and merciful to us. When he realized our longing for our families, he said to us, \"Go back and stay with your families and teach them the religion, and offer the prayer and one of you should pronounce the Adhan for the prayer when its time is due and the oldest one amongst you should lead the prayer",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

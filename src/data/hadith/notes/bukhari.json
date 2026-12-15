@@ -6562,5 +6562,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 627. Here the two calls are the adhān and the iqāmah, as explained in Fatḥ al-Bārī.",
       "status": "review"
     }
+  },
+  "628": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١١٠، باب من قال ليؤذن في السفر مؤذن واحد، https://babelmadina.com/livre/s_fathbari/457",
+    "sharh": "أقام مالك بن الحويرث ونفر من قومه عند النبي ﷺ، ثم أمرهم بالرجوع إلى أهليهم وتعليمهم والصلاة فيهم. وجعل النداء عند حضور الصلاة لأحدهم والإمامة لأكبرهم.",
+    "fawaid": [
+      "وجه مطابقة الحديث للباب إسناد الأذان إلى واحد من الجماعة، كما قرّره ابن حجر في شرحه.",
+      "جمع الخبر بين رجوع المتعلّمين إلى أهلهم وتعليمهم وإقامة الصلاة.",
+      "يثبت لفظ هذه الرواية، ولها طرق أخرى في الصحيح بسياقات أوسع."
+    ],
+    "projectTranslation": {
+      "text": "I came to the Prophet with a group of my people, and we stayed with him for twenty nights. He was merciful and gentle. When he saw how we longed for our families, he said, “Go back and stay with them, teach them, and pray. When the time for prayer comes, let one of you give the call to prayer, and let the eldest of you lead it.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 628.",
+      "status": "review"
+    }
   }
 }
