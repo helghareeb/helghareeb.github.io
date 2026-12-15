@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 632,
+      "last": 633,
       "hadith": [
         {
           "n": 603,
@@ -27157,6 +27157,55 @@
           "en": {
             "narrator": "Nafi`",
             "text": "Once in a cold night, Ibn `Umar pronounced the Adhan for the prayer at Dajnan (the name of a mountain) and then said, \"Pray at your homes\", and informed us that Allah's Messenger (ﷺ) used to tell the Mu'adh-dhin to pronounce Adhan and say, \"Pray at your homes\" at the end of the Adhan on a rainy or a very cold night during the journey",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 633,
+          "bab": {
+            "ar": "باب الأذان للمسافر إذا كانوا جماعة والإقامة وكذلك بعرفة وجمع وقول المؤذن الصلاة في الرحال في الليلة الباردة أو المطيرة"
+          },
+          "isnad": "حَدَّثَنَا إِسْحَاقُ، قَالَ أَخْبَرَنَا جَعْفَرُ بْنُ عَوْنٍ، قَالَ حَدَّثَنَا أَبُو الْعُمَيْسِ، عَنْ عَوْنِ بْنِ أَبِي جُحَيْفَةَ، عَنْ أَبِيهِ، قَالَ",
+          "matn": "رَأَيْتُ رَسُولَ اللَّهِ ﷺ بِالأَبْطَحِ فَجَاءَهُ بِلاَلٌ فَآذَنَهُ بِالصَّلاَةِ، ثُمَّ خَرَجَ بِلاَلٌ بِالْعَنَزَةِ حَتَّى رَكَزَهَا بَيْنَ يَدَىْ رَسُولِ اللَّهِ ﷺ بِالأَبْطَحِ وَأَقَامَ الصَّلاَةَ.",
+          "gharib": [
+            {
+              "word": "فَآذَنَهُ",
+              "meaning": "أعلمه بالصلاة.",
+              "source": "https://www.islamweb.net/ar/library/content/52/1188/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة"
+            },
+            {
+              "word": "بِالْعَنَزَةِ",
+              "meaning": "العَنَزة حربة قصيرة.",
+              "source": "https://www.islamweb.net/ar/library/content/52/934/باب-الصلاة-إلى-العنزة"
+            },
+            {
+              "word": "رَكَزَهَا",
+              "meaning": "غرزها في الأرض.",
+              "source": "https://www.islamweb.net/ar/library/content/52/1188/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٣٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 633"
+          },
+          "en": {
+            "narrator": "`Aun bin Abi Juhaifa",
+            "text": "My father said, \"I saw Allah's Messenger (ﷺ) at a place called Al-Abtah. Bilal came and informed him about the prayer and then came out with a short spear (or stick) and planted it in front of Allah's Messenger (ﷺ) at Al-Abtah and pronounced the Iqama",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

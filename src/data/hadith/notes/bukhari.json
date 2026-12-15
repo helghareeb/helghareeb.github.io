@@ -6637,5 +6637,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 632.",
       "status": "review"
     }
+  },
+  "633": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب الأذان للمسافر، https://www.islamweb.net/ar/library/content/52/1188/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة",
+    "sharh": "رأى أبو جحيفة النبي ﷺ بالأبطح. أعلمه بلال بالصلاة، ثم غرز العنزة أمامه وأقام الصلاة.",
+    "fawaid": [
+      "في الخبر إقامة الصلاة في السفر.",
+      "تُستعمل العنزة سترة أمام المصلّي.",
+      "عيّن ابن حجر الأبطح موضعًا قريبًا من مكّة وبيّن وجه إيراد الحديث في الباب."
+    ],
+    "projectTranslation": {
+      "text": "I saw the Messenger of God at al-Abṭaḥ. Bilāl came and told him it was time for prayer. Bilāl then went out with a short spear, planted it in front of the Messenger of God at al-Abṭaḥ, and gave the iqāmah. He told us that, on a cold or rainy night while travelling, the Messenger of God would tell the caller to give the call to prayer and then say, “Pray where you are staying.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 633.",
+      "status": "review"
+    }
   }
 }
