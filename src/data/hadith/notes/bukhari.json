@@ -7072,5 +7072,20 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 661. Sultanate edition, vol. 1, p. 133.",
       "text": "Anas was asked, “Did the Messenger of Allah wear a ring?” He replied, “Yes. One night he delayed the evening prayer until midnight. After praying, he turned to face us and said, ‘The people have prayed and gone to sleep, and you have remained in prayer since you began waiting for it.’” Anas added, “It is as though I can still see the gleam of his ring.”"
     }
+  },
+  "662": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٧٣، https://hadith.dev/service-content/345929",
+    "sharh": "بيّن النبي ﷺ فضل من يأتي المسجد، وأن الله يهيّئ له نزله من الجنة مع كل غدوة وروحة. حمل ابن حجر هذا الفضل على من يأتيه للعبادة، والصلاة رأسها.",
+    "fawaid": [
+      "ذكر ابن حجر أن أصل الغدوّ الذهاب أول النهار، وأصل الرواح بعد الزوال، وأن اللفظين يُستعملان في مطلق الذهاب والرجوع توسعًا.",
+      "أُثبت «نُزُلَهُ» بلفظ سطر السلطانية ١/١٣٣، وفي الحاشية (١١) «نُزُلًا» بالتنكير. وعزا ابن حجر هذا الوجه إلى الكشميهني.",
+      "أُثبت «زيد بن أسلم» في الإسناد من السطر، وفُصل اختلاف تفريغ صدى في الاسم عن رواية متن الحديث."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 662. Sultanate edition, vol. 1, p. 133.",
+      "text": "Whoever goes to the mosque in the morning and in the afternoon, Allah prepares a welcome for him in Paradise each time he goes in the morning or in the afternoon."
+    }
   }
 }

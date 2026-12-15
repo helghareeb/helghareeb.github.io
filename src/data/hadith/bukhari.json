@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 661,
+      "last": 662,
       "hadith": [
         {
           "n": 603,
@@ -28376,6 +28376,51 @@
           "en": {
             "narrator": "Humaid",
             "text": "Anas was asked, \"Did Allah's Messenger (ﷺ) wear a ring?\" He said, \"Yes. Once he delayed the `Isha' prayer till midnight and after the prayer, he faced us and said, 'The people prayed and have slept and you remained in prayer as long as you waited for it.' \" Anas added, \"As if I were just now observing the glitter of his ring",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 662,
+          "bab": {
+            "ar": "باب فضل من غدا إلى المسجد ومن راح",
+            "en": "The virtue of going to the mosque in the morning and evening"
+          },
+          "isnad": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ قَالَ: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ قَالَ: أَخْبَرَنَا مُحَمَّدُ بْنُ مُطَرِّفٍ ، عَنْ زَيْدِ بْنِ أَسْلَمَ ، عَنْ عَطَاءِ بْنِ يَسَارٍ ، عَنْ أَبِي هُرَيْرَةَ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "مَنْ غَدَا إِلَى الْمَسْجِدِ وَرَاحَ ، أَعَدَّ اللهُ لَهُ نُزُلَهُ مِنَ الْجَنَّةِ ، كُلَّمَا غَدَا أَوْ رَاحَ .",
+          "gharib": [
+            {
+              "word": "نُزُلَهُ",
+              "meaning": "ما يُهيّأ للنازل من مكان ينزل فيه أو ضيافة تُعَدّ له.",
+              "source": "https://hadith.dev/service-content/345929"
+            },
+            {
+              "word": "أَعَدَّ",
+              "meaning": "هيّأَ.",
+              "source": "https://hadith.dev/service-content/345929"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٦٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 662"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "The Prophet (ﷺ) said, \"Allah will prepare for him who goes to the mosque (every) morning and in the afternoon (for the congregational prayer) an honorable place in Paradise with good hospitality for (what he has done) every morning and afternoon goings",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
