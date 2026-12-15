@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 624,
+      "last": 625,
       "hadith": [
         {
           "n": 603,
@@ -26790,6 +26790,50 @@
           "en": {
             "narrator": "`Abdullah bin Mughaffal Al-Muzani",
             "text": "Allah's Messenger (ﷺ) said thrice, \"There is a prayer between the two Adhans (Adhan and Iqama),\" and added, \"For the one who wants to pray",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 625,
+          "bab": {
+            "ar": "باب كم بين الأذان والإقامة ومن ينتظر الإقامة"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ حَدَّثَنَا غُنْدَرٌ، قَالَ حَدَّثَنَا شُعْبَةُ، قَالَ سَمِعْتُ عَمْرَو بْنَ عَامِرٍ الأَنْصَارِيَّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ",
+          "matn": "كَانَ الْمُؤَذِّنُ إِذَا أَذَّنَ قَامَ نَاسٌ مِنْ أَصْحَابِ النَّبِيِّ ﷺ يَبْتَدِرُونَ السَّوَارِيَ حَتَّى يَخْرُجَ النَّبِيُّ ﷺ وَهُمْ كَذَلِكَ يُصَلُّونَ الرَّكْعَتَيْنِ قَبْلَ الْمَغْرِبِ، وَلَمْ يَكُنْ بَيْنَ الأَذَانِ وَالإِقَامَةِ شَىْءٌ. قَالَ عُثْمَانُ بْنُ جَبَلَةَ وَأَبُو دَاوُدَ عَنْ شُعْبَةَ لَمْ يَكُنْ بَيْنَهُمَا إِلاَّ قَلِيلٌ.",
+          "gharib": [
+            {
+              "word": "يَبْتَدِرُونَ السَّوَارِيَ",
+              "meaning": "يتسابقون إلى أعمدة المسجد ليصلّوا عندها.",
+              "source": "https://babelmadina.com/livre/s_fathbari/455"
+            },
+            {
+              "word": "وَلَمْ يَكُنْ بَيْنَ الأَذَانِ وَالإِقَامَةِ شَىْءٌ",
+              "meaning": "أي لم يكن بينهما زمن كثير، وبيّن التعقيب أن بينهما وقتًا قليلًا.",
+              "source": "https://babelmadina.com/livre/s_fathbari/455"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٢٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 625"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "\"When the Mu'adh-dhin pronounced the Adhan, some of the companions of the Prophet (ﷺ) would proceed to the pillars of the mosque (for the prayer) till the Prophet (ﷺ) arrived and in this way they used to pray two rak`at before the Maghrib prayer. There used to be a little time between the Adhan and the Iqama.\" Shu`ba said, \"There used to be a very short interval between the two (Adhan and Iqama)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

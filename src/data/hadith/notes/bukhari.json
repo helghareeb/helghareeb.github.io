@@ -6516,5 +6516,21 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 624. The two calls are the adhan and the iqama.",
       "status": "review"
     }
+  },
+  "625": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٠٦ وما بعدها، https://babelmadina.com/livre/s_fathbari/455",
+    "sharh": "وصف أنس مسارعة بعض الصحابة إلى سواري المسجد ليصلّوا ركعتين قبل صلاة المغرب. وفهم ابن حجر من التعقيب أن المنفي طول الفاصل بين الأذان والإقامة، وأن الفاصل اليسير ثابت.",
+    "fawaid": [
+      "في الحديث بيان فعل بعض الصحابة في الركعتين قبل المغرب.",
+      "يفسّر التعقيب عن شعبة قِصَر ما بين أذان المغرب وإقامته في الواقعة.",
+      "ذكر ابن حجر أن استعجالهم إلى السواري يحتمل أنه لاتخاذها سترة في صلاة كل واحد منهم.",
+      "أثبتت طبعة الترقيم المعتمدة تتمة العنوان «ومن ينتظر الإقامة». ونبّه ابن حجر إلى أن لفظ الانتظار ورد في بعض الروايات على وجه يدخل ترجمة الباب التالي، ثم أفرد الصحيح ٦٢٦ في باب «من انتظر الإقامة»."
+    ],
+    "projectTranslation": {
+      "text": "Anas ibn Mālik said, “When the caller gave the adhān, some Companions of the Prophet hurried to the pillars and prayed two rakʿahs before Maghrib. When the Prophet came out, they were still praying. There was scarcely any time between the adhān and the iqāmah.” ʿUthmān ibn Jabalah and Abū Dāwūd reported from Shuʿbah, “There was only a short time between them.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 625. Ibn Ḥajar explains the short interval in Fatḥ al-Bārī, 2/106 and following.",
+      "status": "review"
+    }
   }
 }
