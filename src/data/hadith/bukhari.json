@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 650,
+      "last": 651,
       "hadith": [
         {
           "n": 603,
@@ -27922,6 +27922,46 @@
           "en": {
             "narrator": "Salim",
             "text": "I heard Um Ad-Darda' saying, \"Abu Ad-Darda' entered the house in an angry mood. I said to him. 'What makes you angry?' He replied, 'By Allah! I do not find the followers of Muhammad doing those good things (which they used to do before) except the offering of congregational prayer.\" (This happened in the last days of Abu Ad-Darda' during the rule of `Uthman)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 651,
+          "bab": {
+            "ar": "باب فضل صلاة الفجر في جماعة",
+            "en": "The merit of the Fajr prayer in congregation"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ، قَالَ حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ بُرَيْدِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ قَالَ النَّبِيُّ ﷺ",
+          "matn": "أَعْظَمُ النَّاسِ أَجْرًا فِي الصَّلاَةِ أَبْعَدُهُمْ فَأَبْعَدُهُمْ مَمْشًى، وَالَّذِي يَنْتَظِرُ الصَّلاَةَ حَتَّى يُصَلِّيَهَا مَعَ الإِمَامِ أَعْظَمُ أَجْرًا مِنَ الَّذِي يُصَلِّي ثُمَّ يَنَامُ.",
+          "gharib": [
+            {
+              "word": "مَمْشًى",
+              "meaning": "المسافة التي يمشيها المصلّي إلى المسجد.",
+              "source": "https://hadith.dev/service-content/345915"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٥١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 651"
+          },
+          "en": {
+            "narrator": "Abu Musa",
+            "text": "The Prophet (ﷺ) said, \"The people who get tremendous reward for the prayer are those who are farthest away (from the mosque) and then those who are next farthest and so on. Similarly one who waits to pray with the Imam has greater reward than one who prays and goes to bed",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

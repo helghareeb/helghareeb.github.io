@@ -6902,5 +6902,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 650.",
       "status": "review"
     }
+  },
+  "651": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٢، https://hadith.dev/service-content/345915",
+    "sharh": "ذكر أبو موسى عن النبي ﷺ فضل بُعد الممشى إلى المسجد، وفضل انتظار الصلاة حتى يؤدّيها المصلّي مع الإمام.",
+    "fawaid": [
+      "فسّر ابن حجر «أبعدهم فأبعدهم ممشًى» ببُعد طريقهم إلى المسجد.",
+      "ذكر ابن حجر أن مناسبة الحديث لباب فضل صلاة الفجر في جماعة تُستنبط من فضل المشي إليها والمشقّة في مفارقة النوم."
+    ],
+    "projectTranslation": {
+      "text": "Abū Mūsā reported that the Prophet ﷺ said, “The people who receive the greatest reward for prayer are those who walk farthest to it, then those who walk the next farthest. The one who waits to pray with the imam receives a greater reward than the one who prays and then sleeps.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 651.",
+      "status": "review"
+    }
   }
 }
