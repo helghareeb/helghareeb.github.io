@@ -6874,5 +6874,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 648.",
       "status": "review"
     }
+  },
+  "649": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٠، https://hadith.dev/service-content/345913، والمِزّي، تحفة الأشراف، ٦/٩٩، https://hadith.dev/service-content/917219",
+    "sharh": "أورد البخاري عقب حديث أبي هريرة طريق شعيب عن نافع عن ابن عمر في فضل صلاة الجماعة، وفيه سبع وعشرون درجة. وبيّن ابن حجر أن طريق شعيب معطوفة على الإسناد السابق ومتصلة من طريق أبي اليمان.",
+    "fawaid": [
+      "حفظ رقم ٦٤٩ لهذه الرواية يبيّن استقلال طريق ابن عمر عقب رواية أبي هريرة.",
+      "ذكر ابن حجر أن عدد الدرجات في رواية شعيب يوافق رواية مالك وغيره عن نافع."
+    ],
+    "projectTranslation": {
+      "text": "ʿAbd Allāh ibn ʿUmar reported that congregational prayer surpasses prayer offered alone by twenty-seven degrees.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 649.",
+      "status": "review"
+    }
   }
 }

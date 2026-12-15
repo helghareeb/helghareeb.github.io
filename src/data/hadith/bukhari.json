@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 648,
+      "last": 649,
       "hadith": [
         {
           "n": 603,
@@ -27842,6 +27842,46 @@
           "en": {
             "narrator": "Abu Salama bin `Abdur Rahman",
             "text": "Abu Huraira said, \"I heard Allah's Messenger (ﷺ) saying, 'The reward of a prayer in congregation is twenty five times greater than that of a prayer offered by a person alone. The angels of the night and the angels of the day gather at the time of Fajr prayer.' \" Abu Huraira then added, \"Recite the Holy Book if you wish, for \"Indeed, the recitation of the Qur'an in the early dawn (Fajr prayer) is ever witnessed.\" (17:)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 649,
+          "bab": {
+            "ar": "باب فضل صلاة الفجر في جماعة",
+            "en": "The merit of the Fajr prayer in congregation"
+          },
+          "isnad": "قَالَ شُعَيْبٌ وَحَدَّثَنِي نَافِعٌ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ",
+          "matn": "تَفْضُلُهَا بِسَبْعٍ وَعِشْرِينَ دَرَجَةً.",
+          "gharib": [
+            {
+              "word": "تَفْضُلُهَا",
+              "meaning": "تزيد صلاة الجماعة في الفضل على صلاة المنفرد بحسب سياق الحديث المتقدّم.",
+              "source": "https://hadith.dev/service-content/345913"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٤٩",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 649"
+          },
+          "en": {
+            "narrator": "`Abdullah bin `Umar",
+            "text": "The reward of the congregational prayer is twenty seven times greater (than that of the prayer offered by a person alone)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
