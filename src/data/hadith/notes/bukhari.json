@@ -6782,5 +6782,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 642.",
       "status": "review"
     }
+  },
+  "643": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٢٤–١٢٥، https://turath.io/book/1673?page=1203 وhttps://turath.io/book/1673?page=1204",
+    "sharh": "سأل حميد ثابتًا عن الكلام بعد إقامة الصلاة، فحدثه عن أنس بخبر الرجل الذي شغل النبي ﷺ عن الدخول في الصلاة.",
+    "fawaid": [
+      "تبيّن رواية عبد الأعلى أن حميدًا روى هذا الخبر عن ثابت عن أنس.",
+      "أثر الحسن في العشاء جماعة من ترجمة الباب التالي. يُفصل عن رواية أنس وعن الحديث المرفوع في الباب التالي."
+    ],
+    "projectTranslation": {
+      "text": "Ḥumayd said: I asked Thābit al-Bunānī about someone speaking after the iqāmah. He related from Anas ibn Mālik that the iqāmah had been called when a man approached the Prophet ﷺ and detained him after the iqāmah.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 643.",
+      "status": "review"
+    }
   }
 }

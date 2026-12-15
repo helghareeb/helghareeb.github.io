@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 642,
+      "last": 643,
       "hadith": [
         {
           "n": 603,
@@ -27602,6 +27602,45 @@
           "en": {
             "narrator": "Anas",
             "text": "Once the Iqama was pronounced and the Prophet (ﷺ) was talking to a man (in a low voice) in a corner of the mosque and he did not lead the prayer till (some of) the people had slept (dozed in a sitting posture)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 643,
+          "bab": {
+            "ar": "باب الكلام إذا أقيمت الصلاة"
+          },
+          "isnad": "حَدَّثَنَا عَيَّاشُ بْنُ الْوَلِيدِ، قَالَ حَدَّثَنَا عَبْدُ الأَعْلَى، قَالَ حَدَّثَنَا حُمَيْدٌ،",
+          "matn": "قَالَ سَأَلْتُ ثَابِتًا الْبُنَانِيَّ عَنِ الرَّجُلِ، يَتَكَلَّمُ بَعْدَ مَا تُقَامُ الصَّلاَةُ فَحَدَّثَنِي عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ أُقِيمَتِ الصَّلاَةُ فَعَرَضَ لِلنَّبِيِّ ﷺ رَجُلٌ فَحَبَسَهُ بَعْدَ مَا أُقِيمَتِ الصَّلاَةُ.",
+          "gharib": [
+            {
+              "word": "فَحَبَسَهُ",
+              "meaning": "شغله فأخّر دخوله في الصلاة.",
+              "source": "https://turath.io/book/1673?page=1204"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٤٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 643"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "Once Iqama was pronounced a man came to the Prophet (ﷺ) and detained him (from the prayer)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
