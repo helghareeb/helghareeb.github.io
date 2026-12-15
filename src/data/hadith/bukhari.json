@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 660,
+      "last": 661,
       "hadith": [
         {
           "n": 603,
@@ -28331,6 +28331,51 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "The Prophet (ﷺ) said, \"Allah will give shade, to seven, on the Day when there will be no shade but His. (These seven persons are) a just ruler, a youth who has been brought up in the worship of Allah (i.e. worships Allah sincerely from childhood), a man whose heart is attached to the mosques (i.e. to pray the compulsory prayers in the mosque in congregation), two persons who love each other only for Allah's sake and they meet and part in Allah's cause only, a man who refuses the call of a charming woman of noble birth for illicit intercourse with her and says: I am afraid of Allah, a man who gives charitable gifts so secretly that his left hand does not know what his right hand has given (i.e. nobody knows how much he has given in charity), and a person who remembers Allah in seclusion and his eyes are then flooded with tears",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 661,
+          "bab": {
+            "ar": "باب من جلس في المسجد ينتظر الصلاة وفضل المساجد",
+            "en": "Waiting for prayer in the mosque and the virtues of mosques"
+          },
+          "isnad": "حَدَّثَنَا قُتَيْبَةُ قَالَ: حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ ، عَنْ حُمَيْدٍ قَالَ:",
+          "matn": "سُئِلَ أَنَسٌ : هَلِ اتَّخَذَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَاتَمًا؟ فَقَالَ: نَعَمْ ، أَخَّرَ لَيْلَةً صَلَاةَ الْعِشَاءِ إِلَى شَطْرِ اللَّيْلِ ، ثُمَّ أَقْبَلَ عَلَيْنَا بِوَجْهِهِ بَعْدَ مَا صَلَّى فَقَالَ: صَلَّى النَّاسُ وَرَقَدُوا ، وَلَمْ تَزَالُوا فِي صَلَاةٍ مُنْذُ انْتَظَرْتُمُوهَا . قَالَ: فَكَأَنِّي أَنْظُرُ إِلَى وَبِيصِ خَاتَمِهِ .",
+          "gharib": [
+            {
+              "word": "وَبِيصِ خَاتَمِهِ",
+              "meaning": "بريق خاتمه ولمعانه.",
+              "source": "https://hadith.dev/service-content/345927"
+            },
+            {
+              "word": "وَلَمْ تَزَالُوا فِي صَلَاةٍ",
+              "meaning": "أي بقي لكم ثواب الصلاة في مدة انتظارها، كما فسّره ابن حجر.",
+              "source": "https://hadith.dev/service-content/345927"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٦١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 661"
+          },
+          "en": {
+            "narrator": "Humaid",
+            "text": "Anas was asked, \"Did Allah's Messenger (ﷺ) wear a ring?\" He said, \"Yes. Once he delayed the `Isha' prayer till midnight and after the prayer, he faced us and said, 'The people prayed and have slept and you remained in prayer as long as you waited for it.' \" Anas added, \"As if I were just now observing the glitter of his ring",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

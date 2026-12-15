@@ -7057,5 +7057,20 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 660. Sultanate edition, vol. 1, p. 133.",
       "text": "Seven will receive Allah’s shade on the day when there is no shade but His: a just leader, a young person raised in worship of his Lord, a man whose heart is attached to the mosques, two men who love each other for Allah and meet and part on that basis, a man whom a woman of rank and beauty seeks to seduce but who says, “I fear Allah,” a man who gives charity so secretly that his left hand does not know what his right hand spends, and a man who remembers Allah in solitude and whose eyes fill with tears."
     }
+  },
+  "661": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٧٣، https://hadith.dev/service-content/345927",
+    "sharh": "سُئل أنس عن خاتم النبي ﷺ، فذكر ليلةً أخّر فيها صلاة العشاء إلى شطر الليل، وذكر ما قاله النبي ﷺ لمن انتظر الصلاة. فسّر ابن حجر بقاءهم في صلاة ببقاء ثواب الصلاة لهم في مدة الانتظار.",
+    "fawaid": [
+      "فرّق ابن حجر بين المخاطَبين الذين انتظروا الصلاة وبين الذين صلّوا في دورهم أو مساجد قبائلهم ثم ناموا.",
+      "قال ابن حجر إن التصريح بسماع حميد من أنس تقدّم في باب وقت العشاء.",
+      "وصف أنس لمعان الخاتم في خاتمة الخبر من كلامه. وفي شرح ابن حجر أن الوبيص هو البريق واللمعان."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 661. Sultanate edition, vol. 1, p. 133.",
+      "text": "Anas was asked, “Did the Messenger of Allah wear a ring?” He replied, “Yes. One night he delayed the evening prayer until midnight. After praying, he turned to face us and said, ‘The people have prayed and gone to sleep, and you have remained in prayer since you began waiting for it.’” Anas added, “It is as though I can still see the gleam of his ring.”"
+    }
   }
 }
