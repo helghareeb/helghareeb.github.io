@@ -6796,5 +6796,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 643.",
       "status": "review"
     }
+  },
+  "644": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٢٥، https://turath.io/book/1673?page=1204، وابن رجب، فتح الباري، باب وجوب صلاة الجماعة، https://khzanah.com/books/137/text/ar/102",
+    "sharh": "في الحديث تغليظ شأن التخلف عن صلاة الجماعة، وذكر ابن رجب أن ضرب المثل بعرض يسير من الدنيا توبيخ لمن يفوته فضل الجماعة مع حرصه على ذلك العرض.",
+    "fawaid": [
+      "عنوان البخاري يثبت الوجوب. ونبّه ابن حجر إلى أن لفظ الوجوب في العنوان يحتمل وجوب العين ووجوب الكفاية، وأن أثر الحسن في الترجمة يرجّح عنده إرادة الوجوب العيني.",
+      "أثبت ابن حجر أثر الحسن في ترجمة باب وجوب صلاة الجماعة، قبل الحديث المرفوع، وعزا وصل معناه إلى كتاب الصيام للحسين بن الحسن المروزي."
+    ],
+    "projectTranslation": {
+      "text": "Abū Hurayrah reported that the Messenger of Allah ﷺ said: “By Him in whose hand is my soul, I considered ordering firewood to be gathered, then ordering the call to prayer, then appointing a man to lead the people in prayer, then going to some men and burning their houses over them. By Him in whose hand is my soul, if one of them knew he would find a choice piece of meat or two good morsels, he would attend the night prayer.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 644.",
+      "status": "review"
+    }
   }
 }

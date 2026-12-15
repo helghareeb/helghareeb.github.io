@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 643,
+      "last": 644,
       "hadith": [
         {
           "n": 603,
@@ -27641,6 +27641,50 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "Once Iqama was pronounced a man came to the Prophet (ﷺ) and detained him (from the prayer)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 644,
+          "bab": {
+            "ar": "باب وجوب صلاة الجماعة"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ",
+          "matn": "وَالَّذِي نَفْسِي بِيَدِهِ لَقَدْ هَمَمْتُ أَنْ آمُرَ بِحَطَبٍ فَيُحْطَبَ، ثُمَّ آمُرَ بِالصَّلاَةِ فَيُؤَذَّنَ لَهَا، ثُمَّ آمُرَ رَجُلاً فَيَؤُمَّ النَّاسَ، ثُمَّ أُخَالِفَ إِلَى رِجَالٍ فَأُحَرِّقَ عَلَيْهِمْ بُيُوتَهُمْ، وَالَّذِي نَفْسِي بِيَدِهِ لَوْ يَعْلَمُ أَحَدُهُمْ أَنَّهُ يَجِدُ عَرْقًا سَمِينًا أَوْ مِرْمَاتَيْنِ حَسَنَتَيْنِ لَشَهِدَ الْعِشَاءَ.",
+          "gharib": [
+            {
+              "word": "عَرْقًا سَمِينًا",
+              "meaning": "قطعة من اللحم السمين. رجّح ابن حجر هنا تفسير الأصمعي للعرق بقطعة اللحم.",
+              "source": "https://hadisdirayah.com/ar/bukhari/644"
+            },
+            {
+              "word": "مِرْمَاتَيْنِ حَسَنَتَيْنِ",
+              "meaning": "قيل: قطعتان من اللحم بين ظلفي الشاة. وفي تفسير المرماة أقوال أخرى نقلها الشراح.",
+              "source": "https://hadisdirayah.com/ar/bukhari/644"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٤٤",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 644"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "Allah's Messenger (ﷺ) said, \"By Him in Whose Hand my soul is I was about to order for collecting firewood (fuel) and then order Someone to pronounce the Adhan for the prayer and then order someone to lead the prayer then I would go from behind and burn the houses of men who did not present themselves for the (compulsory congregational) prayer. By Him, in Whose Hands my soul is, if anyone of them had known that he would get a bone covered with good meat or two (small) pieces of meat present in between two ribs, he would have turned up for the `Isha' prayer",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
