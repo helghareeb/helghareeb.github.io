@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 631,
+      "last": 632,
       "hadith": [
         {
           "n": 603,
@@ -27108,6 +27108,55 @@
           "en": {
             "narrator": "Malik",
             "text": "We came to the Prophet (ﷺ) and stayed with him for twenty days and nights. We were all young and of about the same age. The Prophet (ﷺ) was very kind and merciful. When he realized our longing for our families, he asked about our homes and the people there and we told him. Then he asked us to go back to our families and stay with them and teach them (the religion) and to order them to do good things. He also mentioned some other things which I have (remembered or [??] ) forgotten. The Prophet (ﷺ) then added, \"Pray as you have seen me praying and when it is the time for the prayer one of you should pronounce the Adhan and the oldest of you should lead the prayer",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 632,
+          "bab": {
+            "ar": "باب الأذان للمسافر إذا كانوا جماعة والإقامة وكذلك بعرفة وجمع وقول المؤذن الصلاة في الرحال في الليلة الباردة أو المطيرة"
+          },
+          "isnad": "حَدَّثَنَا مُسَدَّدٌ، قَالَ أَخْبَرَنَا يَحْيَى، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، قَالَ حَدَّثَنِي نَافِعٌ، قَالَ",
+          "matn": "أَذَّنَ ابْنُ عُمَرَ فِي لَيْلَةٍ بَارِدَةٍ بِضَجْنَانَ ثُمَّ قَالَ صَلُّوا فِي رِحَالِكُمْ، فَأَخْبَرَنَا أَنَّ رَسُولَ اللَّهِ ﷺ كَانَ يَأْمُرُ مُؤَذِّنًا يُؤَذِّنُ، ثُمَّ يَقُولُ عَلَى إِثْرِهِ، أَلاَ صَلُّوا فِي الرِّحَالِ. فِي اللَّيْلَةِ الْبَارِدَةِ أَوِ الْمَطِيرَةِ فِي السَّفَرِ.",
+          "gharib": [
+            {
+              "word": "بِضَجْنَانَ",
+              "meaning": "ضَجْنان موضع بناحية مكّة، ذكر الشُّرّاح أنه جبل.",
+              "source": "https://www.islamweb.net/ar/library/content/52/1187/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة"
+            },
+            {
+              "word": "رِحَالِكُمْ",
+              "meaning": "منازلكم التي نزلتم فيها في السفر.",
+              "source": "https://www.islamweb.net/ar/library/content/52/1187/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة"
+            },
+            {
+              "word": "إِثْرِهِ",
+              "meaning": "عَقِب الأذان.",
+              "source": "https://www.islamweb.net/ar/library/content/52/1187/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٣٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 632"
+          },
+          "en": {
+            "narrator": "Nafi`",
+            "text": "Once in a cold night, Ibn `Umar pronounced the Adhan for the prayer at Dajnan (the name of a mountain) and then said, \"Pray at your homes\", and informed us that Allah's Messenger (ﷺ) used to tell the Mu'adh-dhin to pronounce Adhan and say, \"Pray at your homes\" at the end of the Adhan on a rainy or a very cold night during the journey",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

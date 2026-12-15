@@ -6622,5 +6622,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 631.",
       "status": "review"
     }
+  },
+  "632": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب الأذان للمسافر، https://www.islamweb.net/ar/library/content/52/1187/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة",
+    "sharh": "أذّن ابن عمر في ليلة باردة بضجنان، ثم دعا المسافرين إلى الصلاة في رحالهم، وذكر أن النبي ﷺ كان يأمر المؤذّن بذلك في الليلة الباردة أو المطيرة في السفر.",
+    "fawaid": [
+      "تُذكر الرخصة في الحديث للمسافر عند البرد أو المطر.",
+      "ظاهر لفظ «على إثره» أن النداء بالرخصة عقب الأذان.",
+      "ميّزت الرواية بين فعل ابن عمر وما رواه عن النبي ﷺ."
+    ],
+    "projectTranslation": {
+      "text": "On a cold night at Ḍajnān, Ibn ʿUmar gave the call to prayer and then said, “Pray where you are staying.” He told us that, on a cold or rainy night while travelling, the Messenger of God would tell the caller to give the call to prayer and then say, “Pray where you are staying.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 632.",
+      "status": "review"
+    }
   }
 }
