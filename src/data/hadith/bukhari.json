@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 658,
+      "last": 659,
       "hadith": [
         {
           "n": 603,
@@ -28241,6 +28241,51 @@
           "en": {
             "narrator": "Malik bin Huwairith",
             "text": "Prophet said (to two persons), \"Whenever the prayer time becomes due, you should pronounce Adhan and then Iqama and the older of you should lead the prayer",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 659,
+          "bab": {
+            "ar": "باب من جلس في المسجد ينتظر الصلاة وفضل المساجد",
+            "en": "Waiting for prayer in the mosque and the virtues of mosques"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ ، عَنْ مَالِكٍ ، عَنْ أَبِي الزِّنَادِ ، عَنِ الْأَعْرَجِ ، عَنْ أَبِي هُرَيْرَةَ : أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "الْمَلَائِكَةُ تُصَلِّي عَلَى أَحَدِكُمْ مَا دَامَ فِي مُصَلَّاهُ مَا لَمْ يُحْدِثْ : اللَّهُمَّ اغْفِرْ لَهُ ، اللَّهُمَّ ارْحَمْهُ ، لَا يَزَالُ أَحَدُكُمْ فِي صَلَاةٍ مَا دَامَتِ الصَّلَاةُ تَحْبِسُهُ ، لَا يَمْنَعُهُ أَنْ يَنْقَلِبَ إِلَى أَهْلِهِ إِلَّا الصَّلَاةُ .",
+          "gharib": [
+            {
+              "word": "تُصَلِّي عَلَى أَحَدِكُمْ",
+              "meaning": "تدعو له بالمغفرة والرحمة.",
+              "source": "https://hadith.dev/service-content/345925"
+            },
+            {
+              "word": "تَحْبِسُهُ",
+              "meaning": "تمنعه من الانصراف لأنه ينتظرها.",
+              "source": "https://hadith.dev/service-content/345925"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٥٩",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 659"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "Allah's Messenger (ﷺ) said, \"The angels keep on asking for Allah's Blessing and Forgiveness for anyone of you as long as he is at his Musalla (praying place) and does not do Hadath (passes wind). The angels say, 'O Allah! Forgive him and be Merciful to him.' Each one of you is in the prayer as long as he is waiting for the prayer and nothing but the prayer detains him from going to his family",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

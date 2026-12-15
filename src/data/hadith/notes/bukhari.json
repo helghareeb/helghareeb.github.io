@@ -7027,5 +7027,20 @@
       "text": "Mālik ibn al-Ḥuwayrith reported that the Prophet ﷺ said, “When the time for prayer comes, you two should give the call to prayer and the call to begin it. Then let the older of you lead the prayer.”",
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 658. Sultanate edition, vol. 1, p. 132."
     }
+  },
+  "659": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٧، https://hadith.dev/service-content/345925",
+    "sharh": "فسّر ابن حجر صلاة الملائكة على المصلي باستغفارها له. وبيّن أن منتظر الصلاة يُكتب له ثواب الصلاة ما دام انتظارها يحجزه عن الانصراف.",
+    "fawaid": [
+      "دعاء الملائكة بالمغفرة والرحمة مبيَّن في نص الحديث.",
+      "حمل ابن حجر قوله «في صلاة» على الثواب. تبقى للمُنتظِر أحكام الجلوس، ومنها جواز الكلام.",
+      "ذكر ابن حجر أن مالكًا أفرد في الموطأ جملة انتظار الصلاة، وأن أكثر الرواة ضمّوها إلى الجملة الأولى."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "text": "The angels pray for any of you as long as you remain where you prayed and do not break your ablution. They say, ‘O Allah, forgive him. O Allah, have mercy on him.’ You are considered to be in prayer as long as the prayer keeps you there and nothing but the prayer stops you from returning to your family.",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 659. Sultanate edition, vol. 1, pp. 132–133."
+    }
   }
 }
