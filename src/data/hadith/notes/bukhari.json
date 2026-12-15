@@ -6607,5 +6607,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 630.",
       "status": "review"
     }
+  },
+  "631": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١١١، https://www.islamweb.net/amp/ar/library/content/52/1189/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة",
+    "sharh": "أقام مالك بن الحويرث ومن معه عند النبي ﷺ عشرين يومًا وليلة. ثم أذن لهم بالرجوع، وأرشدهم إلى تعليم أهليهم وإلى الصلاة على الصفة التي رأوه يصلي عليها.",
+    "fawaid": [
+      "في الرواية تعليم الأهل بعد الرجوع إليهم.",
+      "أُمروا بالصلاة كما رأوا النبي ﷺ يصلي.",
+      "إذا حضرت الصلاة أذّن أحدهم وأمّهم أكبرهم."
+    ],
+    "projectTranslation": {
+      "text": "We came to the Prophet as young men close in age and stayed with him for twenty days and nights. The Messenger of God was merciful and gentle. When he thought we were longing for our families, he asked whom we had left behind, and we told him. He said, “Return to your families, stay with them, teach them, and instruct them.” He mentioned some matters that I may or may not remember. He said, “Pray as you have seen me pray. When the time for prayer comes, let one of you give the call to prayer, and let the eldest of you lead it.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 631.",
+      "status": "review"
+    }
   }
 }
