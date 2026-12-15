@@ -6682,5 +6682,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 635.",
       "status": "review"
     }
+  },
+  "636": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، طبعة السلفية، باب السكينة والوقار، https://turath.io/book/1673?page=1196",
+    "sharh": "أرشد النبي ﷺ من سمع الإقامة إلى إتيان الصلاة بسكينة ووقار. يصلي مع الإمام ما أدركه ويتم ما فاته.",
+    "fawaid": [
+      "جاء الحديث عن أبي هريرة من طريق سعيد بن المسيّب، ومن طريق أبي سلمة، وروى الزهري عنهما، وعنه ابن أبي ذئب.",
+      "يدل الحديث على ترك العجلة عند إتيان الصلاة وإتمام ما فات بعد إدراك ما تيسّر مع الإمام."
+    ],
+    "projectTranslation": {
+      "text": "When you hear the iqāmah, walk to prayer calmly and with dignity. Do not hurry. Pray what you catch and complete what you miss.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 636.",
+      "status": "review"
+    }
   }
 }
