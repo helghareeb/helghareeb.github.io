@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 638,
+      "last": 639,
       "hadith": [
         {
           "n": 603,
@@ -27426,6 +27426,55 @@
           "en": {
             "narrator": "`Abdullah bin Abi Qatada",
             "text": "My father said, \"Allah's Messenger (ﷺ) said, 'If the Iqama is pronounced, then do not stand for the prayer till you see me (in front of you) and do it calmly",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 639,
+          "bab": {
+            "ar": "باب هل يخرج من المسجد لعلة"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ صَالِحِ بْنِ كَيْسَانَ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ﷺ",
+          "matn": "خَرَجَ وَقَدْ أُقِيمَتِ الصَّلاَةُ وَعُدِّلَتِ الصُّفُوفُ، حَتَّى إِذَا قَامَ فِي مُصَلاَّهُ انْتَظَرْنَا أَنْ يُكَبِّرَ انْصَرَفَ قَالَ  عَلَى مَكَانِكُمْ. فَمَكَثْنَا عَلَى هَيْئَتِنَا حَتَّى خَرَجَ إِلَيْنَا يَنْطُفُ رَأْسُهُ مَاءً وَقَدِ اغْتَسَلَ.",
+          "gharib": [
+            {
+              "word": "عُدِّلَتِ الصُّفُوفُ",
+              "meaning": "سُوِّيت الصفوف.",
+              "source": "https://turath.io/book/1673?page=1200"
+            },
+            {
+              "word": "عَلَى هَيْئَتِنَا",
+              "meaning": "على الحال التي تركهم عليها، قيامًا في صفوفهم.",
+              "source": "https://turath.io/book/1673?page=1201"
+            },
+            {
+              "word": "يَنْطِفُ",
+              "meaning": "يقطر منه الماء.",
+              "source": "https://turath.io/book/1673?page=1201"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٣٩",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 639"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "Allah's Messenger (ﷺ) went out (of the mosque) when the Iqama had been pronounced and the rows straightened. The Prophet (ﷺ) stood at his Musalla (praying place) and we waited for the Prophet (ﷺ) to begin the prayer with Takbir. He left and asked us to remain in our places. We kept on standing till the Prophet returned and the water was trickling from his head for he had taken a bath (of Janaba)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

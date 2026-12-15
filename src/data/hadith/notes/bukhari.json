@@ -6725,5 +6725,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 638.",
       "status": "review"
     }
+  },
+  "639": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، طبعة السلفية، ٢/١٢١–١٢٢، https://turath.io/book/1673?page=1200 وhttps://turath.io/book/1673?page=1201",
+    "sharh": "انصرف النبي ﷺ قبل التكبير ليغتسل، وأمر المصلّين أن يبقوا في أماكنهم حتى يرجع.",
+    "fawaid": [
+      "استدل ابن حجر بجواز الفصل بين الإقامة والصلاة للضرورة مع أمن خروج الوقت.",
+      "ذكر ابن حجر جواز انتظار الإمام قيامًا عند الضرورة، كما بقي المصلون في صفوفهم في هذه الواقعة."
+    ],
+    "projectTranslation": {
+      "text": "God’s Messenger ﷺ came out after the iqāmah had been called and the rows straightened. When he stood at the place of prayer, we waited for him to say the opening takbīr. He turned away and said, “Stay where you are.” We stayed as we were until he came out to us after bathing, with water dripping from his head.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 639.",
+      "status": "review"
+    }
   }
 }
