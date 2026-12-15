@@ -6739,5 +6739,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 639.",
       "status": "review"
     }
+  },
+  "640": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، طبعة السلفية، ٢/١٢٢–١٢٣، https://turath.io/book/1673?page=1202",
+    "sharh": "تقدّم النبي ﷺ بعدما استوت الصفوف، ثم أمر المصلّين بالبقاء في أماكنهم. انصرف فاغتسل ثم عاد فصلّى بهم.",
+    "fawaid": [
+      "محمد بن يوسف في هذا الإسناد هو الفريابي، كما بيّن ابن حجر.",
+      "أبقى البخاري إسحاق غير منسوب في هذا الإسناد. ونقل ابن حجر جزم المزي بأنه ابن منصور.",
+      "صرّحت هذه الرواية بأنه عاد فصلّى بهم، وهو تفصيل في طريق إسحاق بعد رواية عبد العزيز بن عبد الله في الباب السابق."
+    ],
+    "projectTranslation": {
+      "text": "The iqāmah was called and the people straightened their rows. God’s Messenger ﷺ came out and stepped forward while in a state of janābah. He then said, “Stay where you are.” He went back, bathed, and came out with water dripping from his head. Then he led them in prayer.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 640.",
+      "status": "review"
+    }
   }
 }
