@@ -6577,5 +6577,20 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 628.",
       "status": "review"
     }
+  },
+  "629": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١١١، https://www.islamweb.net/amp/ar/library/content/52/1183/باب-الأذان-للمسافر-إذا-كانوا-جماعة-والإقامة",
+    "sharh": "يذكر أبو ذرّ أن مؤذّن النبي ﷺ في السفر أراد الأذان في شدّة الحر، فأمره النبي ﷺ بالإبراد، وذكر أن شدّة الحر من فيح جهنّم.",
+    "fawaid": [
+      "في الرواية مثال للإبراد في السفر عند شدّة الحر.",
+      "أثبتت الرواية انتظار ظهور قدر من الظل على التلول.",
+      "خاتمة الخبر قول نبوي ثابت في سياق الرواية."
+    ],
+    "projectTranslation": {
+      "text": "We were travelling with the Prophet when the caller wanted to give the call to prayer. The Prophet told him, “Wait until it is cooler.” He tried to give the call again, and the Prophet told him, “Wait until it is cooler.” He tried again, and the Prophet told him, “Wait until it is cooler.” When the shade was level with the hillocks, the Prophet said, “Intense heat is from the blaze of Hell.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 629.",
+      "status": "review"
+    }
   }
 }
