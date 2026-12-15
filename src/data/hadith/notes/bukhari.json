@@ -6754,5 +6754,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 640.",
       "status": "review"
     }
+  },
+  "641": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، طبعة السلفية، ٢/١٢٣، https://turath.io/book/1673?page=1202",
+    "sharh": "روى جابر حديث عمر مع النبي ﷺ يوم الخندق، ثم ذهابه ﷺ إلى بُطحان وصلاته العصر بعد الغروب ثم المغرب.",
+    "fawaid": [
+      "ذكر ابن حجر أن قول «ما صلينا» في ترجمة الباب يوافق لفظًا في طريق آخر عن عمر. وفي الطريق المسوق هنا جاء نفي الصلاة في جواب النبي ﷺ.",
+      "رجّح ابن حجر أن ذكر إفطار الصائم يبيّن وقت خطاب عمر للنبي ﷺ. أما صلاة عمر للعصر ففهم من قوله «كادت» أنها كانت قرب الغروب."
+    ],
+    "projectTranslation": {
+      "text": "On the day of the Trench, ʿUmar ibn al-Khaṭṭāb came to the Prophet ﷺ and said, “Messenger of God, by God, I scarcely managed to pray before the sun was about to set.” This was after the fasting person had broken the fast. The Prophet ﷺ said, “By God, I have not prayed it.” He went down to Buṭḥān, and I was with him. He performed ablution and prayed ʿAṣr after sunset, then prayed Maghrib.",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 641.",
+      "status": "review"
+    }
   }
 }

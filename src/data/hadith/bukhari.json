@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 640,
+      "last": 641,
       "hadith": [
         {
           "n": 603,
@@ -27519,6 +27519,50 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "Once Iqama was pronounced and the people had straightened the rows, Allah's Messenger (ﷺ) went forward (to lead the prayer) but he was Junub, so he said, \"Remain in your places.\" And he went out, took a bath and returned with water trickling from his head. Then he led the prayer",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 641,
+          "bab": {
+            "ar": "باب قول الرجل ما صلينا"
+          },
+          "isnad": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، قَالَ سَمِعْتُ أَبَا سَلَمَةَ، يَقُولُ أَخْبَرَنَا جَابِرُ بْنُ عَبْدِ اللَّهِ،",
+          "matn": "أَنَّ النَّبِيَّ ﷺ جَاءَهُ عُمَرُ بْنُ الْخَطَّابِ يَوْمَ الْخَنْدَقِ فَقَالَ يَا رَسُولَ اللَّهِ، وَاللَّهِ مَا كِدْتُ أَنْ أُصَلِّيَ حَتَّى كَادَتِ الشَّمْسُ تَغْرُبُ، وَذَلِكَ بَعْدَ مَا أَفْطَرَ الصَّائِمُ. فَقَالَ النَّبِيُّ ﷺ  وَاللَّهِ مَا صَلَّيْتُهَا  فَنَزَلَ النَّبِيُّ ﷺ إِلَى بُطْحَانَ وَأَنَا مَعَهُ فَتَوَضَّأَ ثُمَّ صَلَّى ـ يَعْنِي الْعَصْرَ ـ بَعْدَ مَا غَرَبَتِ الشَّمْسُ، ثُمَّ صَلَّى بَعْدَهَا الْمَغْرِبَ.",
+          "gharib": [
+            {
+              "word": "مَا كِدْتُ أَنْ أُصَلِّيَ",
+              "meaning": "قارب أن يدخل عليه الغروب قبل أن يصلي العصر، كما بيّن ابن حجر.",
+              "source": "https://turath.io/book/1673?page=1202"
+            },
+            {
+              "word": "بَعْدَ مَا أَفْطَرَ الصَّائِمُ",
+              "meaning": "أي حين خاطب عمر النبي ﷺ بعد الغروب، على ترجيح ابن حجر.",
+              "source": "https://turath.io/book/1673?page=1202"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٤١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 641"
+          },
+          "en": {
+            "narrator": "Jabir bin `Abdullah",
+            "text": "On the day of Al-Khandaq (the trench), `Umar bin Al-Khattab went to the Prophet (ﷺ) and said, \"O Allah's Messenger (ﷺ)! By Allah, I could not pray (the `Asr) till the sun had set.\" `Umar told this to the Prophet at the time when a fasting person had done Iftar (taken his meals). The Prophet (ﷺ) then went to Buthan and I was with him. He performed ablution and offered the `Asr prayer after the sun had set and then the Maghrib prayer",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
