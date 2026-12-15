@@ -6810,5 +6810,19 @@
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 644.",
       "status": "review"
     }
+  },
+  "645": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٣١، https://turath.io/book/1673?page=1210، وصحيح البخاري، حديث ٦٤٥، https://sunnah.com/bukhari:645",
+    "sharh": "في رواية عبد الله بن عمر من طريق مالك عن نافع أن صلاة الجماعة تزيد على صلاة المنفرد بسبع وعشرين درجة.",
+    "fawaid": [
+      "أورد البخاري في ترجمة الباب أثر الأسود في طلب الجماعة في مسجد آخر، وأثر أنس في الصلاة جماعة في مسجد صُلِّي فيه. يُحفظ الأثران في سياق الترجمة قبل المتن المرقم.",
+      "شرح ابن حجر أن المقصود من عنوان الفضل بيان زيادة ثواب صلاة الجماعة على صلاة المنفرد."
+    ],
+    "projectTranslation": {
+      "text": "ʿAbd Allāh ibn ʿUmar reported that the Messenger of Allah ﷺ said: “Prayer in congregation surpasses the prayer of someone praying alone by twenty-seven degrees.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 645.",
+      "status": "review"
+    }
   }
 }
