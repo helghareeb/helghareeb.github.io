@@ -6996,5 +6996,20 @@
       "text": "Anas reported that Banū Salimah wanted to leave their homes and settle nearer the Prophet ﷺ. The Messenger of God ﷺ disliked that they should leave the area deserted and said, “Will you not seek reward for your footsteps?” Mujāhid explained that their traces were their footsteps as they walked on the ground.",
       "source": "Translation of the separate report in the Sultanate edition, vol. 1, p. 132."
     }
+  },
+  "657": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٦٥، https://hadith.dev/service-content/345921",
+    "sharh": "بيّن أبو هريرة عن النبي ﷺ ثقل شهود الفجر والعشاء على المنافقين وفضل حضورهما. وذكر النبي ﷺ همَّه أن يستخلف رجلًا يصلي بالناس، ثم يذهب إلى المتخلّفين عن الصلاة.",
+    "fawaid": [
+      "ذكر ابن حجر أن العشاء وقت السكون والراحة، والفجر وقت لذّة النوم، فكان داعي التخلّف عنهما أقوى.",
+      "فسّر ابن حجر «وَلَوْ حَبْوًا» بالزحف عند العجز عن المشي.",
+      "لفت ابن رجب إلى تصريح الأعمش بالسماع من أبي صالح في هذا الإسناد. فتح الباري لابن رجب، ٤/٤٧، https://hadith.dev/service-content/391140"
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "text": "Abu Hurayra reported that the Prophet ﷺ said, “No prayer is more burdensome for the hypocrites than Fajr and ʿIshāʾ. If they knew what those prayers hold, they would come to them even if they had to crawl. I considered telling the caller to announce the start of the prayer, then asking a man to lead the people, then taking flames of fire to burn the homes of those who still would not come out for prayer.”",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 657. Sultanate edition, vol. 1, p. 132."
+    }
   }
 }
