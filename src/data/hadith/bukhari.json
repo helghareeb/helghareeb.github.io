@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 634,
+      "last": 635,
       "hadith": [
         {
           "n": 603,
@@ -27250,6 +27250,50 @@
           "en": {
             "narrator": "`Aun bin Abi Juhaifa",
             "text": "My father said, \"I saw Bilal turning his face from side to side while pronouncing the Adhan for the prayer",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 635,
+          "bab": {
+            "ar": "باب قول الرجل فاتتنا الصلاة وكره ابن سيرين أن يقول فاتتنا الصلاة ولكن ليقل لم ندرك وقول النبي صلى الله عليه وسلم أصح"
+          },
+          "isnad": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ، قَالَ",
+          "matn": "بَيْنَمَا نَحْنُ نُصَلِّي مَعَ النَّبِيِّ ﷺ إِذْ سَمِعَ جَلَبَةَ رِجَالٍ فَلَمَّا صَلَّى قَالَ  مَا شَأْنُكُمْ. قَالُوا اسْتَعْجَلْنَا إِلَى الصَّلاَةِ. قَالَ  فَلاَ تَفْعَلُوا، إِذَا أَتَيْتُمُ الصَّلاَةَ فَعَلَيْكُمْ بِالسَّكِينَةِ، فَمَا أَدْرَكْتُمْ فَصَلُّوا وَمَا فَاتَكُمْ فَأَتِمُّوا.",
+          "gharib": [
+            {
+              "word": "جَلَبَةَ رِجَالٍ",
+              "meaning": "أصواتهم حال حركتهم.",
+              "source": "https://www.islamweb.net/ar/library/content/52/1193/باب-قول-الرجل-فاتتنا-الصلاة"
+            },
+            {
+              "word": "بِالسَّكِينَةِ",
+              "meaning": "بالطمأنينة والتأنّي.",
+              "source": "https://www.islamweb.net/ar/library/content/52/1193/باب-قول-الرجل-فاتتنا-الصلاة"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٣٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 635"
+          },
+          "en": {
+            "narrator": "`Abdullah bin Abi Qatada",
+            "text": "My father said, \"While we were praying with the Prophet (ﷺ) he heard the noise of some people. After the prayer he said, 'What is the matter?' They replied 'We were hurrying for the prayer.' He said, 'Do not make haste for the prayer, and whenever you come for the prayer, you should come with calmness, and pray whatever you get (with the people) and complete the rest which you have missed",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

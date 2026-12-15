@@ -6648,7 +6648,7 @@
       "عيّن ابن حجر الأبطح موضعًا قريبًا من مكّة وبيّن وجه إيراد الحديث في الباب."
     ],
     "projectTranslation": {
-      "text": "I saw the Messenger of God at al-Abṭaḥ. Bilāl came and told him it was time for prayer. Bilāl then went out with a short spear, planted it in front of the Messenger of God at al-Abṭaḥ, and gave the iqāmah. He told us that, on a cold or rainy night while travelling, the Messenger of God would tell the caller to give the call to prayer and then say, “Pray where you are staying.”",
+      "text": "I saw the Messenger of God at al-Abṭaḥ. Bilāl came and told him it was time for prayer. Bilāl then went out with a short spear, planted it in front of the Messenger of God at al-Abṭaḥ, and gave the iqāmah.",
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 633.",
       "status": "review"
     }
@@ -6663,8 +6663,23 @@
       "آثار صدر الباب شواهد لفهم الترجمة، ولكل واحد منها عزوه."
     ],
     "projectTranslation": {
-      "text": "He saw Bilāl giving the call to prayer, and he watched Bilāl turn his mouth from side to side as he called. He told us that, on a cold or rainy night while travelling, the Messenger of God would tell the caller to give the call to prayer and then say, “Pray where you are staying.”",
+      "text": "He saw Bilāl giving the call to prayer, and he watched Bilāl turn his mouth from side to side as he called.",
       "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 634.",
+      "status": "review"
+    }
+  },
+  "635": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، باب قول الرجل فاتتنا الصلاة، https://www.islamweb.net/ar/library/content/52/1193/باب-قول-الرجل-فاتتنا-الصلاة",
+    "sharh": "سمع النبي ﷺ أصوات رجال أسرعوا للحاق بالصلاة. فأرشدهم إلى إتيانها بسكينة، والصلاة مع الإمام فيما أدركوا، وإتمام ما فاتهم.",
+    "fawaid": [
+      "المطلوب السكينة عند الذهاب إلى صلاة الجماعة.",
+      "يصلي الداخل مع الإمام ما أدركه ثم يتم ما فاته.",
+      "استدلّ البخاري بلفظ الحديث على جواز إطلاق الفوات في هذا السياق."
+    ],
+    "projectTranslation": {
+      "text": "While we were praying with the Prophet, he heard the commotion of some men. After the prayer, he asked them what had happened. They said, “We hurried to the prayer.” He told them, “Do not do that. When you come to prayer, come calmly. Pray what you catch and complete what you miss.”",
+      "source": "Translation from the Arabic of Sahih al-Bukhari, Call to Prayers, hadith 635.",
       "status": "review"
     }
   }
