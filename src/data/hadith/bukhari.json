@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 676,
+      "last": 677,
       "hadith": [
         {
           "n": 603,
@@ -28996,6 +28996,46 @@
           "en": {
             "narrator": "Al-Aswad",
             "text": "That he asked `Aisha \"What did the Prophet (ﷺ) use to do in his house?\" She replied, \"He used to keep himself busy serving his family and when it was the time for prayer he would go for it",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 677,
+          "bab": {
+            "ar": "باب من صلى بالناس وهو لا يريد إلا أن يعلمهم صلاة النبي صلى الله عليه وسلم وسنته",
+            "en": "Leading people in prayer to teach them how the Prophet ﷺ prayed and what he practiced"
+          },
+          "isnad": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ قَالَ: حَدَّثَنَا وُهَيْبٌ قَالَ: حَدَّثَنَا أَيُّوبُ ، عَنْ أَبِي قِلَابَةَ قَالَ:",
+          "matn": "جَاءَنَا مَالِكُ بْنُ الْحُوَيْرِثِ فِي مَسْجِدِنَا هَذَا فَقَالَ: إِنِّي لَأُصَلِّي بِكُمْ وَمَا أُرِيدُ الصَّلَاةَ ، أُصَلِّي كَيْفَ رَأَيْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي ، فَقُلْتُ لِأَبِي قِلَابَةَ : كَيْفَ كَانَ يُصَلِّي؟ قَالَ: مِثْلَ شَيْخِنَا هَذَا. قَالَ: وَكَانَ شَيْخًا يَجْلِسُ إِذَا رَفَعَ رَأْسَهُ مِنَ السُّجُودِ ، قَبْلَ أَنْ يَنْهَضَ فِي الرَّكْعَةِ الْأُولَى .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "يَنْهَضُ",
+              "meaning": "يقوم بعد جلوسه.",
+              "source": "https://hadith.dev/service-content/345950"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٧٧، السلطانية ١/١٣٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 677, Sultanate edition 1/136"
+          },
+          "en": {
+            "narrator": "Aiyub",
+            "text": "Abu Qilaba said, \"Malik bin Huwairith came to this Mosque of ours and said, 'I pray in front of you and my aim is not to lead the prayer but to show you the way in which the Prophet (ﷺ) used to pray.' \" I asked Abu Qilaba, \"How did he use to pray?' \" He replied, \"(The Prophet (ﷺ) used to pray) like this Sheikh of ours and the Sheikh used to sit for a while after the prostration, before getting up after the first rak`a",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

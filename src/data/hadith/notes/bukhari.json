@@ -7296,5 +7296,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 676, Sultanate edition 1/136.",
       "text": "I asked ʿĀʾishah what the Prophet ﷺ used to do in his home. She said that he used to attend to his family, meaning that he served them. When the time for prayer came, he went out to pray."
     }
+  },
+  "677": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩١، https://hadith.dev/service-content/345950",
+    "sharh": "صلّى مالك بن الحويرث بالناس ليعلّمهم بالفعل كيف رأى النبي ﷺ يصلّي. وفي ذيل الخبر سأل أيوبُ أبا قلابة عن صفة الصلاة، فشبّهها بصلاة شيخهم، وذكر جلوسه بعد السجود قبل النهوض في الركعة الأولى.",
+    "fawaid": [
+      "حمل ابن حجر قول مالك إنه لا يريد الصلاة على بيان باعثه على هذه الصلاة، وهو التعليم، مع بقاء قصد التقرّب بها.",
+      "ذكر ابن حجر أن مالكًا رأى التعليم بالفعل أوضح من القول، وأشار إلى طريق يصرّح فيه مالك بقصد إراءة الناس صفة الصلاة.",
+      "عيّن ابن حجر الشيخ المشار إليه في قوله «مثل شيخنا هذا» بأنه عمرو بن سلمة."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 677, Sultanate edition 1/136.",
+      "text": "Mālik ibn al-Ḥuwayrith came to us in this mosque of ours and said, ‘I am going to lead you in prayer. My purpose here is to show you how I saw the Prophet ﷺ pray.’ I asked Abū Qilābah how he used to pray. He said, ‘Like this teacher of ours.’ He said that this teacher would sit after lifting his head from prostration, before rising in the first rakʿah."
+    }
   }
 }
