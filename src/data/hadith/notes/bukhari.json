@@ -7177,5 +7177,19 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 668. Sultanate edition, vol. 1, pp. 134–135.",
       "text": "ʿAbd Allāh ibn al-Ḥārith reported that Ibn ʿAbbās addressed them on a muddy day. When the caller reached “Come to prayer,” Ibn ʿAbbās told him to say, “Pray where you are staying.” The people looked at one another as if they disapproved. He said, “It is as though you objected. One better than me did this,” meaning the Prophet ﷺ. “The Friday prayer is an obligation, and I did not want to put you to hardship.” Ḥammād also transmitted a similar report through ʿĀṣim, from ʿAbd Allāh ibn al-Ḥārith, from Ibn ʿAbbās, with the wording, “I did not want to cause you to incur sin by coming and wading through the mud up to your knees.”"
     }
+  },
+  "669": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٥، https://hadith.dev/service-content/345939",
+    "sharh": "وصف أبو سعيد الخدري رضي الله عنه نزول المطر حتى سال الماء من سقف المسجد، ثم إقامة الصلاة وسجود النبي ﷺ في الماء والطين حتى ظهر أثر الطين في جبهته.",
+    "fawaid": [
+      "بيّن ابن حجر أن سؤال أبي سلمة لأبي سعيد كان عن ليلة القدر.",
+      "ذكر العيني أن وجه إيراد الحديث في الباب صلاة الإمام بمن حضر في المطر. ونبّه إلى أن الرواية الأطول تذكر صلاة الصبح. https://hadith.dev/service-content/392936"
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 669. Sultanate edition, vol. 1, p. 135.",
+      "text": "Abū Salamah asked Abū Saʿīd al-Khudrī, who said that a cloud brought rain until water ran through the roof, which was made of palm branches. The prayer was called, and he saw Allah’s Messenger ﷺ prostrate in the water and mud until he could see traces of mud on his forehead."
+    }
   }
 }
