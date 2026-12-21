@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 675,
+      "last": 676,
       "hadith": [
         {
           "n": 603,
@@ -28956,6 +28956,46 @@
           "en": {
             "narrator": "Ja`far bin `Amr bin Umaiya",
             "text": "My father said, \"I saw Allah's Messenger (ﷺ) eating a piece of meat from the shoulder of a sheep and he was called for the prayer. He stood up, put down the knife and prayed but did not perform ablution",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 676,
+          "bab": {
+            "ar": "باب من كان في حاجة أهله فأقيمت الصلاة فخرج",
+            "en": "Someone attending to the needs of his family who goes out when the prayer is called to begin"
+          },
+          "isnad": "حَدَّثَنَا آدَمُ قَالَ: حَدَّثَنَا شُعْبَةُ قَالَ: حَدَّثَنَا الْحَكَمُ ، عَنْ إِبْرَاهِيمَ ، عَنِ الْأَسْوَدِ قَالَ:",
+          "matn": "سَأَلْتُ عَائِشَةَ : مَا كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَصْنَعُ فِي بَيْتِهِ؟ قَالَتْ: كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ ، تَعْنِي خِدْمَةَ أَهْلِهِ ، فَإِذَا حَضَرَتِ الصَّلَاةُ خَرَجَ إِلَى الصَّلَاةِ .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "مِهْنَةِ أَهْلِهِ",
+              "meaning": "خدمة أهله. ذكر ابن حجر فتح الميم وكسرها، مع سكون الهاء.",
+              "source": "https://hadith.dev/service-content/345948"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٧٦، السلطانية ١/١٣٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 676, Sultanate edition 1/136"
+          },
+          "en": {
+            "narrator": "Al-Aswad",
+            "text": "That he asked `Aisha \"What did the Prophet (ﷺ) use to do in his house?\" She replied, \"He used to keep himself busy serving his family and when it was the time for prayer he would go for it",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

@@ -7281,5 +7281,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 675. Sultanate edition, vol. 1, p. 136.",
       "text": "I saw the Messenger of Allah ﷺ eating from a foreleg and cutting pieces from it. He was called to prayer, so he stood up, put the knife down, and prayed without renewing his ablution."
     }
+  },
+  "676": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩٠، https://hadith.dev/service-content/345948",
+    "sharh": "سأل الأسود أم المؤمنين عائشة عن عمل النبي ﷺ في بيته، فذكرت أنه كان يخدم أهله، فإذا حضرت الصلاة خرج إليها.",
+    "fawaid": [
+      "نسب ابن حجر تفسير المهنة بالخدمة إلى آدم بن أبي إياس، شيخ البخاري في هذا الطريق، واستدل بمقارنته مع طرق أخرى عن شعبة.",
+      "فرّق ابن حجر بين حضور الصلاة في لفظ الحديث وإقامتها في ترجمة الباب، وذكر طريقًا آخر ورد فيه سماع الأذان.",
+      "استنبط ابن حجر من الخبر الترغيب في التواضع وخدمة الأهل."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 676, Sultanate edition 1/136.",
+      "text": "I asked ʿĀʾishah what the Prophet ﷺ used to do in his home. She said that he used to attend to his family, meaning that he served them. When the time for prayer came, he went out to pray."
+    }
   }
 }
