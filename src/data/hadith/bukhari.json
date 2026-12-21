@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 677,
+      "last": 678,
       "hadith": [
         {
           "n": 603,
@@ -29036,6 +29036,51 @@
           "en": {
             "narrator": "Aiyub",
             "text": "Abu Qilaba said, \"Malik bin Huwairith came to this Mosque of ours and said, 'I pray in front of you and my aim is not to lead the prayer but to show you the way in which the Prophet (ﷺ) used to pray.' \" I asked Abu Qilaba, \"How did he use to pray?' \" He replied, \"(The Prophet (ﷺ) used to pray) like this Sheikh of ours and the Sheikh used to sit for a while after the prostration, before getting up after the first rak`a",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 678,
+          "bab": {
+            "ar": "باب أهل العلم والفضل أحق بالإمامة",
+            "en": "People of knowledge and merit have a greater claim to lead the prayer"
+          },
+          "isnad": "حَدَّثَنَا إِسْحَاقُ بْنُ نَصْرٍ قَالَ: حَدَّثَنَا حُسَيْنٌ ، عَنْ زَائِدَةَ ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ قَالَ: حَدَّثَنِي أَبُو بُرْدَةَ ، عَنْ أَبِي مُوسَى قَالَ:",
+          "matn": "مَرِضَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَاشْتَدَّ مَرَضُهُ فَقَالَ: مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ بِالنَّاسِ . قَالَتْ عَائِشَةُ : إِنَّهُ رَجُلٌ رَقِيقٌ ، إِذَا قَامَ مَقَامَكَ لَمْ يَسْتَطِعْ أَنْ يُصَلِّيَ بِالنَّاسِ. قَالَ: مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ بِالنَّاسِ\". فَعَادَتْ ، فَقَالَ: مُرِي أَبَا بَكْرٍ فَلْيُصَلِّ بِالنَّاسِ ، فَإِنَّكُنَّ صَوَاحِبُ يُوسُفَ \". فَأَتَاهُ الرَّسُولُ ، فَصَلَّى بِالنَّاسِ فِي حَيَاةِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "رَقِيقٌ",
+              "meaning": "رقيق القلب، وذكر ابن حجر أن عدم استطاعته الصلاة بالناس من البكاء.",
+              "source": "https://hadith.dev/service-content/345952"
+            },
+            {
+              "word": "الرَّسُولُ",
+              "meaning": "المبعوث إلى أبي بكر، وعيّنه ابن حجر بأنه بلال.",
+              "source": "https://hadith.dev/service-content/345952"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٧٨، السلطانية ١/١٣٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 678, Sultanate edition 1/136"
+          },
+          "en": {
+            "narrator": "Abu Musa",
+            "text": "\"The Prophet (ﷺ) became sick and when his disease became aggravated, he said, \"Tell Abu Bakr to lead the prayer.\" `Aisha said, \"He is a softhearted man and would not be able to lead the prayer in your place.\" The Prophet (ﷺ) said again, \"Tell Abu Bakr to lead the people in prayer.\" She repeated the same reply but he said, \"Tell Abu Bakr to lead the people in prayer. You are the companions of Joseph.\" So the messenger went to Abu Bakr (with that order) and he led the people in prayer in the lifetime of the Prophet",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

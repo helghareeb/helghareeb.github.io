@@ -7311,5 +7311,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 677, Sultanate edition 1/136.",
       "text": "Mālik ibn al-Ḥuwayrith came to us in this mosque of ours and said, ‘I am going to lead you in prayer. My purpose here is to show you how I saw the Prophet ﷺ pray.’ I asked Abū Qilābah how he used to pray. He said, ‘Like this teacher of ours.’ He said that this teacher would sit after lifting his head from prostration, before rising in the first rakʿah."
     }
+  },
+  "678": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩٢، https://hadith.dev/service-content/345952",
+    "sharh": "روى أبو موسى أن النبي ﷺ أمر بتقديم أبي بكر للصلاة بالناس حين اشتد مرضه. راجعته عائشة وذكرت رقة قلب أبي بكر، فأعاد الأمر، فصلى أبو بكر بالناس في حياة النبي ﷺ.",
+    "fawaid": [
+      "استدل ابن حجر بترجمة الباب على تقديم الأعلم والأفضل، وذكر أن تفصيل ترتيب الأئمة يأتي بعد بابين.",
+      "عيّن ابن حجر حسينًا في هذا الإسناد بأنه حسين بن علي الجعفي، وأبا بردة بأنه ابن أبي موسى الأشعري.",
+      "ذكر ابن حجر أن بلالًا هو المبعوث لإبلاغ أبي بكر، وعزا استمرار إمامته إلى آخر حياة النبي ﷺ إلى ما صرّح به موسى بن عقبة في المغازي."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 678, Sultanate edition 1/136.",
+      "text": "The Prophet ﷺ fell ill. When his illness grew severe, he said, ‘Tell Abū Bakr to lead the people in prayer.’ ʿĀʾishah said, ‘He is a tenderhearted man. If he stands in your place, he will be unable to lead the people in prayer.’ He said, ‘Tell Abū Bakr to lead the people in prayer.’ She raised it again, and he said to her, ‘Tell Abū Bakr to lead the people in prayer. You are like the women in Joseph’s story.’ The messenger came to Abū Bakr, and Abū Bakr led the people in prayer during the Prophet’s lifetime."
+    }
   }
 }
