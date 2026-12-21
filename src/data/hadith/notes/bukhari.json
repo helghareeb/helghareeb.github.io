@@ -7251,5 +7251,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 673. Sultanate edition, vol. 1, p. 135.",
       "text": "Ibn ʿUmar reported that the Messenger of Allah ﷺ said, “When your evening meal is set before you and the prayer has been called to begin, start with the meal, and let no one hurry until he has finished.” Nāfiʿ reported that when food was served to Ibn ʿUmar and the prayer was called to begin, he would wait until he had finished, even though he could hear the imam reciting."
     }
+  },
+  "674": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٨، https://hadith.dev/service-content/345944. العيني، عمدة القاري، ٥/١٩٨، https://hadith.dev/service-content/392942",
+    "sharh": "أورد البخاري متابعة زهير ووهب بن عثمان عن موسى بن عقبة في حديث ابن عمر. وأتبعها بتعقيب عن رواية إبراهيم بن المنذر عن وهب ونسبته إلى المدينة.",
+    "fawaid": [
+      "رقم ٦٧٤ للمتابعة في ترقيم محمد فؤاد عبد الباقي. يعرضها الجامع ضمن سجل الحديث ٦٧٣.",
+      "ذكر ابن حجر أن زهيرًا هو ابن معاوية الجعفي، وأن أبا عوانة وصل طريقه.",
+      "بيّن العيني أن أبا عبد الله في عبارة «قال أبو عبد الله: رواه» هو البخاري. وعبارة التعقيب متميزة من لفظ الحديث المرفوع."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, numbered passage 674. Sultanate edition, vol. 1, p. 135.",
+      "text": "Zuhayr and Wahb ibn ʿUthmān related through Mūsā ibn ʿUqbah, from Nāfiʿ, from Ibn ʿUmar, that the Prophet ﷺ said, “When one of you is eating, let him finish what he needs without hurrying, even if the prayer has been called to begin.” Al-Bukhari adds that Ibrāhīm ibn al-Mundhir related it from Wahb ibn ʿUthmān, who was from Medina."
+    }
   }
 }

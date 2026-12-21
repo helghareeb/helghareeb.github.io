@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 673,
+      "last": 674,
       "hadith": [
         {
           "n": 603,
@@ -28876,6 +28876,46 @@
           "en": {
             "narrator": "Nafi`",
             "text": "Ibn `Umar said, \"Allah's Messenger (ﷺ) said, 'If the supper is served for anyone of you and the Iqama is pronounced, start with the supper and don't be in haste (and carry on eating) till you finish it.\" If food was served for Ibn `Umar and Iqama was pronounced, he never came to the prayer till he finished it (i.e. food) in spite of the fact that he heard the recitation (of the Qur'an) by the Imam (in the prayer)",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 674,
+          "bab": {
+            "ar": "باب إذا حضر الطعام وأقيمت الصلاة",
+            "en": "When food is served and the prayer is called to begin"
+          },
+          "isnad": "وَقَالَ زُهَيْرٌ وَوَهْبُ بْنُ عُثْمَانَ ، عَنْ مُوسَى بْنِ عُقْبَةَ ، عَنْ نَافِعٍ عَنِ ابْنِ عُمَرَ قَالَ: قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ:",
+          "matn": "«إِذَا كَانَ أَحَدُكُمْ عَلَى الطَّعَامِ فَلَا يَعْجَلْ ، حَتَّى يَقْضِيَ حَاجَتَهُ مِنْهُ ، وَإِنْ أُقِيمَتِ الصَّلَاةُ». رَوَاهُ إِبْرَاهِيمُ بْنُ الْمُنْذِرِ ، عَنْ وَهْبِ بْنِ عُثْمَانَ ، وَوَهْبٌ مَدِينِيٌّ.",
+          "gharib": [
+            {
+              "word": "مَدِينِيٌّ",
+              "meaning": "منسوب إلى مدينة رسول الله ﷺ.",
+              "source": "https://hadith.dev/service-content/392942"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، متابعة رقم ٦٧٤",
+            "en": "Sahih al-Bukhari, Call to Prayers, passage 674"
+          },
+          "en": {
+            "narrator": "Ibn `Umar",
+            "text": "The Prophet (ﷺ) said, \"If anyone of you is having his meals, he should not hurry up till he is satisfied even if the prayer has been started",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
