@@ -7163,5 +7163,19 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 667. Sultanate edition, vol. 1, p. 134.",
       "text": "Maḥmūd ibn al-Rabīʿ al-Anṣārī reported that ʿItbān ibn Mālik, who was blind, used to lead his people in prayer. He told Allah’s Messenger ﷺ that darkness and floodwater would come, and that his eyesight was impaired. He asked him to pray in a place in his house that he could use for prayer. Allah’s Messenger ﷺ came and asked where he would like him to pray. ʿItbān pointed to a place in the house, and Allah’s Messenger ﷺ prayed there."
     }
+  },
+  "668": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٤، https://hadith.dev/service-content/345938",
+    "sharh": "خطب ابن عباس رضي الله عنهما في يوم موحل، وأمر المؤذن أن يدعو الناس إلى الصلاة في رحالهم. بيّن لهم أن النبي ﷺ فعل ذلك، وذكر ما يشق عليهم من الخروج. وجاءت متابعة حمّاد عن عاصم بلفظ يذكر مشيهم في الطين إلى الركب.",
+    "fawaid": [
+      "فسّر ابن حجر «إنها عزمة» بالجمعة، وذكر أن الإمام يصلي بمن حضر في حال العذر المرخّص للتخلّف.",
+      "حُفظت متابعة حمّاد عن عاصم بعد صدر الرواية، وفيها لفظ «كرهت أن أؤثّمكم»."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 668. Sultanate edition, vol. 1, pp. 134–135.",
+      "text": "ʿAbd Allāh ibn al-Ḥārith reported that Ibn ʿAbbās addressed them on a muddy day. When the caller reached “Come to prayer,” Ibn ʿAbbās told him to say, “Pray where you are staying.” The people looked at one another as if they disapproved. He said, “It is as though you objected. One better than me did this,” meaning the Prophet ﷺ. “The Friday prayer is an obligation, and I did not want to put you to hardship.” Ḥammād also transmitted a similar report through ʿĀṣim, from ʿAbd Allāh ibn al-Ḥārith, from Ibn ʿAbbās, with the wording, “I did not want to cause you to incur sin by coming and wading through the mud up to your knees.”"
+    }
   }
 }
