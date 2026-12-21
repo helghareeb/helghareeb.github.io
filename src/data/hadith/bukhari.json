@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 665,
+      "last": 666,
       "hadith": [
         {
           "n": 603,
@@ -28551,6 +28551,46 @@
           "en": {
             "narrator": "`Aisha",
             "text": "\"When the Prophet (ﷺ) became seriously ill and his disease became aggravated he asked for permission from his wives to be nursed in my house and he was allowed. He came out with the help of two men and his legs were dragging on the ground. He was between Al-`Abbas and another man.\" 'Ubaidullah said, \"I told Ibn `Abbas what `Aisha had narrated and he said, 'Do you know who was the (second) man whose name `Aisha did not mention'\" I said, 'No.' Ibn `Abbas said, 'He was `Ali Ibn Abi Talib",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 666,
+          "bab": {
+            "ar": "باب الرخصة في المطر والعلة أن يصلي في رحله",
+            "en": "Permission to pray where one is staying because of rain or another excuse"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يُوسُفَ قَالَ: أَخْبَرَنَا مَالِكٌ، عَنْ نَافِعٍ، أَنَّ ابْنَ عُمَرَ",
+          "matn": "أَذَّنَ بِالصَّلَاةِ فِي لَيْلَةٍ ذَاتِ بَرْدٍ وَرِيحٍ، ثُمَّ قَالَ: أَلَا صَلُّوا فِي الرِّحَالِ. ثُمَّ قَالَ: إِنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَأْمُرُ الْمُؤَذِّنَ إِذَا كَانَتْ لَيْلَةٌ ذَاتُ بَرْدٍ وَمَطَرٍ يَقُولُ: أَلَا صَلُّوا فِي الرِّحَالِ.",
+          "gharib": [
+            {
+              "word": "الرِّحَالِ",
+              "meaning": "المواضع التي ينزلها الناس ويقيمون فيها. وتعبير الصلاة في الرحل يتناول الصلاة فرادى أو جماعة كما بيّن ابن حجر.",
+              "source": "https://hadith.dev/service-content/345936"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٦٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 666"
+          },
+          "en": {
+            "narrator": "Nafi`",
+            "text": "Once on a very cold and stormy night, Ibn `Umar pronounced the Adhan for the prayer and then said, \"Pray in your homes.\" He (Ibn `Umar) added. \"On very cold and rainy nights Allah's Messenger (ﷺ) used to order the Mu'adh-dhin to say, 'Pray in your homes",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

@@ -7136,5 +7136,19 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 665. Sultanate edition, vol. 1, p. 134.",
       "text": "ʿĀʾisha said: When the Prophet ﷺ became gravely ill and his pain intensified, he asked his wives for permission to be cared for in my home, and they gave him permission. He came out supported by two men, his feet dragging on the ground. Al-ʿAbbās and another man were supporting him. ʿUbayd Allāh said: I told Ibn ʿAbbās what ʿĀʾisha had said. He asked me, “Do you know who the man was whom ʿĀʾisha did not name?” I said, “No.” He said, “It was ʿAlī ibn Abī Ṭālib.”"
     }
+  },
+  "666": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٤، https://hadith.dev/service-content/345936",
+    "sharh": "ذكر نافع أن ابن عمر أذّن في ليلةٍ باردة ذات ريح، ثم دعا الناس إلى الصلاة في رحالهم. وذكر ابن عمر أمر النبي ﷺ المؤذّن بهذا النداء في ليلة البرد والمطر.",
+    "fawaid": [
+      "يذكر الحديث فعل ابن عمر أولًا، ثم ما رواه عن أمر النبي ﷺ للمؤذّن.",
+      "بيّن ابن حجر أن لفظ العلّة في ترجمة الباب يتناول أعذارًا أعمّ من المطر، وأن الصلاة في الرحل قد تكون فرادى أو جماعة."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 666. Sultanate edition, vol. 1, p. 134.",
+      "text": "Nāfiʿ reported that Ibn ʿUmar called the people to prayer on a cold, windy night and then said, “Pray where you are staying.” He then said that Allah’s Messenger ﷺ would instruct the caller to say, on a cold, rainy night, “Pray where you are staying.”"
+    }
   }
 }
