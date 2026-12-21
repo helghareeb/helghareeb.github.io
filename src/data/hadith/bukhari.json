@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 674,
+      "last": 675,
       "hadith": [
         {
           "n": 603,
@@ -28916,6 +28916,46 @@
           "en": {
             "narrator": "Ibn `Umar",
             "text": "The Prophet (ﷺ) said, \"If anyone of you is having his meals, he should not hurry up till he is satisfied even if the prayer has been started",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 675,
+          "bab": {
+            "ar": "باب إذا دعي الإمام إلى الصلاة وبيده ما يأكل",
+            "en": "When the imam is called to prayer while holding food"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللهِ قَالَ: حَدَّثَنَا إِبْرَاهِيمُ ، عَنْ صَالِحٍ ، عَنِ ابْنِ شِهَابٍ قَالَ: أَخْبَرَنِي جَعْفَرُ بْنُ عَمْرِو بْنِ أُمَيَّةَ: أَنَّ أَبَاهُ قَالَ:",
+          "matn": "رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَأْكُلُ ذِرَاعًا يَحْتَزُّ مِنْهَا ، فَدُعِيَ إِلَى الصَّلَاةِ ، فَقَامَ فَطَرَحَ السِّكِّينَ ، فَصَلَّى وَلَمْ يَتَوَضَّأْ.",
+          "gharib": [
+            {
+              "word": "يَحْتَزُّ",
+              "meaning": "يقطع بالسكين.",
+              "source": "https://hadith.dev/service-content/345217"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٧٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 675"
+          },
+          "en": {
+            "narrator": "Ja`far bin `Amr bin Umaiya",
+            "text": "My father said, \"I saw Allah's Messenger (ﷺ) eating a piece of meat from the shoulder of a sheep and he was called for the prayer. He stood up, put down the knife and prayed but did not perform ablution",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

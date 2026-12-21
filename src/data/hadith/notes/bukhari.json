@@ -7266,5 +7266,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, numbered passage 674. Sultanate edition, vol. 1, p. 135.",
       "text": "Zuhayr and Wahb ibn ʿUthmān related through Mūsā ibn ʿUqbah, from Nāfiʿ, from Ibn ʿUmar, that the Prophet ﷺ said, “When one of you is eating, let him finish what he needs without hurrying, even if the prayer has been called to begin.” Al-Bukhari adds that Ibrāhīm ibn al-Mundhir related it from Wahb ibn ʿUthmān, who was from Medina."
     }
+  },
+  "675": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩٠ و١/٣٧٢، https://hadith.dev/service-content/345946 وhttps://hadith.dev/service-content/345217",
+    "sharh": "يذكر عمرو بن أمية أن النبي ﷺ كان يقطع من ذراع يأكل منها، فلما دُعي إلى الصلاة طرح السكين وصلّى من غير وضوء جديد.",
+    "fawaid": [
+      "سبق أصل الخبر في كتاب الوضوء في الحديث ٢٠٨ من طريق عقيل عن ابن شهاب، وأورده البخاري هنا من طريق صالح عن ابن شهاب.",
+      "ذكر ابن حجر احتمال تخصيص الإمام بترجمة هذا الباب، وذكر احتمال أن يكون النبي ﷺ قد قضى حاجته من الطعام، فلا يحسم الفعل وحده حكم التقديم في كل حال.",
+      "سمّى ابن حجر إبراهيم في هذا الإسناد ابن سعد، وصالحًا ابن كيسان."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 675. Sultanate edition, vol. 1, p. 136.",
+      "text": "I saw the Messenger of Allah ﷺ eating from a foreleg and cutting pieces from it. He was called to prayer, so he stood up, put the knife down, and prayed without renewing his ablution."
+    }
   }
 }
