@@ -7191,5 +7191,20 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 669. Sultanate edition, vol. 1, p. 135.",
       "text": "Abū Salamah asked Abū Saʿīd al-Khudrī, who said that a cloud brought rain until water ran through the roof, which was made of palm branches. The prayer was called, and he saw Allah’s Messenger ﷺ prostrate in the water and mud until he could see traces of mud on his forehead."
     }
+  },
+  "670": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٥، https://hadith.dev/service-content/345940",
+    "sharh": "روى أنس رضي الله عنه أن رجلًا من الأنصار دعا النبي ﷺ إلى بيته، فبسط له حصيرًا ورشّ طرفه بالماء، فصلّى عليه ركعتين. فسأل رجل من آل الجارود أنسًا عن صلاة الضحى، فذكر ما رآه في ذلك اليوم.",
+    "fawaid": [
+      "أورد ابن حجر احتمال أن يكون الأنصاري عتبان بن مالك لتقارب القصتين، وصرّح بأنه لم يرَ تعيينه صريحًا. وظاهر كلام ابن رجب أنه رجل آخر. https://hadith.dev/service-content/391160",
+      "جواب أنس يصف ما رآه، وفيه تمييز بين رواية الواقعة وسؤال الرجل من آل الجارود.",
+      "في متن السلطانية «صلى عليه ركعتين»، وفي الحاشية وفتح الباري «فصلى عليه ركعتين»."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 670. Sultanate edition, vol. 1, p. 135.",
+      "text": "Anas reported that a man of the Anṣār said he could not pray with the Prophet ﷺ. The man was heavily built. He prepared food for the Prophet and invited him to his home. He spread a mat for him and sprinkled water on its edge, and the Prophet prayed two units on it. A man of the family of al-Jārūd asked Anas whether the Prophet used to pray the forenoon prayer. Anas said he had only seen him pray it on that day."
+    }
   }
 }
