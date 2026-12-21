@@ -7121,5 +7121,20 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 664. Sultanate edition, vol. 1, pp. 133–134.",
       "text": "Al-Aswad said: We were with ʿĀʾisha, may Allah be pleased with her, and spoke of keeping up the prayer and honoring it. She said: When Allah’s Messenger ﷺ fell ill with the illness in which he died, the time for prayer came and the call was made. He said, “Tell Abū Bakr to lead the people in prayer.” The reply came that Abū Bakr was tender-hearted and would be unable to lead the people if he stood in the Prophet’s place. He repeated his instruction and they repeated their reply. On the third occasion he said, “You are the women of Joseph’s story. Tell Abū Bakr to lead the people in prayer.” Abū Bakr went out and prayed. Feeling some relief, the Prophet ﷺ came out supported by two men. It is as though I can see his feet dragging from the pain. Abū Bakr began to step back, but the Prophet ﷺ gestured to him to stay where he was. He was then brought forward until he sat beside him. Al-Aʿmash was asked whether the Prophet ﷺ prayed while Abū Bakr followed his prayer and the people followed Abū Bakr. He nodded yes. Abū Dāwūd transmitted part of the report from Shuʿba, from al-Aʿmash. Abū Muʿāwiya added that the Prophet sat on Abū Bakr’s left and that Abū Bakr prayed standing."
     }
+  },
+  "665": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٢، https://hadith.dev/service-content/345934",
+    "sharh": "ذكرت أم المؤمنين عائشة رضي الله عنها أن النبي ﷺ استأذن أزواجه حين اشتد به المرض أن يُمرَّض في بيتها، وأنه خرج بين العباس ورجل آخر. ثم نقل عبيد الله جواب ابن عباس، فسمّى الرجل الآخر علي بن أبي طالب رضي الله عنه.",
+    "fawaid": [
+      "جاء استئذان النبي ﷺ أزواجه في سياق اشتداد مرضه، وصرّحت عائشة بأنهن أذنّ له.",
+      "عُيِّن الرجل الآخر في جواب ابن عباس لعبيد الله. وناقش ابن حجر تعيين هذا المبهم وطرق الخبر.",
+      "كلام عبيد الله وجواب ابن عباس بعد رواية عائشة. قَالَ عُبَيْدُ اللهِ : فَذَكَرْتُ ذَلِكَ لِابْنِ عَبَّاسٍ ، مَا قَالَتْ عَائِشَةُ ، فَقَالَ لِي: وَهَلْ تَدْرِي مَنِ الرَّجُلُ الَّذِي لَمْ تُسَمِّ عَائِشَةُ؟ قُلْتُ: لَا ، قَالَ: هُوَ عَلِيُّ بْنُ أَبِي طَالِبٍ ."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 665. Sultanate edition, vol. 1, p. 134.",
+      "text": "ʿĀʾisha said: When the Prophet ﷺ became gravely ill and his pain intensified, he asked his wives for permission to be cared for in my home, and they gave him permission. He came out supported by two men, his feet dragging on the ground. Al-ʿAbbās and another man were supporting him. ʿUbayd Allāh said: I told Ibn ʿAbbās what ʿĀʾisha had said. He asked me, “Do you know who the man was whom ʿĀʾisha did not name?” I said, “No.” He said, “It was ʿAlī ibn Abī Ṭālib.”"
+    }
   }
 }
