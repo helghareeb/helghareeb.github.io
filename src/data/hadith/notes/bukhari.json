@@ -7236,5 +7236,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 672. Sultanate edition, vol. 1, p. 135.",
       "text": "Anas ibn Mālik reported that the Messenger of Allah ﷺ said, “When the evening meal is served, start with it before you pray Maghrib, and do not hurry through your meal.”"
     }
+  },
+  "673": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٨، https://hadith.dev/service-content/345944",
+    "sharh": "يروي نافع عن ابن عمر الأمر بالبداءة بالعشاء إذا وُضع وأقيمت الصلاة، ثم يذكر عمل ابن عمر حين يُقدّم إليه الطعام وتقام الصلاة.",
+    "fawaid": [
+      "بيّن ابن حجر أن خبر عمل ابن عمر موصول عطفًا على المرفوع، وذكر طريقًا صرّح فيه نافع برواية عمل ابن عمر.",
+      "في متن السلطانية هنا «وإنه ليسمع قراءة الإمام». وذكر ابن حجر اختلاف الرواية في لام التوكيد.",
+      "تأتي بعد ذلك رواية زهير ووهب بن عثمان عن موسى بن عقبة، ولها الرقم ٦٧٤ في ترقيم محمد فؤاد عبد الباقي."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 673. Sultanate edition, vol. 1, p. 135.",
+      "text": "Ibn ʿUmar reported that the Messenger of Allah ﷺ said, “When your evening meal is set before you and the prayer has been called to begin, start with the meal, and let no one hurry until he has finished.” Nāfiʿ reported that when food was served to Ibn ʿUmar and the prayer was called to begin, he would wait until he had finished, even though he could hear the imam reciting."
+    }
   }
 }

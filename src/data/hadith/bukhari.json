@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 672,
+      "last": 673,
       "hadith": [
         {
           "n": 603,
@@ -28836,6 +28836,46 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "Allah's Messenger (ﷺ) said, \"If the supper is served start having it before praying the Maghrib prayer and do not be hasty in finishing it",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 673,
+          "bab": {
+            "ar": "باب إذا حضر الطعام وأقيمت الصلاة",
+            "en": "When food is served and the prayer is called to begin"
+          },
+          "isnad": "حَدَّثَنَا عُبَيْدُ بْنُ إِسْمَاعِيلَ ، عَنْ أَبِي أُسَامَةَ ، عَنْ عُبَيْدِ اللهِ ، عَنْ نَافِعٍ ، عَنِ ابْنِ عُمَرَ قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ:",
+          "matn": "«إِذَا وُضِعَ عَشَاءُ أَحَدِكُمْ ، وَأُقِيمَتِ الصَّلَاةُ ، فَابْدَءُوا بِالْعَشَاءِ ، وَلَا يَعْجَلْ حَتَّى يَفْرُغَ مِنْهُ». وَكَانَ ابْنُ عُمَرَ يُوضَعُ لَهُ الطَّعَامُ وَتُقَامُ الصَّلَاةُ ، فَلَا يَأْتِيهَا حَتَّى يَفْرُغَ ، وَإِنَّهُ لَيَسْمَعُ قِرَاءَةَ الْإِمَامِ.",
+          "gharib": [
+            {
+              "word": "يَفْرُغَ",
+              "meaning": "ينتهي من طعامه.",
+              "source": "https://hadith.dev/service-content/345944"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٧٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 673"
+          },
+          "en": {
+            "narrator": "Nafi`",
+            "text": "Ibn `Umar said, \"Allah's Messenger (ﷺ) said, 'If the supper is served for anyone of you and the Iqama is pronounced, start with the supper and don't be in haste (and carry on eating) till you finish it.\" If food was served for Ibn `Umar and Iqama was pronounced, he never came to the prayer till he finished it (i.e. food) in spite of the fact that he heard the recitation (of the Qur'an) by the Imam (in the prayer)",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
