@@ -7221,5 +7221,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 671. Sultanate edition, vol. 1, p. 135.",
       "text": "ʿĀʾishah reported that the Prophet ﷺ said, “When the evening meal is served and the prayer has been called to begin, start with the meal.”"
     }
+  },
+  "672": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٨، https://hadith.dev/service-content/345943",
+    "sharh": "روى أنس رضي الله عنه أن النبي ﷺ أمر بالبداءة بالعَشاء إذا قُدّم قبل صلاة المغرب، وبألا يعجل الناس عن عشائهم.",
+    "fawaid": [
+      "في رواية أنس ذكر صلاة المغرب كما في متن السلطانية، وبه يُفهم وجه استدلال الشراح بهذه الرواية عند شرح رواية عائشة في الباب.",
+      "ذكر ابن حجر أن عند الإسماعيلي تصريح الليث بالسماع من عُقيل، وتصريح ابن شهاب بالإخبار عن أنس.",
+      "أورد ابن حجر زيادة «وأحدكم صائم» من طريق آخر، وذكر أن لفظ مسلم من طريق ابن وهب عن عمرو بغيرها."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 672. Sultanate edition, vol. 1, p. 135.",
+      "text": "Anas ibn Mālik reported that the Messenger of Allah ﷺ said, “When the evening meal is served, start with it before you pray Maghrib, and do not hurry through your meal.”"
+    }
   }
 }
