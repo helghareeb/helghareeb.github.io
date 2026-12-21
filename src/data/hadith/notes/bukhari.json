@@ -7150,5 +7150,18 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 666. Sultanate edition, vol. 1, p. 134.",
       "text": "Nāfiʿ reported that Ibn ʿUmar called the people to prayer on a cold, windy night and then said, “Pray where you are staying.” He then said that Allah’s Messenger ﷺ would instruct the caller to say, on a cold, rainy night, “Pray where you are staying.”"
     }
+  },
+  "667": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٤، https://hadith.dev/service-content/345936",
+    "sharh": "أخبر عتبان بن مالك رضي الله عنه النبي ﷺ بما يلقاه من الظلمة والسيل مع ضعف بصره، وطلب أن يصلّي في موضعٍ من بيته يتخذه للصلاة، فأتاه النبي ﷺ وسأله عن الموضع الذي يحب، فصلّى حيث أشار.",
+    "fawaid": [
+      "أشار ابن حجر إلى أن قصة عتبان وردت بسياق أتمّ في باب المساجد في البيوت، وبيّن أن إسماعيل في هذا الإسناد هو ابن أبي أويس."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 667. Sultanate edition, vol. 1, p. 134.",
+      "text": "Maḥmūd ibn al-Rabīʿ al-Anṣārī reported that ʿItbān ibn Mālik, who was blind, used to lead his people in prayer. He told Allah’s Messenger ﷺ that darkness and floodwater would come, and that his eyesight was impaired. He asked him to pray in a place in his house that he could use for prayer. Allah’s Messenger ﷺ came and asked where he would like him to pray. ʿItbān pointed to a place in the house, and Allah’s Messenger ﷺ prayed there."
+    }
   }
 }

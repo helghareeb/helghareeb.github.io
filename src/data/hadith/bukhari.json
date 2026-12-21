@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 666,
+      "last": 667,
       "hadith": [
         {
           "n": 603,
@@ -28591,6 +28591,46 @@
           "en": {
             "narrator": "Nafi`",
             "text": "Once on a very cold and stormy night, Ibn `Umar pronounced the Adhan for the prayer and then said, \"Pray in your homes.\" He (Ibn `Umar) added. \"On very cold and rainy nights Allah's Messenger (ﷺ) used to order the Mu'adh-dhin to say, 'Pray in your homes",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 667,
+          "bab": {
+            "ar": "باب الرخصة في المطر والعلة أن يصلي في رحله",
+            "en": "Permission to pray where one is staying because of rain or another excuse"
+          },
+          "isnad": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ: حَدَّثَنِي مَالِكٌ ، عَنِ ابْنِ شِهَابٍ ، عَنْ مَحْمُودِ بْنِ الرَّبِيعِ الْأَنْصَارِيِّ :",
+          "matn": "أَنَّ عِتْبَانَ بْنَ مَالِكٍ كَانَ يَؤُمُّ قَوْمَهُ وَهُوَ أَعْمَى ، وَأَنَّهُ قَالَ لِرَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: يَا رَسُولَ اللهِ ، إِنَّهَا تَكُونُ الظُّلْمَةُ وَالسَّيْلُ ، وَأَنَا رَجُلٌ ضَرِيرُ الْبَصَرِ ، فَصَلِّ يَا رَسُولَ اللهِ فِي بَيْتِي مَكَانًا أَتَّخِذُهُ مُصَلَّى ، فَجَاءَهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: أَيْنَ تُحِبُّ أَنْ أُصَلِّيَ . فَأَشَارَ إِلَى مَكَانٍ مِنَ الْبَيْتِ ، فَصَلَّى فِيهِ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ .",
+          "gharib": [
+            {
+              "word": "مُصَلًّى",
+              "meaning": "موضعًا للصلاة.",
+              "source": "https://hadith.dev/service-content/392932"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٦٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 667"
+          },
+          "en": {
+            "narrator": "Mahmud bin Rabi` Al-Ansari",
+            "text": "`Itban bin Malik used to lead his people (tribe) in prayer and was a blind man, he said to Allah's Apostle , \"O Allah's Messenger (ﷺ)! At times it is dark and flood water is flowing (in the valley) and I am a blind man, so please pray at a place in my house so that I can take it as a Musalla (praying place).\" So Allah's Messenger (ﷺ) went to his house and said, \"Where do you like me to pray?\" 'Itban pointed to a place in his house and Allah's Messenger (ﷺ), offered the prayer there",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
