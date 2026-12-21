@@ -7206,5 +7206,20 @@
       "source": "Translation from Sahih al-Bukhari, Call to Prayers, hadith 670. Sultanate edition, vol. 1, p. 135.",
       "text": "Anas reported that a man of the Anṣār said he could not pray with the Prophet ﷺ. The man was heavily built. He prepared food for the Prophet and invited him to his home. He spread a mat for him and sprinkled water on its edge, and the Prophet prayed two units on it. A man of the family of al-Jārūd asked Anas whether the Prophet used to pray the forenoon prayer. Anas said he had only seen him pray it on that day."
     }
+  },
+  "671": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٨٦، https://hadith.dev/service-content/345942",
+    "sharh": "تروي أم المؤمنين عائشة رضي الله عنها الأمر بالبداءة بالعَشاء إذا قُدّم وأقيمت الصلاة. وبيّن ابن حجر أن روايات «حضر» و«وُضع» تُجمع بحمل الحضور على تقديم الطعام للأكل.",
+    "fawaid": [
+      "من ترجمة الباب: وكان ابن عمر يبدأ بالعشاء.",
+      "ومن ترجمة الباب: وقال أبو الدرداء: من فقه المرء إقباله على حاجته حتى يقبل على صلاته وقلبه فارغ.",
+      "عيّن ابن حجر يحيى في الإسناد بأنه ابن سعيد القطّان. وذكر أن البخاري أسند خبر ابن عمر بمعناه في الباب، وأن ابن المبارك وصل أثر أبي الدرداء في كتاب الزهد."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 671. Sultanate edition, vol. 1, p. 135.",
+      "text": "ʿĀʾishah reported that the Prophet ﷺ said, “When the evening meal is served and the prayer has been called to begin, start with the meal.”"
+    }
   }
 }

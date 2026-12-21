@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 670,
+      "last": 671,
       "hadith": [
         {
           "n": 603,
@@ -28756,6 +28756,46 @@
           "en": {
             "narrator": "Anas bin Seereen",
             "text": "I heard Anas saying, \"A man from Ansar said to the Prophet, 'I cannot pray with you (in congregation).' He was a very fat man and he prepared a meal for the Prophet (ﷺ) and invited him to his house. He spread out a mat for the Prophet, and washed one of its sides with water, and the Prophet (ﷺ) prayed two rak`at on it.\" A man from the family of Al-Jaruid [??] asked, \"Did the Prophet (ﷺ) used to pray the Duha (forenoon) prayer?\" Anas said, \"I did not see him praying the Duha prayer except on that day",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 671,
+          "bab": {
+            "ar": "باب إذا حضر الطعام وأقيمت الصلاة",
+            "en": "When food is served and the prayer is called to begin"
+          },
+          "isnad": "حَدَّثَنَا مُسَدَّدٌ قَالَ: حَدَّثَنَا يَحْيَى ، عَنْ هِشَامٍ قَالَ: حَدَّثَنِي أَبِي قَالَ: سَمِعْتُ عَائِشَةَ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ:",
+          "matn": "إِذَا وُضِعَ الْعَشَاءُ ، وَأُقِيمَتِ الصَّلَاةُ ، فَابْدَءُوا بِالْعَشَاءِ .",
+          "gharib": [
+            {
+              "word": "العَشَاءُ",
+              "meaning": "طعام المساء.",
+              "source": "https://hadith.dev/service-content/392939"
+            }
+          ],
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٦٧١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 671"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "The Prophet (ﷺ) said, \"If supper is served, and Iqama is pronounced one should start with the supper",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
