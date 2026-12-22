@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 714,
+      "last": 715,
       "hadith": [
         {
           "n": 603,
@@ -30586,6 +30586,46 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "Once Allah's Messenger (ﷺ) prayed two rak`at (instead of four) and finished his prayer. Dhul-Yadain asked him whether the prayer had been reduced or whether he had forgotten. Allah's Messenger (ﷺ) asked the people whether Dhul-Yadain was telling the truth. The people replied in the affirmative. Then Allah's Apostle stood up, offered the remaining two rak`at and then finished his prayer with Taslim and then said, \"Allahu Akbar.\" He followed it with two prostrations like ordinary prostrations or a bit longer",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 715,
+          "bab": {
+            "ar": "باب هل يأخذ الإمام إذا شك بقول الناس",
+            "en": "May the imam rely on what the congregation says if he is unsure?"
+          },
+          "isnad": "حَدَّثَنَا أَبُو الْوَلِيدِ قَالَ: حَدَّثَنَا شُعْبَةُ ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ ، عَنْ أَبِي سَلَمَةَ ، عَنْ أَبِي هُرَيْرَةَ قَالَ:",
+          "matn": "صَلَّى النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الظُّهْرَ رَكْعَتَيْنِ ، فَقِيلَ: صَلَّيْتَ رَكْعَتَيْنِ ، فَصَلَّى رَكْعَتَيْنِ ، ثُمَّ سَلَّمَ ، ثُمَّ سَجَدَ سَجْدَتَيْنِ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "سَجَدَ سَجْدَتَيْنِ",
+              "meaning": "سجد سجدتي السهو بعد السلام، كما يدل ترتيب أفعال الصلاة في هذه الرواية.",
+              "source": "السلطانية ١/١٤٤، وعمدة القاري ٥/٢٥١"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧١٥، السلطانية ١/١٤٤",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 715, Sultanate edition 1/144"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "The Prophet (ﷺ) prayed two rak`at of Zuhr prayer (instead of four) and he was told that he had prayed two rak`at only. Then he prayed two more rak`at and finished them with the Taslim followed by two prostrations",
             "source": "Sunnah.com"
           },
           "audio": {
