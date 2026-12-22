@@ -7721,5 +7721,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 706, Sultanate edition 1/143.",
       "text": "Anas reported that the Prophet ﷺ kept the prayer brief while performing it fully."
     }
+  },
+  "707": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣٦، https://hadith.dev/service-content/346000، وابن رجب، فتح الباري ٤/٢٢١، https://hadith.dev/service-content/391218",
+    "sharh": "روى أبو قتادة أن النبي ﷺ كان ينوي إطالة الصلاة ثم يخفّفها حين يسمع بكاء الصبي مراعاةً لأمه. ونقل ابن حجر عن الزين ابن المنيّر أن ترجمة الباب تتناول مصلحة غير المأموم إذا تعلّقت بالمأموم. وأتبع البخاري الرواية بذكر متابعات بشر بن بكر وابن المبارك وبقيّة عن الأوزاعي.",
+    "fawaid": [
+      "من دخل الصلاة ينوي إطالتها جاز له تخفيفها لمصلحة، ولا تلزمه الإطالة بمجرد النية. ابن رجب، فتح الباري ٤/٢٢١."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 707, Sultanate edition 1/143.",
+      "text": "When I stand to pray, I intend to make the prayer long. Then I hear a child crying and shorten my prayer, because I do not want to burden the child's mother."
+    }
   }
 }
