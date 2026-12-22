@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 678,
+      "last": 679,
       "hadith": [
         {
           "n": 603,
@@ -29081,6 +29081,46 @@
           "en": {
             "narrator": "Abu Musa",
             "text": "\"The Prophet (ﷺ) became sick and when his disease became aggravated, he said, \"Tell Abu Bakr to lead the prayer.\" `Aisha said, \"He is a softhearted man and would not be able to lead the prayer in your place.\" The Prophet (ﷺ) said again, \"Tell Abu Bakr to lead the people in prayer.\" She repeated the same reply but he said, \"Tell Abu Bakr to lead the people in prayer. You are the companions of Joseph.\" So the messenger went to Abu Bakr (with that order) and he led the people in prayer in the lifetime of the Prophet",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 679,
+          "bab": {
+            "ar": "باب أهل العلم والفضل أحق بالإمامة",
+            "en": "People of knowledge and merit have a greater claim to lead the prayer"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يُوسُفَ قَالَ: أَخْبَرَنَا مَالِكٌ ، عَنْ هِشَامِ بْنِ عُرْوَةَ ، عَنْ أَبِيهِ ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ رَضِيَ اللهُ عَنْهَا أَنَّهَا قَالَتْ:",
+          "matn": "إِنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ فِي مَرَضِهِ : مُرُوا أَبَا بَكْرٍ يُصَلِّي بِالنَّاسِ . قَالَتْ عَائِشَةُ: قُلْتُ: إِنَّ أَبَا بَكْرٍ إِذَا قَامَ فِي مَقَامِكَ ، لَمْ يُسْمِعِ النَّاسَ مِنَ الْبُكَاءِ ، فَمُرْ عُمَرَ فَلْيُصَلِّ لِلنَّاسِ. فَقَالَتْ: عَائِشَةُ فَقُلْتُ لِحَفْصَةَ : قُولِي لَهُ: إِنَّ أَبَا بَكْرٍ إِذَا قَامَ فِي مَقَامِكَ ، لَمْ يُسْمِعِ النَّاسَ مِنَ الْبُكَاءِ ، فَمُرْ عُمَرَ فَلْيُصَلِّ لِلنَّاسِ ، فَفَعَلَتْ حَفْصَةُ ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: مَهْ ، إِنَّكُنَّ لَأَنْتُنَّ صَوَاحِبُ يُوسُفَ ، مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ لِلنَّاسِ \". فَقَالَتْ حَفْصَةُ لِعَائِشَةَ : مَا كُنْتُ لِأُصِيبَ مِنْكِ خَيْرًا .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "مَهْ",
+              "meaning": "أي كُفِفْنَ. وصفها ابن حجر بأنها كلمة زجر مبنية على السكون.",
+              "source": "https://hadith.dev/service-content/345953"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٧٩، السلطانية ١/١٣٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 679, Sultanate edition 1/136"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "the mother of the believers: Allah's Messenger (ﷺ) in his illness said, \"Tell Abu Bakr to lead the people in prayer.\" I said to him, \"If Abu Bakr stands in your place, the people would not hear him owing to his (excessive) weeping. So please order `Umar to lead the prayer.\" `Aisha added I said to Hafsa, \"Say to him: If Abu Bakr should lead the people in the prayer in your place, the people would not be able to hear him owing to his weeping; so please, order `Umar to lead the prayer.\" Hafsa did so but Allah's Apostle said, \"Keep quiet! You are verily the Companions of Joseph. Tell Abu Bakr to lead the people in the prayer. \" Hafsa said to `Aisha, \"I never got anything good from you",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

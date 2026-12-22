@@ -7326,5 +7326,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 678, Sultanate edition 1/136.",
       "text": "The Prophet ﷺ fell ill. When his illness grew severe, he said, ‘Tell Abū Bakr to lead the people in prayer.’ ʿĀʾishah said, ‘He is a tenderhearted man. If he stands in your place, he will be unable to lead the people in prayer.’ He said, ‘Tell Abū Bakr to lead the people in prayer.’ She raised it again, and he said to her, ‘Tell Abū Bakr to lead the people in prayer. You are like the women in Joseph’s story.’ The messenger came to Abū Bakr, and Abū Bakr led the people in prayer during the Prophet’s lifetime."
     }
+  },
+  "679": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩٤، https://hadith.dev/service-content/345953",
+    "sharh": "ذكرت أم المؤمنين عائشة أنها راجعت النبي ﷺ في تقديم أبي بكر للصلاة في مرضه لما يغلبه من البكاء، وطلبت من أم المؤمنين حفصة أن تذكر له ذلك. فأكّد النبي ﷺ تقديم أبي بكر.",
+    "fawaid": [
+      "ذكر ابن حجر أن جماعة رووه عن مالك موصولًا بذكر عائشة، وأن أكثر نسخ الموطأ ترويه مرسلًا.",
+      "أشار ابن حجر إلى اختلاف النسخ في الباء واللام في عبارة الصلاة بالناس، وذكر أن اللام في رواية الكُشْمِيهني."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 679, Sultanate edition 1/136.",
+      "text": "The Mother of the Believers, ʿĀʾishah, reported that during his illness the Messenger of Allah ﷺ said, “Tell Abū Bakr to lead the people in prayer.” ʿĀʾishah said, “I said, ‘If Abū Bakr stands in your place, his weeping will keep the people from hearing him. Tell ʿUmar to lead the people in prayer.’” ʿĀʾishah continued, “I told Ḥafṣah, ‘Say to him, “If Abū Bakr stands in your place, his weeping will keep the people from hearing him. Tell ʿUmar to lead the people in prayer.”’” Ḥafṣah did so, and the Messenger of Allah ﷺ said, “Enough! You are like the women in Joseph’s story. Tell Abū Bakr to lead the people in prayer.” Ḥafṣah said to ʿĀʾishah, “I never get anything good from you.”"
+    }
   }
 }
