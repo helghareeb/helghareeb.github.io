@@ -7675,5 +7675,38 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 704, Sultanate edition 1/142.",
       "text": "Abū Masʿūd said that a man told the Messenger of Allah, “I delay coming to the dawn prayer because so-and-so makes it too long for us.” The Messenger of Allah ﷺ became angry. Abū Masʿūd said he had never seen him angrier on any occasion than he was that day. He then said, “People, some of you drive others away. Whoever leads people in prayer should make it brief, for behind him are the weak, the elderly and those who have something they need to attend to.”"
     }
+  },
+  "705": {
+    "status": "review",
+    "source": "السلطانية ١/١٤٢–١٤٣، ابن حجر، فتح الباري ٢/٢٣٥، https://hadith.dev/service-content/345996، وابن رجب، فتح الباري ٤/٢١٧، https://hadith.dev/service-content/391215",
+    "sharh": "يروي جابر خبر الرجل الذي جاء مع بعيريه ليلًا فصلّى مع معاذ، ثم انصرف لما أطال معاذ القراءة وشكا ذلك إلى النبي ﷺ. فأرشد النبي ﷺ معاذًا إلى سور أقصر. وذكر ابن حجر أن شعبة تردد في ثبوت الجملة الأخيرة في هذا الطريق، وهي ذكر الكبير والضعيف وذي الحاجة. وفي أصل السلطانية «أو أفاتن» و«أحسب في الحديث»، وفي حاشية الروايات والمراجع الرقمية اختلاف في اللفظين. متابعات البخاري عقب الحديث: قَالَ أَبُو عَبْدِ اللهِ : وَتَابَعَهُ سَعِيدُ بْنُ مَسْرُوقٍ ، وَمِسْعَرٌ ، وَالشَّيْبَانِيُّ. قَالَ عَمْرٌو ، وَعُبَيْدُ اللهِ بْنُ مِقْسَمٍ ، وَأَبُو الزُّبَيْرِ ، عَنْ جَابِرٍ : قَرَأَ مُعَاذٌ فِي الْعِشَاءِ بِالْبَقَرَةِ وَتَابَعَهُ الْأَعْمَشُ ، عَنْ مُحَارِبٍ.",
+    "quran": [
+      {
+        "original": "سَبِّحِ اسْمَ رَبِّكَ",
+        "uthmani": "سَبِّحِ ٱسۡمَ رَبِّكَ",
+        "reference": "الأعلى، من الآية ١ (برواية حفص)",
+        "sourceUrl": "https://qurancomplex.gov.sa/quran-dev/"
+      },
+      {
+        "original": "وَالشَّمْسِ وَضُحَاهَا",
+        "uthmani": "وَٱلشَّمۡسِ وَضُحَىٰهَا",
+        "reference": "الشمس، ١ (برواية حفص)",
+        "sourceUrl": "https://qurancomplex.gov.sa/quran-dev/"
+      },
+      {
+        "original": "وَاللَّيْلِ إِذَا يَغْشَى",
+        "uthmani": "وَٱلَّيۡلِ إِذَا يَغۡشَىٰ",
+        "reference": "الليل، ١ (برواية حفص)",
+        "sourceUrl": "https://qurancomplex.gov.sa/quran-dev/"
+      }
+    ],
+    "fawaid": [
+      "يراعي الإمام من يصلي خلفه في اختيار ما يقرؤه. وتبقى عبارة الشك في الجملة الأخيرة ضمن رواية شعبة. ابن حجر، فتح الباري ٢/٢٣٥، وابن رجب، فتح الباري ٤/٢١٧."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 705, Sultanate edition 1/142–143.",
+      "text": "Jābir ibn ʿAbd Allāh al-Anṣārī said that a man came with two water-drawing camels after night had fallen. He found Muʿādh praying, left his camel and joined him. Muʿādh recited al-Baqarah or al-Nisāʾ, so the man went away. When he heard that Muʿādh had spoken against him, he went to the Prophet ﷺ and complained about Muʿādh. The Prophet ﷺ said three times, “Muʿādh, are you putting people to trial?” The report gives two wordings of this question. He said, “Why did you not pray reciting ‘Glorify the name of your Lord,’ ‘By the sun and its morning brightness,’ and ‘By the night as it covers’?” The report continues, “For the elderly, the weak, and people with needs pray behind you.” The narrator adds, “I think this was in the hadith.” Al-Bukhārī notes corroborating transmissions through Saʿīd ibn Masrūq, Misʿar and al-Shaybānī. ʿAmr, ʿUbayd Allāh ibn Miqsam and Abū al-Zubayr report from Jābir that Muʿādh recited al-Baqarah at the night prayer. Al-Aʿmash also transmitted the report from Muḥārib."
+    }
   }
 }
