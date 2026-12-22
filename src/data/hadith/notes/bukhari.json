@@ -7885,5 +7885,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 718, Sultanate edition 1/145.",
       "text": "Anas reported that the Prophet ﷺ said, “Straighten the rows, for I can see you behind my back.”"
     }
+  },
+  "719": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٣، https://hadith.dev/service-content/346018، وابن رجب، فتح الباري ٤/٢٥٢، https://hadith.dev/service-content/391234",
+    "sharh": "يروي أنس بن مالك أن النبي ﷺ أقبل على المصلين بعدما أُقيمت الصلاة فأمرهم بتسوية الصفوف والتراصّ. واستدل ابن رجب بذلك على استحباب إقبال الإمام على المأمومين بعد الإقامة لتسوية صفوفهم.",
+    "fawaid": [
+      "ذكر ابن حجر أن الحديث يدلّ على جواز الكلام بين الإقامة والدخول في الصلاة. فتح الباري ٢/٢٤٣.",
+      "نبّه ابن حجر إلى تصريح حميد بالتحديث عن أنس في هذا الطريق. فتح الباري ٢/٢٤٣."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 719, Sultanate edition 1/145.",
+      "text": "Anas reported that after the iqamah was called, the Messenger of Allah ﷺ turned to face the congregation and said, “Straighten your rows and close the gaps, for I can see you behind my back.”"
+    }
   }
 }
