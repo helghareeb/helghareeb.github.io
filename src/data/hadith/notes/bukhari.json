@@ -7396,5 +7396,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 683, Sultanate edition 1/137.",
       "text": "ʿĀʾishah said: The Messenger of Allah ﷺ told Abū Bakr to lead the people in prayer during his illness, and Abū Bakr led them. ʿUrwah said: The Messenger of Allah ﷺ felt some relief and came out while Abū Bakr was leading the people. When Abū Bakr saw him, he began to step back, but the Prophet ﷺ gestured to him to stay where he was. The Messenger of Allah ﷺ sat beside Abū Bakr. Abū Bakr followed the Messenger of Allah ﷺ in prayer, and the people followed Abū Bakr."
     }
+  },
+  "684": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩٦، https://hadith.dev/service-content/345960 | العيني، عمدة القاري، ٥/٢٠٨، https://hadith.dev/service-content/392958",
+    "sharh": "ومن كلام البخاري في ترجمة الباب: «فِيهِ عَائِشَةُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ». ذكر سهل بن سعد أن النبي ﷺ ذهب للإصلاح بين بني عمرو بن عوف، فصلّى أبو بكر بالناس حتى قدم النبي ﷺ. وأشار العيني إلى رواية أم المؤمنين عائشة في الباب السابق عند شرح التعليق الذي وضعه البخاري في ترجمة هذا الباب. وبيّن ابن حجر أن «الأول» في مجيء الإمام يعني الإمام الراتب، وأن «الأول» في التأخّر هو الذي تقدّم للصلاة عند غيابه.",
+    "fawaid": [
+      "حفظت ترجمة الباب تعليق عائشة منفصلًا عن إسناد خبر سهل بن سعد.",
+      "بيّن ابن حجر مناسبة الخبر للترجمة بتمييز الإمام الراتب ممن تقدّم في غيابه، وذكر فضل الإصلاح بين الناس."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 684, Sultanate edition 1/137–138.",
+      "text": "The Messenger of Allah ﷺ went to Banū ʿAmr ibn ʿAwf to reconcile them. When it was time for prayer, the muezzin came to Abū Bakr and asked, “Will you lead the people in prayer so I may call the iqāmah?” He agreed and led the prayer. The Messenger of Allah ﷺ arrived while the people were praying and made his way through until he stood in the row. The people clapped. Abū Bakr used to keep his gaze forward during prayer, but when the clapping grew frequent, he turned and saw the Messenger of Allah ﷺ, who gestured for him to stay where he was. Abū Bakr raised his hands and praised Allah for what the Messenger of Allah ﷺ had asked him to do. Then he stepped back into the row and the Messenger of Allah ﷺ stepped forward and led the prayer. When he finished, he asked, “Abū Bakr, what kept you from staying when I told you to?” Abū Bakr said, “It was unbecoming for Ibn Abī Quḥāfah to lead prayer in front of the Messenger of Allah ﷺ.” The Messenger of Allah ﷺ then said, “Why did I see you clap so much? If something calls for your attention during prayer, say Subḥān Allāh. When someone says it, attention is turned to him. Clapping is for women.”"
+    }
   }
 }

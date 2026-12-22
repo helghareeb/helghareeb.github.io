@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 683,
+      "last": 684,
       "hadith": [
         {
           "n": 603,
@@ -29291,6 +29291,46 @@
           "en": {
             "narrator": "Hisham ibn `Urwa's father",
             "text": "`Aisha said, \"Allah's Messenger (ﷺ) ordered Abu Bakr to lead the people in the prayer during his illness and so he led them in prayer.\" `Urwa, a sub narrator, added, \"Allah's Messenger (ﷺ) felt a bit relieved and came out and Abu Bakr was leading the people. When Abu Bakr saw the Prophet (ﷺ) he retreated but the Prophet beckoned him to remain there. Allah's Messenger (ﷺ) sat beside Abu Bakr. Abu Bakr was following the prayer of Allah's Messenger (ﷺ) and the people were following the prayer of Abu Bakr.\"",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 684,
+          "bab": {
+            "ar": "باب من دخل ليؤم الناس فجاء الإمام الأول فتأخر الأول أو لم يتأخر جازت صلاته",
+            "en": "When someone begins leading the prayer and the regular imam arrives"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يُوسُفَ قَالَ: أَخْبَرَنَا مَالِكٌ ، عَنْ أَبِي حَازِمِ بْنِ دِينَارٍ ، عَنْ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيِّ :",
+          "matn": "أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ذَهَبَ إِلَى بَنِي عَمْرِو بْنِ عَوْفٍ لِيُصْلِحَ بَيْنَهُمْ ، فَحَانَتِ الصَّلَاةُ ، فَجَاءَ الْمُؤَذِّنُ إِلَى أَبِي بَكْرٍ ، فَقَالَ: أَتُصَلِّي لِلنَّاسِ فَأُقِيمُ؟ قَالَ: نَعَمْ ، فَصَلَّى أَبُو بَكْرٍ ، فَجَاءَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَالنَّاسُ فِي الصَّلَاةِ ، فَتَخَلَّصَ حَتَّى وَقَفَ فِي الصَّفِّ ، فَصَفَّقَ النَّاسُ ، وَكَانَ أَبُو بَكْرٍ لَا يَلْتَفِتُ فِي صَلَاتِهِ ، فَلَمَّا أَكْثَرَ النَّاسُ التَّصْفِيقَ الْتَفَتَ ، فَرَأَى رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، فَأَشَارَ إِلَيْهِ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أَنِ امْكُثْ مَكَانَكَ. فَرَفَعَ أَبُو بَكْرٍ رَضِيَ اللهُ عَنْهُ يَدَيْهِ ، فَحَمِدَ اللهَ عَلَى مَا أَمَرَهُ بِهِ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ ذَلِكَ ، ثُمَّ اسْتَأْخَرَ أَبُو بَكْرٍ حَتَّى اسْتَوَى فِي الصَّفِّ ، وَتَقَدَّمَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَصَلَّى ، فَلَمَّا انْصَرَفَ قَالَ: يَا أَبَا بَكْرٍ ، مَا مَنَعَكَ أَنْ تَثْبُتَ إِذْ أَمَرْتُكَ؟ . فَقَالَ أَبُو بَكْرٍ: مَا كَانَ لِابْنِ أَبِي قُحَافَةَ أَنْ يُصَلِّيَ بَيْنَ يَدَيْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: مَا لِي رَأَيْتُكُمْ أَكْثَرْتُمُ التَّصْفِيقَ ، مَنْ رَابَهُ شَيْءٌ فِي صَلَاتِهِ فَلْيُسَبِّحْ ، فَإِنَّهُ إِذَا سَبَّحَ الْتُفِتَ إِلَيْهِ ، وَإِنَّمَا التَّصْفِيقُ لِلنِّسَاءِ .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "فَتَخَلَّصَ",
+              "source": "العيني، عمدة القاري ٥/٢٠٨، https://hadith.dev/service-content/392958",
+              "meaning": "اجتاز الصفوف حتى بلغ الصف الأول."
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٨٤، السلطانية ١/١٣٧–١٣٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 684, Sultanate edition 1/137–138"
+          },
+          "en": {
+            "narrator": "Sahl bin Sa`d As-Sa`idi",
+            "text": "Allah's Messenger (ﷺ) went to establish peace among Bani `Amr bin `Auf. In the meantime the time of prayer was due and the Mu'adh-dhin went to Abu Bakr and said, \"Will you lead the prayer, so that I may pronounce the Iqama?\" Abu Bakr replied in the affirmative and led the prayer. Allah's Messenger (ﷺ) came while the people were still praying and he entered the rows of the praying people till he stood in the (first row). The people clapped their hands. Abu Bakr never glanced sideways in his prayer but when the people continued clapping, Abu Bakr looked and saw Allah's Messenger (ﷺ). Allah's Messenger (ﷺ) beckoned him to stay at his place. Abu Bakr raised his hands and thanked Allah for that order of Allah's Messenger (ﷺ) and then he retreated till he reached the first row. Allah's Messenger (ﷺ) went forward and led the prayer. When Allah's Messenger (ﷺ) finished the prayer, he said, \"O Abu Bakr! What prevented you from staying when I ordered you to do so?\" Abu Bakr replied, \"How can Ibn Abi Quhafa (Abu Bakr) dare to lead the prayer in the presence of Allah's Messenger (ﷺ)?\" Then Allah's Messenger (ﷺ) said, \"Why did you clap so much? If something happens to anyone during his prayer he should say Subhan Allah. If he says so he will be attended to, for clapping is for women.\"",
             "source": "Sunnah.com"
           },
           "audio": {
