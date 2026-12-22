@@ -7913,5 +7913,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 720, Sultanate edition 1/145.",
       "text": "Abu Hurayrah reported that the Prophet ﷺ said, “The martyrs are those who drown, die of plague, die of an abdominal illness, or die under a collapse.”"
     }
+  },
+  "721": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٣، https://hadith.dev/service-content/346020، وابن الأثير، النهاية ٥/٢٤٤ و٣/١٨٠",
+    "sharh": "يذكر الخبر فضل التبكير إلى الصلاة، وشهود العشاء والصبح، والتقدم إلى الصف الأول. افتتح البخاري هذه القطعة بلفظ «وقال» عطفًا على الخبر المتقدّم بالإسناد نفسه.",
+    "fawaid": [
+      "ذكر ابن الأثير أن التهجير هنا المبادرة إلى أول وقت الصلاة. النهاية في غريب الحديث والأثر ٥/٢٤٤.",
+      "بيّن ابن حجر مطابقة الخبر للترجمة بلفظ «الصف المقدّم». فتح الباري ٢/٢٤٣."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 721, Sultanate edition 1/145.",
+      "text": "Abu Hurayrah reported on the preceding chain that the Prophet ﷺ also said, “If they knew the reward of going early to prayer, they would race. If they knew the reward of the night and dawn prayers, they would come to them even if they had to crawl. If they knew the reward of the front row, they would draw lots for it.”"
+    }
   }
 }
