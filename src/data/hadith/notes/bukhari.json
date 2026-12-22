@@ -7545,5 +7545,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 694, Sultanate edition 1/140–141.",
       "text": "Abū Hurayra narrated that the Messenger of Allah ﷺ said: “They lead you in prayer. If they do it correctly, the reward is yours. If they do it wrongly, the reward is yours and the fault is theirs.”"
     }
+  },
+  "695": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٢٠، https://hadith.dev/service-content/345979",
+    "sharh": "سأل عبيد الله بن عدي عثمان رضي الله عنه وهو محصور عن الصلاة وراء إمام في زمن الفتنة. وفهم ابن حجر من جواب عثمان الإذن بالصلاة معهم وموافقتهم في الإحسان واجتناب الإساءة. وأثبت البخاري قول الحسن في ترجمة الباب، ونقل بعد تمام أثر عثمان قول الزهري من طريق الزبيدي. ونصّ قول الحسن في ترجمة الباب «صَلِّ وَعَلَيْهِ بِدْعَتُهُ». وبعد تمام أثر عثمان قال البخاري «وَقَالَ الزُّبَيْدِيُّ : قَالَ الزُّهْرِيُّ : لَا نَرَى أَنْ يُصَلَّى خَلْفَ الْمُخَنَّثِ ، إِلَّا مِنْ ضَرُورَةٍ لَا بُدَّ مِنْهَا».",
+    "fawaid": [
+      "ذكر ابن حجر في فوائد أثر عثمان شهود الجماعة زمن الفتنة مع اجتناب ما يُنكَر."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 695, Sultanate edition 1/141.",
+      "text": "ʿUbayd Allāh ibn ʿAdī ibn Khiyār visited ʿUthmān ibn ʿAffān while he was besieged and asked, “You are the imam of the people, and you see what has happened to you. A leader of the turmoil leads us in prayer, and we fear incurring sin.” ʿUthmān said, “Prayer is the best thing people do. When they do good, do good with them. When they do wrong, keep away from their wrongdoing.”"
+    }
   }
 }
