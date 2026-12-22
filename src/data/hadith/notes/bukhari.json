@@ -7899,5 +7899,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 719, Sultanate edition 1/145.",
       "text": "Anas reported that after the iqamah was called, the Messenger of Allah ﷺ turned to face the congregation and said, “Straighten your rows and close the gaps, for I can see you behind my back.”"
     }
+  },
+  "720": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٣، https://hadith.dev/service-content/346020، و٦/٥٠، https://hadith.dev/service-content/349247",
+    "sharh": "يروي أبو هريرة ذكر أربعة من الشهداء في هذا الموضع، وهم من مات بالغرق أو الطاعون أو داء البطن أو الهدم. ويبدأ الخبر المرقّم بعده بلفظ «وقال» على الإسناد المتقدّم، وفيه ذكر فضل الصف المقدّم.",
+    "fawaid": [
+      "جاء لفظ «صاحب الهدم» في طريق عبد الله بن يوسف عن مالك في كتاب الجهاد، وذكره ابن حجر في شرح الحديث ٢٨٢٩. فتح الباري ٦/٥٠.",
+      "وجه مطابقة الباب في الخبر المرقّم بعده، ففيه ذكر فضل الصف المقدّم. ابن حجر، فتح الباري ٢/٢٤٣."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 720, Sultanate edition 1/145.",
+      "text": "Abu Hurayrah reported that the Prophet ﷺ said, “The martyrs are those who drown, die of plague, die of an abdominal illness, or die under a collapse.”"
+    }
   }
 }

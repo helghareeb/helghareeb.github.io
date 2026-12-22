@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 719,
+      "last": 720,
       "hadith": [
         {
           "n": 603,
@@ -30787,6 +30787,46 @@
             "narrator": "Anas bin Malik",
             "text": "Once the Iqama was pronounced and Allah's Messenger (ﷺ) faced us and said, \"Straighten your rows and stand closer together, for I see you from behind my back",
             "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 720,
+          "bab": {
+            "ar": "باب الصف الأول",
+            "en": "The front row"
+          },
+          "isnad": "حَدَّثَنَا أَبُو عَاصِمٍ ، عَنْ مَالِكٍ ، عَنْ سُمَيٍّ ، عَنْ أَبِي صَالِحٍ ، عَنْ أَبِي هُرَيْرَةَ قَالَ: قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ:",
+          "matn": "الشُّهَدَاءُ الْغَرِقُ ، وَالْمَطْعُونُ ، وَالْمَبْطُونُ ، وَالْهَدْمُ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "الْهَدْمُ",
+              "meaning": "صاحبُ الهدم، وهو من مات بسبب انهيار ما وقع عليه.",
+              "source": "رواية البخاري ٢٨٢٩، وانظر ابن حجر، فتح الباري ٦/٥٠"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٢٠، السلطانية ١/١٤٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 720, Sultanate edition 1/145"
+          },
+          "en": {
+            "narrator": "Narrated Abu Hurayrah",
+            "text": "The Prophet ﷺ said, “The martyrs are those who drown, die of plague, die of an abdominal illness, or die under a collapse.”",
+            "source": "Project translation based on the Sultanate edition 1/145"
           },
           "audio": {
             "reader": {
