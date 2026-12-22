@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 680,
+      "last": 681,
       "hadith": [
         {
           "n": 603,
@@ -29161,6 +29161,51 @@
           "en": {
             "narrator": "Az-Zuhri",
             "text": "Anas bin Malik Al-Ansari, told me, \"Abu Bakr used to lead the people in prayer during the fatal illness of the Prophet (ﷺ) till it was Monday. When the people aligned (in rows) for the prayer the Prophet (ﷺ) lifted the curtain of his house and started looking at us and was standing at that time. His face was (glittering) like a page of the Qur'an and he smiled cheerfully. We were about to be put to trial for the pleasure of seeing the Prophet, Abu Bakr retreated to join the row as he thought that the Prophet (ﷺ) would lead the prayer. The Prophet (ﷺ) beckoned us to complete the prayer and he let the curtain fall. On the same day he died",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 681,
+          "bab": {
+            "ar": "باب أهل العلم والفضل أحق بالإمامة",
+            "en": "People of knowledge and merit have a greater claim to lead the prayer"
+          },
+          "isnad": "حَدَّثَنَا أَبُو مَعْمَرٍ قَالَ: حَدَّثَنَا عَبْدُ الْوَارِثِ قَالَ: حَدَّثَنَا عَبْدُ الْعَزِيزِ ، عَنْ أَنَسٍ قَالَ:",
+          "matn": "لَمْ يَخْرُجِ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ثَلَاثًا ، فَأُقِيمَتِ الصَّلَاةُ ، فَذَهَبَ أَبُو بَكْرٍ يَتَقَدَّمُ ، فَقَالَ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِالْحِجَابِ فَرَفَعَهُ ، فَلَمَّا وَضَحَ وَجْهُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، مَا نَظَرْنَا مَنْظَرًا كَانَ أَعْجَبَ إِلَيْنَا مِنْ وَجْهِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حِينَ وَضَحَ لَنَا ، فَأَوْمَأَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِيَدِهِ إِلَى أَبِي بَكْرٍ أَنْ يَتَقَدَّمَ ، وَأَرْخَى النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْحِجَابَ ، فَلَمْ يُقْدَرْ عَلَيْهِ حَتَّى مَاتَ .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "بِالْحِجَابِ",
+              "meaning": "تناول الحجاب فرفعه. حمل ابن حجر «قال» هنا على معنى الفعل.",
+              "source": "https://hadith.dev/service-content/345955"
+            },
+            {
+              "word": "فَأَوْمَأَ",
+              "meaning": "أشار بيده إلى أبي بكر أن يتقدم.",
+              "source": "https://hadith.dev/service-content/391173"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٨١، السلطانية ١/١٣٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 681, Sultanate edition 1/137"
+          },
+          "en": {
+            "narrator": "Anas",
+            "text": "The Prophet (ﷺ) did not come out for three days. The people stood for the prayer and Abu Bakr went ahead to lead the prayer. (In the meantime) the Prophet (ﷺ) caught hold of the curtain and lifted it. When the face of the Prophet (ﷺ) appeared we had never seen a scene more pleasing than the face of the Prophet (ﷺ) as it appeared then. The Prophet (ﷺ) beckoned to Abu Bakr to lead the people in the prayer and then let the curtain fall. We did not see him (again) till he died",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {
