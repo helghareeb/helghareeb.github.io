@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 709,
+      "last": 710,
       "hadith": [
         {
           "n": 603,
@@ -30386,6 +30386,46 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "The Prophet (ﷺ) said, \"When I start the prayer I intend to prolong it, but on hearing the cries of a child, I cut short the prayer because I know that the cries of the child will incite its mother's passions",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 710,
+          "bab": {
+            "ar": "باب من أخف الصلاة عند بكاء الصبي",
+            "en": "Shortening the prayer upon hearing a child cry"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ قَالَ: حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ ، عَنْ سَعِيدٍ ، عَنْ قَتَادَةَ ، عَنْ أَنَسِ بْنِ مَالِكٍ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "إِنِّي لَأَدْخُلُ فِي الصَّلَاةِ فَأُرِيدُ إِطَالَتَهَا ، فَأَسْمَعُ بُكَاءَ الصَّبِيِّ فَأَتَجَوَّزُ ؛ مِمَّا أَعْلَمُ مِنْ شِدَّةِ وَجْدِ أُمِّهِ مِنْ بُكَائِهِ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "وَجْدِ أُمِّهِ",
+              "meaning": "حزن أمّه من بكائه.",
+              "source": "ابن حجر، فتح الباري ٢/٢٣٧ في شرح الحديث السابق، https://hadith.dev/service-content/346002"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧١٠، السلطانية ١/١٤٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 710, Sultanate edition 1/143"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "The Prophet, said, \"Whenever I start the prayer I intend to prolong it, but on hearing the cries of a child, I cut short the prayer because I know that the cries of the child will incite its mother's passions",
             "source": "Sunnah.com"
           },
           "audio": {

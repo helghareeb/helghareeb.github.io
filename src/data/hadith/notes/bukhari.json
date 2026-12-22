@@ -7760,5 +7760,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 709, Sultanate edition 1/143.",
       "text": "I enter the prayer intending to make it long. Then I hear a child crying and shorten my prayer, because I know how distressed the child's mother is by the crying."
     }
+  },
+  "710": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣٧، https://hadith.dev/service-content/346003، وابن رجب، فتح الباري ٤/٢٢٤، https://hadith.dev/service-content/391220",
+    "sharh": "روى أنس أن النبي ﷺ كان ينوي إطالة الصلاة، فيخفّفها إذا سمع بكاء الصبي مراعاةً لما تجد أمه. وذكر ابن حجر أن موسى المذكور في متابعة البخاري هو ابن إسماعيل التبوذكي وأن أبان هو ابن يزيد العطار، وبيّن أن المتابعة فيها تصريح قتادة بسماعه من أنس.",
+    "fawaid": [
+      "ذكر ابن حجر أن متابعة موسى عن أبان تبيّن تصريح قتادة بسماع هذا الحديث من أنس. فتح الباري ٢/٢٣٧."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 710, Sultanate edition 1/143.",
+      "text": "I begin the prayer intending to prolong it. Then I hear a child crying and shorten it, because I know how distressed the child's mother is by the crying."
+    }
   }
 }
