@@ -7927,5 +7927,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 721, Sultanate edition 1/145.",
       "text": "Abu Hurayrah reported on the preceding chain that the Prophet ﷺ also said, “If they knew the reward of going early to prayer, they would race. If they knew the reward of the night and dawn prayers, they would come to them even if they had to crawl. If they knew the reward of the front row, they would draw lots for it.”"
     }
+  },
+  "722": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٤، https://hadith.dev/service-content/346022، وابن رجب، فتح الباري ٤/٢٥٩، https://hadith.dev/service-content/391238، والعيني، عمدة القاري ٥/٢٥٦، https://hadith.dev/service-content/393025",
+    "sharh": "يروي أبو هريرة توجيه النبي ﷺ للمأمومين إلى متابعة الإمام في هيئة الصلاة والذكر بعد الركوع، ويختم الخبر بالأمر بإقامة الصف وبيان أنها من حسن الصلاة.",
+    "fawaid": [
+      "فسَّر العيني إقامة الصف بتسويته. عمدة القاري ٥/٢٥٦.",
+      "بيّن ابن رجب أن تسوية الصف من حسن الصلاة، وأن تركها ينقص من حسنها. فتح الباري ٤/٢٥٩."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 722, Sultanate edition 1/145.",
+      "text": "Abu Hurayrah reported that the Prophet ﷺ said, “The imam is appointed to be followed, so do not differ from him. When he bows, bow. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.” When he prostrates, prostrate. If he prays sitting, pray sitting, all of you. Straighten the row in prayer, for straightening the row is part of praying well.”"
+    }
   }
 }

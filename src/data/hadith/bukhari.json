@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 721,
+      "last": 722,
       "hadith": [
         {
           "n": 603,
@@ -30871,6 +30871,46 @@
           "en": {
             "narrator": "Narrated Abu Hurayrah",
             "text": "He also said, “If they knew the reward of going early to prayer, they would race. If they knew the reward of the night and dawn prayers, they would come to them even if they had to crawl. If they knew the reward of the front row, they would draw lots for it.”",
+            "source": "Project translation based on the Sultanate edition 1/145"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 722,
+          "bab": {
+            "ar": "باب إقامة الصف من تمام الصلاة",
+            "en": "Straightening the row as part of completing the prayer"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ قَالَ: حَدَّثَنَا عَبْدُ الرَّزَّاقِ قَالَ: أَخْبَرَنَا مَعْمَرٌ ، عَنْ هَمَّامٍ ، عَنْ أَبِي هُرَيْرَةَ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ:",
+          "matn": "إِنَّمَا جُعِلَ الْإِمَامُ لِيُؤْتَمَّ بِهِ ، فَلَا تَخْتَلِفُوا عَلَيْهِ ، فَإِذَا رَكَعَ فَارْكَعُوا ، وَإِذَا قَالَ: سَمِعَ اللهُ لِمَنْ حَمِدَهُ ، فَقُولُوا: رَبَّنَا لَكَ الْحَمْدُ ، وَإِذَا سَجَدَ فَاسْجُدُوا ، وَإِذَا صَلَّى جَالِسًا ، فَصَلُّوا جُلُوسًا أَجْمَعُونَ ، وَأَقِيمُوا الصَّفَّ فِي الصَّلَاةِ ، فَإِنَّ إِقَامَةَ الصَّفِّ مِنْ حُسْنِ الصَّلَاةِ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "سَمِعَ اللهُ لِمَنْ حَمِدَهُ",
+              "meaning": "أجاب الله من حمده وتقبّل منه.",
+              "source": "ابن الأثير، النهاية في غريب الحديث والأثر ٢/٤٠١، https://hadith.dev/service-content/762780"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٢٢، السلطانية ١/١٤٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 722, Sultanate edition 1/145"
+          },
+          "en": {
+            "narrator": "Narrated Abu Hurayrah",
+            "text": "The Prophet ﷺ said, “The imam is appointed to be followed, so do not differ from him. When he bows, bow. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.” When he prostrates, prostrate. If he prays sitting, pray sitting, all of you. Straighten the row in prayer, for straightening the row is part of praying well.”",
             "source": "Project translation based on the Sultanate edition 1/145"
           },
           "audio": {
