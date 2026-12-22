@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 699,
+      "last": 700,
       "hadith": [
         {
           "n": 603,
@@ -29951,6 +29951,46 @@
           "en": {
             "narrator": "Ibn `Abbas",
             "text": "Once I passed the night in the house of my aunt Maimuna. The Prophet (ﷺ) stood for the night prayer and I joined him and stood on his left side but he drew me to his right by holding me by the head.",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 700,
+          "bab": {
+            "ar": "باب إذا طول الإمام وكان للرجل حاجة فخرج فصلى",
+            "en": "When the imam prolongs the prayer and a person leaves to pray on his own"
+          },
+          "isnad": "حَدَّثَنَا مُسْلِمٌ قَالَ: حَدَّثَنَا شُعْبَةُ ، عَنْ عَمْرٍو ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ :",
+          "matn": "أَنَّ مُعَاذَ بْنَ جَبَلٍ كَانَ يُصَلِّي مَعَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، ثُمَّ يَرْجِعُ فَيَؤُمُّ قَوْمَهُ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "فَيَؤُمُّ قَوْمَهُ",
+              "meaning": "يتقدّمهم في الصلاة إمامًا.",
+              "source": "ابن حجر، فتح الباري ٢/٢٢٥، https://hadith.dev/service-content/345988"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٠٠، السلطانية ١/١٤١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 700, Sultanate edition 1/141"
+          },
+          "en": {
+            "narrator": "Mu`adh bin Jabal",
+            "text": "I used to pray the `Isha prayer with the Prophet (ﷺ) and then go to lead my people in the prayer",
             "source": "Sunnah.com"
           },
           "audio": {

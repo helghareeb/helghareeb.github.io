@@ -7610,5 +7610,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 699, Sultanate edition 1/141.",
       "text": "Ibn ʿAbbās said, “I spent the night at my aunt’s home. The Prophet ﷺ got up to pray during the night. I got up to pray with him and stood on his left, so he took me by the head and placed me on his right.”"
     }
+  },
+  "700": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٢٥، https://hadith.dev/service-content/345988، وابن رجب، فتح الباري ٤/٢٠١، https://hadith.dev/service-content/391208",
+    "sharh": "يروي جابر رضي الله عنه أن معاذ بن جبل رضي الله عنه كان يصلي مع النبي ﷺ ثم يرجع فيتقدّم قومه في الصلاة. بيّن ابن حجر أن رواية مسلم بن إبراهيم هنا مختصرة، وأن البخاري أشار بها إلى أصل قصة الباب. وذكر ابن رجب أن سياق الطريق التالي (٧٠١) يبيّن موضع الاستدلال للترجمة بذكر انصراف الرجل لما قرأ معاذ بسورة البقرة. وفي الترجمة الإنجليزية المرجعية صيغ الكلام بلسان معاذ وذُكرت العشاء، أما اللفظ العربي هنا فمن رواية جابر ولا يعيّن الصلاة.",
+    "fawaid": [
+      "هذا طريق مختصر. موضع الاستدلال بانصراف المأموم يظهر في الرواية التالية (٧٠١)، كما بيّن ابن رجب في فتح الباري ٤/٢٠١."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 700, Sultanate edition 1/141.",
+      "text": "Jābir ibn ʿAbd Allāh reported that Muʿādh ibn Jabal used to pray with the Prophet ﷺ, then return and lead his people in prayer."
+    }
   }
 }
