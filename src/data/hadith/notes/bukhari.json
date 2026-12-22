@@ -7584,5 +7584,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 697, Sultanate edition 1/141.",
       "text": "Ibn ʿAbbās said, “I spent the night in the house of my aunt Maymūnah. The Messenger of Allah ﷺ prayed ʿIshāʾ, then came and prayed four rakʿahs. He slept, then got up. I came and stood on his left, so he placed me on his right. He prayed five rakʿahs, then two. Then he slept until I heard the sound of his breathing” (the narrator was unsure which of two Arabic words was used). “Then he went out to pray.”"
     }
+  },
+  "698": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري لابن حجر ٢/٢٢٤، https://hadith.dev/service-content/345984، وفتح الباري لابن رجب ٤/١٩٤، https://hadith.dev/service-content/391204",
+    "sharh": "يروي ابن عباس رضي الله عنهما في هذا الطريق أنه قام عن يسار النبي ﷺ فحوّله إلى يمينه. وذكر ابن حجر أن وجه الدلالة للباب استمرار ابن عباس في صلاته بعد تحويله، وأن عمرو بن الحارث ذكر بعد الرواية أن بكير بن عبد الله بن الأشج أخبره بسماعه القصة نفسها من كريب. وحمل ابن حجر كلام عمرو على الإسناد المذكور إليه. ولفظ المتابعة «قَالَ عَمْرٌو فَحَدَّثْتُ بِهِ بُكَيْرًا فَقَالَ: حَدَّثَنِي كُرَيْبٌ بِذَلِكَ».",
+    "fawaid": [
+      "ذكر ابن رجب استدلال البخاري بتحويل المأموم من اليسار إلى اليمين على أن هذه الحركة اليسيرة لا تفسد الصلاة."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 698, Sultanate edition 1/141.",
+      "text": "Ibn ʿAbbās said, “I slept at Maymūnah’s home while the Prophet ﷺ was there that night. He performed ablution, then stood to pray. I stood on his left. He took hold of me and put me on his right. He prayed thirteen rakʿahs, then slept until his breathing became audible. His breathing would become audible when he slept. Then the caller to prayer came to him. He went out and prayed without performing ablution again.”"
+    }
   }
 }

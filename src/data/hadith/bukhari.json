@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 697,
+      "last": 698,
       "hadith": [
         {
           "n": 603,
@@ -29871,6 +29871,46 @@
           "en": {
             "narrator": "Ibn `Abbas",
             "text": "Once I passed the night in the house of my aunt Maimuna. Allah's Messenger (ﷺ) offered the `Isha' prayer and then came to the house and offered four rak`at an slept. Later on, he woke up and stood for the prayer and I stood on his left side. He drew me to his right and prayed five rak`at and then two. He then slept till I heard him snoring (or heard his breath sounds). Afterwards he went out for the morning prayer.",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 698,
+          "bab": {
+            "ar": "باب إذا قام الرجل عن يسار الإمام فحوله الإمام إلى يمينه لم تفسد صلاتهما",
+            "en": "Moving a follower from the imam’s left to his right during prayer"
+          },
+          "isnad": "حَدَّثَنَا أَحْمَدُ قَالَ: حَدَّثَنَا ابْنُ وَهْبٍ قَالَ: حَدَّثَنَا عَمْرٌو ، عَنْ عَبْدِ رَبِّهِ بْنِ سَعِيدٍ ، عَنْ مَخْرَمَةَ بْنِ سُلَيْمَانَ ، عَنْ كُرَيْبٍ ، مَوْلَى ابْنِ عَبَّاسٍ ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا قَالَ:",
+          "matn": "نِمْتُ عِنْدَ مَيْمُونَةَ وَالنَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عِنْدَهَا تِلْكَ اللَّيْلَةَ فَتَوَضَّأَ ثُمَّ قَامَ يُصَلِّي ، فَقُمْتُ عَلَى يَسَارِهِ ، فَأَخَذَنِي فَجَعَلَنِي عَنْ يَمِينِهِ ، فَصَلَّى ثَلَاثَ عَشْرَةَ رَكْعَةً ، ثُمَّ نَامَ حَتَّى نَفَخَ ، وَكَانَ إِذَا نَامَ نَفَخَ ، ثُمَّ أَتَاهُ الْمُؤَذِّنُ فَخَرَجَ فَصَلَّى وَلَمْ يَتَوَضَّأْ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "فَأَخَذَنِي فَجَعَلَنِي",
+              "meaning": "حوّلني إلى يمينه، وذكر ابن حجر أن بعض الطرق تبين أنه أداره من خلفه.",
+              "source": "فتح الباري لابن حجر ٢/٢٢٤"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٩٨، السلطانية ١/١٤١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 698, Sultanate edition 1/141"
+          },
+          "en": {
+            "narrator": "Ibn `Abbas",
+            "text": "One night I slept at the house of (my aunt) Maimuna and the Prophet (ﷺ) was there on that night. He performed ablution and stood up for the prayer. I joined him and stood on his left side but he drew me to his right and prayed thirteen rak`at and then slept till I heard his breath sounds. And whenever he slept, he used to breathe with audible sounds. The Mu'adh-dhin came to the Prophet (ﷺ) and he went out and prayed the morning prayer) without repeating the ablution.",
             "source": "Sunnah.com"
           },
           "audio": {
