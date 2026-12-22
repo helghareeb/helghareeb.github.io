@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 693,
+      "last": 694,
       "hadith": [
         {
           "n": 603,
@@ -29706,6 +29706,46 @@
           "en": {
             "narrator": "Anas",
             "text": "The Prophet (ﷺ) said, \"Listen and obey (your chief) even if an Ethiopian whose head is like a raisin were made your chief.\"",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 694,
+          "bab": {
+            "ar": "باب إذا لم يتم الإمام وأتم من خلفه",
+            "en": "When the imam falls short and those following him complete the prayer"
+          },
+          "isnad": "حَدَّثَنَا الْفَضْلُ بْنُ سَهْلٍ قَالَ: حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى الْأَشْيَبُ قَالَ: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عَبْدِ اللهِ بْنِ دِينَارٍ ، عَنْ زَيْدِ بْنِ أَسْلَمَ ، عَنْ عَطَاءِ بْنِ يَسَارٍ ، عَنْ أَبِي هُرَيْرَةَ : أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "يُصَلُّونَ لَكُمْ ، فَإِنْ أَصَابُوا فَلَكُمْ ، وَإِنْ أَخْطَئُوا فَلَكُمْ وَعَلَيْهِمْ .",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "أَصَابُوا",
+              "meaning": "أدّوا الصلاة على وجهها. واحتج ابن حجر بذكر إتمام الركوع والسجود في رواية أحمد على أن الإصابة أعم من مراعاة الوقت.",
+              "source": "فتح الباري ٢/٢١٩"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٩٤، السلطانية ١/١٤٠–١٤١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 694, Sultanate edition 1/140–141"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "Allah's Messenger (ﷺ) said, \"If the Imam leads the prayer correctly then he and you will receive the rewards but if he makes a mistake (in the prayer) then you will receive the reward for the prayer and the sin will be his.\"",
             "source": "Sunnah.com"
           },
           "audio": {

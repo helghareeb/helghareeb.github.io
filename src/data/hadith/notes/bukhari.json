@@ -7532,5 +7532,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 693, Sultanate edition 1/140.",
       "text": "Anas narrated that the Prophet ﷺ said: “Listen and obey, even if an Abyssinian man is appointed whose head is like a raisin.”"
     }
+  },
+  "694": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢١٩، https://hadith.dev/service-content/345977",
+    "sharh": "فسّر ابن حجر «يُصلّون لكم» بصلاة الأئمة بالمأمومين، وفسّر «فلكم» بثواب صلاتهم. وعزا زيادة «ولهم» إلى رواية أحمد عن الحسن بن موسى، واستدل بمجموع الألفاظ على أن الإصابة أعم من إصابة الوقت. وحمل «وإن أخطؤوا» هنا على ارتكاب الخطيئة، وبيّن أن الخطأ غير المتعمد لا إثم فيه.",
+    "fawaid": [
+      "ذكر ابن حجر أن قوله «فلكم» يدل على ثواب صلاة المأمومين، وقيّد المؤاخذة في قوله «وعليهم» بارتكاب الخطيئة."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 694, Sultanate edition 1/140–141.",
+      "text": "Abū Hurayra narrated that the Messenger of Allah ﷺ said: “They lead you in prayer. If they do it correctly, the reward is yours. If they do it wrongly, the reward is yours and the fault is theirs.”"
+    }
   }
 }
