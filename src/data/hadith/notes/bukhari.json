@@ -7786,5 +7786,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 711, Sultanate edition 1/143.",
       "text": "Muʿadh used to pray with the Prophet ﷺ, then go to his people and lead them in prayer."
     }
+  },
+  "712": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣٨، https://hadith.dev/service-content/346007، وابن رجب، فتح الباري ٤/٢٣٢، https://hadith.dev/service-content/391224",
+    "sharh": "تروي أم المؤمنين عائشة رضي الله عنها أمر النبي ﷺ أبا بكر أن يصلّي بالناس في مرضه، وإسماع أبي بكر الناس التكبير. وذكر ابن حجر أن لفظ الإسماع يفسّر عند الجمهور المقصود من الرواية السابقة، واستدل ابن رجب به على التبليغ بقدر الحاجة. وأتبع البخاري الحديث بمتابعة محاضر عن الأعمش. في هامش السلطانية ١/١٤٣ (١٦) تسمية بلال، وهي في النص المتداول، وفي الهامش (١٩) «فقال» في الموضع الذي في المتن «قال».",
+    "fawaid": [
+      "استدل ابن رجب بإبلاغ المأموم تكبير الإمام عند الحاجة، على قدرها. فتح الباري ٤/٢٣٢."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 712, Sultanate edition 1/143–144.",
+      "text": "When the Prophet ﷺ fell ill with the illness from which he died, Bilal came to tell him it was time to pray. He said, “Tell Abu Bakr to lead the prayer.” I said, “Abu Bakr is tenderhearted. If he stands in your place, he will weep and be unable to recite.” He said, “Tell Abu Bakr to lead the prayer.” I repeated what I had said. The third or fourth time, he said, “You are the women of Joseph. Tell Abu Bakr to lead the prayer.” Abu Bakr led the prayer, and the Prophet ﷺ came out supported by two men. I can almost see his feet trailing on the ground. When Abu Bakr saw him, he started to step back. The Prophet ﷺ motioned to him to pray. Abu Bakr stepped back, the Prophet ﷺ sat beside him, and Abu Bakr made the takbir audible to the people."
+    }
   }
 }
