@@ -7368,5 +7368,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 681, Sultanate edition 1/137.",
       "text": "Anas reported that the Prophet ﷺ did not come out for three days. Then the call to begin the prayer was made, and Abū Bakr moved forward. The Prophet ﷺ took hold of the curtain and raised it. When his face came into view, we had never seen anything we loved to look upon more than his face as it appeared to us. He gestured with his hand to Abū Bakr to go forward. Then the Prophet ﷺ let the curtain fall, and they could not reach him again before he died."
     }
+  },
+  "682": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩٤، https://hadith.dev/service-content/345956 | ابن رجب، فتح الباري، ٤/١٢٣، https://hadith.dev/service-content/391174 | العيني، عمدة القاري، ٥/٢٠٦، https://hadith.dev/service-content/392954",
+    "sharh": "ينتهي متن رواية ابن عمر عند «إنكن صواحب يوسف». وما بعده، من «تابعه الزبيدي»، من تعقيبات البخاري على طرق الحديث. ختم البخاري رواية ابن عمر بذكر طرق الحديث عن الزهري. عيّن ابن حجر حمزة بأنه ابن عبد الله بن عمر، وذكر أن «فعاودته» تعود على عائشة، وأن قراءة «فعاودنه» تشمل من معها. فرّق ابن رجب بين الطريق الموصول عن أبيه ومحل الإرسال في الطريق المعلّق عن عقيل ومعمر، وذكر اختلاف النقل عنهما.",
+    "fawaid": [
+      "أمر النبي ﷺ في شدة مرضه أن يتقدم أبو بكر للصلاة بالناس، وذكر العيني مناسبة ذلك لترجمة الباب.",
+      "ساق البخاري الطريق الموصول عن ابن عمر ثم أورد اختلاف النقل، كما بيّنه ابن رجب في شرح الحديث."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 682, Sultanate edition 1/137.",
+      "text": "When the Messenger of Allah ﷺ became gravely ill, he was asked about the prayer. He said, “Tell Abū Bakr to lead the people in prayer.” ʿĀʾishah said, “Abū Bakr is tenderhearted. When he recites, weeping overcomes him.” He said, “Tell him to lead the prayer.” She raised the matter with him again. He said, “Tell him to lead the prayer. You are like the women in Joseph’s story.” Al-Bukhari’s follow-ups. Al-Zubaydī, al-Zuhrī’s nephew and Isḥāq ibn Yaḥyā al-Kalbī also transmitted it from al-Zuhrī. ʿUqayl and Maʿmar transmitted it from al-Zuhrī, from Ḥamzah, from the Prophet ﷺ."
+    }
   }
 }

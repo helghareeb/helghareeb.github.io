@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 681,
+      "last": 682,
       "hadith": [
         {
           "n": 603,
@@ -29207,6 +29207,51 @@
             "narrator": "Anas",
             "text": "The Prophet (ﷺ) did not come out for three days. The people stood for the prayer and Abu Bakr went ahead to lead the prayer. (In the meantime) the Prophet (ﷺ) caught hold of the curtain and lifted it. When the face of the Prophet (ﷺ) appeared we had never seen a scene more pleasing than the face of the Prophet (ﷺ) as it appeared then. The Prophet (ﷺ) beckoned to Abu Bakr to lead the people in the prayer and then let the curtain fall. We did not see him (again) till he died",
             "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 682,
+          "bab": {
+            "ar": "باب أهل العلم والفضل أحق بالإمامة",
+            "en": "People of knowledge and merit have a greater claim to lead the prayer"
+          },
+          "isnad": "حَدَّثَنَا يَحْيَى بْنُ سُلَيْمَانَ قَالَ: حَدَّثَنَا ابْنُ وَهْبٍ قَالَ: حَدَّثَنِي يُونُسُ ، عَنِ ابْنِ شِهَابٍ ، عَنْ حَمْزَةَ بْنِ عَبْدِ اللهِ: أَنَّهُ أَخْبَرَهُ عَنْ أَبِيهِ قَالَ:",
+          "matn": "لَمَّا اشْتَدَّ بِرَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَجَعُهُ ، قِيلَ لَهُ فِي الصَّلَاةِ ، فَقَالَ: مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ بِالنَّاسِ . قَالَتْ عَائِشَةُ : إِنَّ أَبَا بَكْرٍ رَجُلٌ رَقِيقٌ ، إِذَا قَرَأَ غَلَبَهُ الْبُكَاءُ ، قَالَ: مُرُوهُ فَيُصَلِّي\". فَعَاوَدَتْهُ قَالَ: مُرُوهُ فَيُصَلِّي ، إِنَّكُنَّ صَوَاحِبُ يُوسُفَ .\nتَابَعَهُ الزُّبَيْدِيُّ ، وَابْنُ أَخِي الزُّهْرِيِّ ، وَإِسْحَاقُ بْنُ يَحْيَى الْكَلْبِيُّ ، عَنِ الزُّهْرِيِّ . وَقَالَ عُقَيْلٌ ، وَمَعْمَرٌ ، عَنِ الزُّهْرِيِّ ، عَنْ حَمْزَةَ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "قيل له في الصلاة",
+              "meaning": "ذُكر له شأن الصلاة وتعيين الإمام.",
+              "source": "https://hadith.dev/service-content/392954"
+            },
+            {
+              "word": "فعاودته",
+              "meaning": "راجعت عائشةُ النبيَّ ﷺ في الأمر مرة أخرى.",
+              "source": "https://hadith.dev/service-content/345956"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٨٢، السلطانية ١/١٣٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 682, Sultanate edition 1/137"
+          },
+          "en": {
+            "narrator": "Hamza bin `Abdullah",
+            "text": "My father said, \"When Allah's Messenger (ﷺ) became seriously ill, he was told about the prayer. He said, 'Tell Abu Bakr to lead the people in the prayer.' `Aisha said, 'Abu Bakr is a softhearted man and he would be overpowered by his weeping if he recited the Qur'an.' He said to them, 'Tell him (Abu Bakr) to lead the prayer. The same reply was given to him. He said again, 'Tell him to lead the prayer. You (women) are the companions of Joseph.\"",
+            "source": "Sunnah.com"
           },
           "audio": {
             "reader": {
