@@ -7871,5 +7871,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 717, Sultanate edition 1/145.",
       "text": "Al-Nuʿman ibn Bashir reported that the Prophet ﷺ said, “Straighten your rows, or Allah will cause your faces to differ.”"
     }
+  },
+  "718": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٣، https://hadith.dev/service-content/346016، والعيني، عمدة القاري ٥/٢٥٤، https://hadith.dev/service-content/393019",
+    "sharh": "يروي أنس بن مالك أن النبي ﷺ أمر المصلين بتسوية صفوفهم وذكر أنه يراهم خلف ظهره. وبيّن ابن حجر أن ذكر الرؤية في الحديث يوضح سبب الأمر بتسوية الصفوف.",
+    "fawaid": [
+      "الأمر بإقامة الصفوف يوافق ترجمة الباب في تسويتها، كما بيّن العيني. عمدة القاري ٥/٢٥٤.",
+      "ضبط العيني اسم شيخ البخاري في هذا الإسناد، فأبو معمر هو عبد الله بن عمرو المنقري. عمدة القاري ٥/٢٥٤."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 718, Sultanate edition 1/145.",
+      "text": "Anas reported that the Prophet ﷺ said, “Straighten the rows, for I can see you behind my back.”"
+    }
   }
 }
