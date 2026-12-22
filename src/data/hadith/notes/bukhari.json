@@ -7410,5 +7410,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 684, Sultanate edition 1/137–138.",
       "text": "The Messenger of Allah ﷺ went to Banū ʿAmr ibn ʿAwf to reconcile them. When it was time for prayer, the muezzin came to Abū Bakr and asked, “Will you lead the people in prayer so I may call the iqāmah?” He agreed and led the prayer. The Messenger of Allah ﷺ arrived while the people were praying and made his way through until he stood in the row. The people clapped. Abū Bakr used to keep his gaze forward during prayer, but when the clapping grew frequent, he turned and saw the Messenger of Allah ﷺ, who gestured for him to stay where he was. Abū Bakr raised his hands and praised Allah for what the Messenger of Allah ﷺ had asked him to do. Then he stepped back into the row and the Messenger of Allah ﷺ stepped forward and led the prayer. When he finished, he asked, “Abū Bakr, what kept you from staying when I told you to?” Abū Bakr said, “It was unbecoming for Ibn Abī Quḥāfah to lead prayer in front of the Messenger of Allah ﷺ.” The Messenger of Allah ﷺ then said, “Why did I see you clap so much? If something calls for your attention during prayer, say Subḥān Allāh. When someone says it, attention is turned to him. Clapping is for women.”"
     }
+  },
+  "685": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/٢٠٠، https://hadith.dev/service-content/345962 | العيني، عمدة القاري، ٥/٢١٢، https://hadith.dev/service-content/392960",
+    "sharh": "ذكر مالك بن الحويرث أنهم أقاموا عند النبي ﷺ نحو عشرين ليلةً، فأمرهم بالرجوع لتعليم أهلهم، وذكر الأذان عند حضور الصلاة. وبيّن العيني أن تقديم الأكبر في هذا الموضع يُفهم في حال استواء شروط التقدّم، وذكر ابن حجر تقارب هؤلاء الشبان في العلم.",
+    "fawaid": [
+      "بدأ التوجيه بتعليم الأهل بعد الرجوع إليهم، وذكر المحافظة على أوقات الصلاة.",
+      "عقد البخاري الباب لتقديم الأكبر سنًّا عند الاستواء في القراءة، وشرح العيني وجه هذه المناسبة."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 685, Sultanate edition 1/138.",
+      "text": "Mālik ibn al-Ḥuwayrith said: We came to the Prophet ﷺ as young men and stayed with him for about twenty nights. He was compassionate. He said, “Return to your homeland and teach your people. Tell them to pray this prayer at this time and that prayer at that time. When the time for prayer comes, let one of you call the adhān and let the oldest of you lead the prayer.”"
+    }
   }
 }
