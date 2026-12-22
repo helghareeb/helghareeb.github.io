@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 692,
+      "last": 693,
       "hadith": [
         {
           "n": 603,
@@ -29666,6 +29666,46 @@
           "en": {
             "narrator": "Ibn `Umar",
             "text": "When the earliest emigrants came to Al-`Usba [??] a place in Quba', before the arrival of the Prophet- Salim, the slave of Abu Hudhaifa, who knew the Qur'an more than the others used to lead them in prayer.",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 693,
+          "bab": {
+            "ar": "باب إمامة العبد والمولى",
+            "en": "Prayer led by an enslaved man or a freedman"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ : حَدَّثَنَا يَحْيَى: حَدَّثَنَا شُعْبَةُ قَالَ: حَدَّثَنِي أَبُو التَّيَّاحِ ، عَنْ أَنَسٍ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "اسْمَعُوا وَأَطِيعُوا ، وَإِنِ اسْتُعْمِلَ حَبَشِيٌّ ، كَأَنَّ رَأْسَهُ زَبِيبَةٌ .",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "اسْتُعْمِلَ",
+              "meaning": "جُعل عاملًا، أي وُلّي عملًا.",
+              "source": "فتح الباري ٢/٢١٨"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٩٣، السلطانية ١/١٤٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 693, Sultanate edition 1/140"
+          },
+          "en": {
+            "narrator": "Anas",
+            "text": "The Prophet (ﷺ) said, \"Listen and obey (your chief) even if an Ethiopian whose head is like a raisin were made your chief.\"",
             "source": "Sunnah.com"
           },
           "audio": {

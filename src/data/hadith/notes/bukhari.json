@@ -7519,5 +7519,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 692, Sultanate edition 1/140.",
       "text": "Ibn ʿUmar said: When the first emigrants arrived at al-ʿUṣba, a place in Qubāʾ, before the Messenger of Allah ﷺ arrived, Sālim, the mawlā of Abū Ḥudhayfa, used to lead them in prayer. He knew more of the Qurʾān than any of them."
     }
+  },
+  "693": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢١٨، https://hadith.dev/service-content/345975",
+    "sharh": "فسّر ابن حجر السمع والطاعة هنا بما فيه طاعة لله، وفسّر الاستعمال بالتولية على عمل. وذكر في وجه إيراد الحديث في باب الإمامة أن الوالي أو نائبه كان يتولى الصلاة، ونقل عن ابن بطّال الاستدلال بالأمر بطاعته على الصلاة خلفه.",
+    "fawaid": [
+      "يبيّن شرح ابن حجر قيد الطاعة، ووجه ورود الرواية في باب إمامة العبد والمولى."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 693, Sultanate edition 1/140.",
+      "text": "Anas narrated that the Prophet ﷺ said: “Listen and obey, even if an Abyssinian man is appointed whose head is like a raisin.”"
+    }
   }
 }
