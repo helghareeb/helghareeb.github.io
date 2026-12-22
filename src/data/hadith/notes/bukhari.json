@@ -7506,5 +7506,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 691, Sultanate edition 1/140.",
       "text": "Does one of you not fear—or: does one of you have no fear—that if he raises his head before the imam, Allah may make his head the head of a donkey, or make his form the form of a donkey?"
     }
+  },
+  "692": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢١٦، https://hadith.dev/service-content/345974",
+    "sharh": "روى ابن عمر أن سالمًا مولى أبي حذيفة أمَّ المهاجرين الأولين في العصبة بقُباء قبل مقدم النبي ﷺ. وبيّن ابن حجر أن كثرة قراءة سالم للقرآن هي سبب تقديمه. ومن ترجمة الباب، على حدة، أثرُ أم المؤمنين عائشة في إمامة ذكوان لها من المصحف، واستشهاد البخاري بقول النبي ﷺ «يؤمهم أقرؤهم لكتاب الله»، وهو طرف من حديث أبي مسعود كما بيّن ابن حجر.",
+    "fawaid": [
+      "تقديم الأقرأ في الإمامة كما تدل عليه رواية ابن عمر واستشهاد البخاري في ترجمة الباب."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 692, Sultanate edition 1/140.",
+      "text": "Ibn ʿUmar said: When the first emigrants arrived at al-ʿUṣba, a place in Qubāʾ, before the Messenger of Allah ﷺ arrived, Sālim, the mawlā of Abū Ḥudhayfa, used to lead them in prayer. He knew more of the Qurʾān than any of them."
+    }
   }
 }
