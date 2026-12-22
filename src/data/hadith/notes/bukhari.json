@@ -7480,5 +7480,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 689, Sultanate edition 1/139–140.",
       "text": "The Messenger of Allah ﷺ rode a horse and was thrown from it, scraping his right side. He offered one of the prayers seated, and we prayed behind him seated. When he finished, he said, “The imam has been appointed to be followed. When he prays standing, pray standing. When he bows, bow. When he rises, rise. When he says, ‘Allah hears whoever praises Him,’ say, ‘Our Lord, to You belongs praise.’ When he prays standing, pray standing. When he prays sitting, all of you pray sitting.” Abū ʿAbd Allāh al-Bukhārī said: Al-Ḥumaydī said, “His instruction that they pray sitting if he prays sitting concerns his earlier illness. Later, the Prophet ﷺ prayed sitting while the people behind him stood, and he did not tell them to sit. The later practice of the Prophet ﷺ is the one to follow.”"
     }
+  },
+  "690": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢١٢، https://hadith.dev/service-content/345970",
+    "sharh": "ومن ترجمة الباب في السلطانية ١/١٤٠: «قال أنس فإذا سجد فاسجدوا». ومن متابعة أبي نعيم بعد تمام الحديث في السلطانية ١/١٤٠: «حَدَّثَنَا أَبُو نُعَيْمٍ ، عَنْ سُفْيَانَ ، عَنْ أَبِي إِسْحَاقَ : نَحْوَهُ بِهَذَا». قوله «وهو غير كذوب» جملة اعتراضية في الإسناد. وظاهرها عند ابن حجر أنها من كلام عبد الله بن يزيد في البراء. ونقل عن ابن معين أن المراد بالوصف عبد الله بن يزيد. وذكر ابن حجر ثبوت متابعة أبي نعيم في روايتي المستملي وكريمة وسقوطها للباقين.",
+    "fawaid": [
+      "وصف البراء انتظار المأمومين حتى يسجد النبي ﷺ، ثم سجودهم بعده."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 690, Sultanate edition 1/140.",
+      "text": "When the Messenger of Allah ﷺ said, “Allah hears whoever praises Him,” none of us bent his back until the Prophet ﷺ went down into prostration. Then we prostrated after him. In a separate follow-up: Abū Nuʿaym narrated to us from Sufyān, from Abū Isḥāq, a report to the same effect."
+    }
   }
 }

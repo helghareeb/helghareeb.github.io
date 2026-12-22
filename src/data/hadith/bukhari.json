@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 689,
+      "last": 690,
       "hadith": [
         {
           "n": 603,
@@ -29546,6 +29546,46 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "Once Allah's Messenger (ﷺ) rode a horse and fell down and the right side (of his body) was injured. He offered one of the prayers while sitting and we also prayed behind him sitting. When he completed the prayer, he said, \"The Imam is to be followed. Pray standing if he prays standing and bow when he bows; rise when he rises; and if he says, 'Sami`a l-lahu-liman hamidah, say then, 'Rabbana wa laka lhamd' and pray standing if he prays standing and pray sitting (all of you) if he prays sitting.\" Humaid said: The saying of the Prophet (ﷺ) \"Pray sitting, if he (Imam) prays sitting\" was said in his former illness (during his early life) but the Prophet (ﷺ) prayed sitting afterwards (in the last illness) and the people were praying standing behind him and the Prophet (ﷺ) did not order them to sit. We should follow the latest actions of the Prophet",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 690,
+          "bab": {
+            "ar": "باب متى يسجد من خلف الإمام",
+            "en": "When should those behind the imam prostrate?"
+          },
+          "isnad": "حَدَّثَنَا مُسَدَّدٌ قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ ، عَنْ سُفْيَانَ قَالَ: حَدَّثَنِي أَبُو إِسْحَاقَ قَالَ: حَدَّثَنِي عَبْدُ اللهِ بْنُ يَزِيدَ قَالَ: حَدَّثَنِي الْبَرَاءُ ، وَهُوَ غَيْرُ كَذُوبٍ قَالَ:",
+          "matn": "كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: إِذَا قَالَ: سَمِعَ اللهُ لِمَنْ حَمِدَهُ . لَمْ يَحْنِ أَحَدٌ مِنَّا ظَهْرَهُ حَتَّى يَقَعَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سَاجِدًا ، ثُمَّ نَقَعُ سُجُودًا بَعْدَهُ .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "لَمْ يَحْنِ",
+              "meaning": "لم يَثْنِ ظهره للنزول.",
+              "source": "ابن حجر، فتح الباري ٢/٢١٢، https://hadith.dev/service-content/345970"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٩٠، السلطانية ١/١٤٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 690, Sultanate edition 1/140"
+          },
+          "en": {
+            "narrator": "Al-Bara",
+            "text": "(and he was not a liar) When Allah's Messenger (ﷺ) said, \"Sami`a l-lahu liman hamidah\" none of us bent his back (for prostration) till the Prophet (ﷺ) prostrated and then we would prostrate after him",
             "source": "Sunnah.com"
           },
           "audio": {
