@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 705,
+      "last": 706,
       "hadith": [
         {
           "n": 603,
@@ -30221,6 +30221,51 @@
           "en": {
             "narrator": "Jabir bin `Abdullah Al-Ansari",
             "text": "Once a man was driving two Nadihas (camels used for agricultural purposes) and night had fallen. He found Mu`adh praying so he made his camel kneel and joined Mu`adh in the prayer. The latter recited Surat 'Al-Baqara\" or Surat \"An-Nisa\", (so) the man left the prayer and went away. When he came to know that Mu`adh had criticized him, he went to the Prophet, and complained against Mu`adh. The Prophet said thrice, \"O Mu`adh ! Are you putting the people to trial?\" It would have been better if you had recited \"Sabbih Isma Rabbika-l-A`la (87)\", Wash-shamsi wa duhaha (91)\", or \"Wal-laili idha yaghsha (92)\", for the old, the weak and the needy pray behind you.\" Jabir said that Mu`adh recited Sura Al-Baqara in the `Isha' prayer",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 706,
+          "bab": {
+            "ar": "باب من شكا إمامه إذا طول",
+            "en": "When someone complains that the imam prolongs the prayer"
+          },
+          "isnad": "حَدَّثَنَا أَبُو مَعْمَرٍ قَالَ: حَدَّثَنَا عَبْدُ الْوَارِثِ قَالَ: حَدَّثَنَا عَبْدُ الْعَزِيزِ ، عَنْ أَنَسٍ قَالَ:",
+          "matn": "كَانَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُوجِزُ الصَّلَاةَ وَيُكْمِلُهَا.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "يُوجِزُ",
+              "meaning": "يخفف ويختصر الصلاة مع إتمامها.",
+              "source": "ابن رجب، فتح الباري ٤/٢٢٠، https://hadith.dev/service-content/391216"
+            },
+            {
+              "word": "وَيُكْمِلُهَا",
+              "meaning": "يتم أركانها، ومنها الركوع والسجود والانتصاب بينهما.",
+              "source": "ابن رجب، فتح الباري ٤/٢٢٠، https://hadith.dev/service-content/391216"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٠٦، السلطانية ١/١٤٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 706, Sultanate edition 1/143"
+          },
+          "en": {
+            "narrator": "Anas",
+            "text": "The Prophet (ﷺ) used to pray a short prayer (in congregation) but used to offer it in a perfect manner",
             "source": "Sunnah.com"
           },
           "audio": {

@@ -7708,5 +7708,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 705, Sultanate edition 1/142–143.",
       "text": "Jābir ibn ʿAbd Allāh al-Anṣārī said that a man came with two water-drawing camels after night had fallen. He found Muʿādh praying, left his camel and joined him. Muʿādh recited al-Baqarah or al-Nisāʾ, so the man went away. When he heard that Muʿādh had spoken against him, he went to the Prophet ﷺ and complained about Muʿādh. The Prophet ﷺ said three times, “Muʿādh, are you putting people to trial?” The report gives two wordings of this question. He said, “Why did you not pray reciting ‘Glorify the name of your Lord,’ ‘By the sun and its morning brightness,’ and ‘By the night as it covers’?” The report continues, “For the elderly, the weak, and people with needs pray behind you.” The narrator adds, “I think this was in the hadith.” Al-Bukhārī notes corroborating transmissions through Saʿīd ibn Masrūq, Misʿar and al-Shaybānī. ʿAmr, ʿUbayd Allāh ibn Miqsam and Abū al-Zubayr report from Jābir that Muʿādh recited al-Baqarah at the night prayer. Al-Aʿmash also transmitted the report from Muḥārib."
     }
+  },
+  "706": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣٥، https://hadith.dev/service-content/345998، وابن رجب، فتح الباري ٤/٢٢٠، https://hadith.dev/service-content/391216",
+    "sharh": "روى أنس أن النبي ﷺ يجمع في صلاته بين الإيجاز والإكمال. وفسّر ابن رجب الإيجاز بالتخفيف والاختصار، والإكمال بإتمام أركانها، وذكر أن إيراد الحديث في باب الشكوى يبيّن مقدار التخفيف المأمور به. وعرّف ابن حجر عبد العزيز في الإسناد بأنه ابن صهيب. وتَرِدُ ترجمة «باب الإيجاز في الصلاة وإكمالها» في حاشية السلطانية. ذكر ابن حجر ثبوتها عند المستملي وكريمة وذكرَ الإسماعيليِّ لها، وسقوطها عند الباقين.",
+    "fawaid": [
+      "يجتمع التخفيف مع إتمام أركان الصلاة. ابن رجب، فتح الباري ٤/٢٢٠."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 706, Sultanate edition 1/143.",
+      "text": "Anas reported that the Prophet ﷺ kept the prayer brief while performing it fully."
+    }
   }
 }
