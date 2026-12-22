@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 696,
+      "last": 697,
       "hadith": [
         {
           "n": 603,
@@ -29826,6 +29826,51 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "The Prophet (ﷺ) said to Abu-Dhar, \"Listen and obey (your chief) even if he is an Ethiopian with a head like a raisin.\"",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 697,
+          "bab": {
+            "ar": "باب يقوم عن يمين الإمام بحذائه سواء إذا كانا اثنين",
+            "en": "A lone follower stands level with the imam on his right"
+          },
+          "isnad": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ قَالَ: حَدَّثَنَا شُعْبَةُ ، عَنِ الْحَكَمِ قَالَ: سَمِعْتُ سَعِيدَ بْنَ جُبَيْرٍ ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا قَالَ:",
+          "matn": "بِتُّ فِي بَيْتِ خَالَتِي مَيْمُونَةَ فَصَلَّى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْعِشَاءَ ، ثُمَّ جَاءَ فَصَلَّى أَرْبَعَ رَكَعَاتٍ ، ثُمَّ نَامَ ، ثُمَّ قَامَ ، فَجِئْتُ فَقُمْتُ عَنْ يَسَارِهِ ، فَجَعَلَنِي عَنْ يَمِينِهِ ، فَصَلَّى خَمْسَ رَكَعَاتٍ ، ثُمَّ صَلَّى رَكْعَتَيْنِ ، ثُمَّ نَامَ حَتَّى سَمِعْتُ غَطِيطَهُ ، أَوْ قَالَ خَطِيطَهُ ، ثُمَّ خَرَجَ إِلَى الصَّلَاةِ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "غَطِيطَهُ",
+              "meaning": "صوت تردّد النفس في النوم.",
+              "source": "فتح الباري لابن رجب ٤/١٩١"
+            },
+            {
+              "word": "خَطِيطَهُ",
+              "meaning": "نحو الغطيط، وحُفظ تردّد الراوي بين اللفظين.",
+              "source": "فتح الباري لابن رجب ٤/١٩١"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٩٧، السلطانية ١/١٤١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 697, Sultanate edition 1/141"
+          },
+          "en": {
+            "narrator": "Ibn `Abbas",
+            "text": "Once I passed the night in the house of my aunt Maimuna. Allah's Messenger (ﷺ) offered the `Isha' prayer and then came to the house and offered four rak`at an slept. Later on, he woke up and stood for the prayer and I stood on his left side. He drew me to his right and prayed five rak`at and then two. He then slept till I heard him snoring (or heard his breath sounds). Afterwards he went out for the morning prayer.",
             "source": "Sunnah.com"
           },
           "audio": {
