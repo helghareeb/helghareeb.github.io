@@ -7773,5 +7773,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 710, Sultanate edition 1/143.",
       "text": "I begin the prayer intending to prolong it. Then I hear a child crying and shorten it, because I know how distressed the child's mother is by the crying."
     }
+  },
+  "711": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣٨، https://hadith.dev/service-content/346005، وابن رجب، فتح الباري ٤/٢٢٦، https://hadith.dev/service-content/391222",
+    "sharh": "روى جابر أن معاذًا كان يصلّي مع النبي ﷺ ثم يرجع إلى قومه فيصلّي بهم. ونقل ابن حجر عن الزين ابن المنيّر أن البخاري ترك جواب الشرط في عنوان الباب لأن الحكم محل خلاف. وذكر ابن رجب استدلال من أجاز اقتداء المفترض بالمتنفل بهذا الحديث، ونقل قول من منع ذلك.",
+    "fawaid": [
+      "ذكر ابن رجب هذا الحديث ضمن أدلة من يجيز اقتداء المفترض بالمتنفل، وعرض معه قول المانعين. فتح الباري ٤/٢٢٦."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 711, Sultanate edition 1/143.",
+      "text": "Muʿadh used to pray with the Prophet ﷺ, then go to his people and lead them in prayer."
+    }
   }
 }
