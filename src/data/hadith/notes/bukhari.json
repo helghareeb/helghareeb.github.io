@@ -7636,5 +7636,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 701, Sultanate edition 1/141–142.",
       "text": "Jābir ibn ʿAbd Allāh said that Muʿādh ibn Jabal used to pray with the Prophet ﷺ, then return and lead his people in prayer. He led the night prayer and began reciting al-Baqarah. A man left, and it seems Muʿādh criticized him. Word reached the Prophet ﷺ, who said three times that he was putting people to trial, using one of two expressions as reported. He told him to recite two sūrahs from the middle of the Mufaṣṣal. ʿAmr said, “I do not remember them.”"
     }
+  },
+  "702": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣١، https://hadith.dev/service-content/345991، وابن رجب، فتح الباري ٤/٢٠٧، https://hadith.dev/service-content/391210",
+    "sharh": "شكا رجل طول صلاة الصبح خلف إمامه، فأمر النبي ﷺ بالتخفيف مراعاةً للأحوال التي ذكرها. فرّق ابن حجر بين هذه القصة وقصة معاذ في العشاء. وذكر ابن رجب أن الأمر بالتخفيف وارد في متن الحديث، وأن التصريح بإتمام الركوع والسجود ورد في شواهد ذكرها في الشرح.",
+    "fawaid": [
+      "الأمر بالتخفيف في الإمامة مع مراعاة أحوال المأمومين. ابن رجب، فتح الباري ٤/٢٠٧."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 702, Sultanate edition 1/142.",
+      "text": "Abū Masʿūd reported that a man said, “By Allah, Messenger of Allah, I delay coming to the dawn prayer because so-and-so makes it too long for us.” Abū Masʿūd said he had never seen the Messenger of Allah ﷺ angrier in an admonition than he was that day. He then said, “Some of you drive people away. Whoever leads people in prayer should make it brief, for among them are the weak, the elderly and those who have something they need to attend to.”"
+    }
   }
 }
