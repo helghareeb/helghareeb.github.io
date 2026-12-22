@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 703,
+      "last": 704,
       "hadith": [
         {
           "n": 603,
@@ -30126,6 +30126,51 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "Allah's Messenger (ﷺ) said, \"If anyone of you leads the people in the prayer, he should shorten it for amongst them are the weak, the sick and the old; and if anyone among you prays alone then he may prolong (the prayer) as much as he wishes",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 704,
+          "bab": {
+            "ar": "باب من شكا إمامه إذا طول",
+            "en": "When someone complains that the imam prolongs the prayer"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ : حَدَّثَنَا سُفْيَانُ ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ ، عَنْ أَبِي مَسْعُودٍ قَالَ:",
+          "matn": "قَالَ رَجُلٌ : يَا رَسُولَ اللهِ ، إِنِّي لَأَتَأَخَّرُ عَنِ الصَّلَاةِ فِي الْفَجْرِ مِمَّا يُطِيلُ بِنَا فُلَانٌ فِيهَا ، فَغَضِبَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، مَا رَأَيْتُهُ غَضِبَ فِي مَوْضِعٍ كَانَ أَشَدَّ غَضَبًا مِنْهُ يَوْمَئِذٍ ، ثُمَّ قَالَ: يَا أَيُّهَا النَّاسُ ، إِنَّ مِنْكُمْ مُنَفِّرِينَ ، فَمَنْ أَمَّ النَّاسَ فَلْيَتَجَوَّزْ ، فَإِنَّ خَلْفَهُ الضَّعِيفَ وَالْكَبِيرَ وَذَا الْحَاجَةِ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "مُنَفِّرِينَ",
+              "meaning": "مَن يُنفّرون الناس من شهود الجماعة بإطالة الصلاة عليهم.",
+              "source": "ابن رجب، فتح الباري ٤/٢١٦، https://hadith.dev/service-content/391214"
+            },
+            {
+              "word": "فَلْيَتَجَوَّزْ",
+              "meaning": "فليخفّف الصلاة بالناس مع إتمامها.",
+              "source": "ابن حجر، فتح الباري ٢/٢٣١ و٢/٢٣٤، https://hadith.dev/service-content/345991"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٠٤، السلطانية ١/١٤٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 704, Sultanate edition 1/142"
+          },
+          "en": {
+            "narrator": "Abu Mas`ud",
+            "text": "A man came and said, \"O Allah's Messenger (ﷺ)! I keep away from the morning prayer because so-and-so (Imam) prolongs it too much.\" Allah's Messenger (ﷺ) became furious and I had never seen him more furious than he was on that day. The Prophet (ﷺ) said, \"O people! Some of you make others dislike the prayer, so whoever becomes an Imam he should shorten the prayer, as behind him are the weak, the old and the needy",
             "source": "Sunnah.com"
           },
           "audio": {
