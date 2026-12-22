@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 690,
+      "last": 691,
       "hadith": [
         {
           "n": 603,
@@ -29586,6 +29586,46 @@
           "en": {
             "narrator": "Al-Bara",
             "text": "(and he was not a liar) When Allah's Messenger (ﷺ) said, \"Sami`a l-lahu liman hamidah\" none of us bent his back (for prostration) till the Prophet (ﷺ) prostrated and then we would prostrate after him",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 691,
+          "bab": {
+            "ar": "باب إثم من رفع رأسه قبل الإمام",
+            "en": "The sin of raising the head before the imam"
+          },
+          "isnad": "حَدَّثَنَا حَجَّاجُ بْنُ مِنْهَالٍ قَالَ: حَدَّثَنَا شُعْبَةُ ، عَنْ مُحَمَّدِ بْنِ زِيَادٍ: سَمِعْتُ أَبَا هُرَيْرَةَ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "أَمَا يَخْشَى أَحَدُكُمْ ، أَوْ: لَا يَخْشَى أَحَدُكُمْ ، إِذَا رَفَعَ رَأْسَهُ قَبْلَ الْإِمَامِ ، أَنْ يَجْعَلَ اللهُ رَأْسَهُ رَأْسَ حِمَارٍ ، أَوْ يَجْعَلَ اللهُ صُورَتَهُ صُورَةَ حِمَارٍ .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "أَمَا يَخْشَى",
+              "meaning": "استفهام للتوبيخ.",
+              "source": "ابن حجر، فتح الباري ٢/٢١٤"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٩١، السلطانية ١/١٤٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 691, Sultanate edition 1/140"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "The Prophet (ﷺ) said, \"Isn't he who raises his head before the Imam afraid that Allah may transform his head into that of a donkey or his figure (face) into that of a donkey?\"",
             "source": "Sunnah.com"
           },
           "audio": {
