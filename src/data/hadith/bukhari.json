@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 679,
+      "last": 680,
       "hadith": [
         {
           "n": 603,
@@ -29121,6 +29121,46 @@
           "en": {
             "narrator": "`Aisha",
             "text": "the mother of the believers: Allah's Messenger (ﷺ) in his illness said, \"Tell Abu Bakr to lead the people in prayer.\" I said to him, \"If Abu Bakr stands in your place, the people would not hear him owing to his (excessive) weeping. So please order `Umar to lead the prayer.\" `Aisha added I said to Hafsa, \"Say to him: If Abu Bakr should lead the people in the prayer in your place, the people would not be able to hear him owing to his weeping; so please, order `Umar to lead the prayer.\" Hafsa did so but Allah's Apostle said, \"Keep quiet! You are verily the Companions of Joseph. Tell Abu Bakr to lead the people in the prayer. \" Hafsa said to `Aisha, \"I never got anything good from you",
+            "source": "sunnah.com (Muhsin Khan)"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 680,
+          "bab": {
+            "ar": "باب أهل العلم والفضل أحق بالإمامة",
+            "en": "People of knowledge and merit have a greater claim to lead the prayer"
+          },
+          "isnad": "حَدَّثَنَا أَبُو الْيَمَانِ قَالَ: أَخْبَرَنَا شُعَيْبٌ ، عَنِ الزُّهْرِيِّ قَالَ: أَخْبَرَنِي أَنَسُ بْنُ مَالِكٍ الْأَنْصَارِيُّ ، وَكَانَ تَبِعَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، وَخَدَمَهُ وَصَحِبَهُ:",
+          "matn": "أَنَّ أَبَا بَكْرٍ كَانَ يُصَلِّي لَهُمْ فِي وَجَعِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الَّذِي تُوُفِّيَ فِيهِ ، حَتَّى إِذَا كَانَ يَوْمُ الِاثْنَيْنِ ، وَهُمْ صُفُوفٌ فِي الصَّلَاةِ ، فَكَشَفَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سِتْرَ الْحُجْرَةِ يَنْظُرُ إِلَيْنَا وَهُوَ قَائِمٌ ، كَأَنَّ وَجْهَهُ وَرَقَةُ مُصْحَفٍ ، ثُمَّ تَبَسَّمَ يَضْحَكُ ، فَهَمَمْنَا أَنْ نَفْتَتِنَ مِنَ الْفَرَحِ بِرُؤْيَةِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، فَنَكَصَ أَبُو بَكْرٍ عَلَى عَقِبَيْهِ؛ لِيَصِلَ الصَّفَّ ، وَظَنَّ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَارِجٌ إِلَى الصَّلَاةِ ، فَأَشَارَ إِلَيْنَا النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أَنْ أَتِمُّوا صَلَاتَكُمْ\". وَأَرْخَى السِّتْرَ فَتُوُفِّيَ مِنْ يَوْمِهِ .",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "فنكص أبو بكر على عقبيه",
+              "meaning": "رجع أبو بكر إلى الخلف ليلحق بالصف.",
+              "source": "https://hadith.dev/service-content/392952"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٨٠، السلطانية ١/١٣٦–١٣٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 680, Sultanate edition 1/136–137"
+          },
+          "en": {
+            "narrator": "Az-Zuhri",
+            "text": "Anas bin Malik Al-Ansari, told me, \"Abu Bakr used to lead the people in prayer during the fatal illness of the Prophet (ﷺ) till it was Monday. When the people aligned (in rows) for the prayer the Prophet (ﷺ) lifted the curtain of his house and started looking at us and was standing at that time. His face was (glittering) like a page of the Qur'an and he smiled cheerfully. We were about to be put to trial for the pleasure of seeing the Prophet, Abu Bakr retreated to join the row as he thought that the Prophet (ﷺ) would lead the prayer. The Prophet (ﷺ) beckoned us to complete the prayer and he let the curtain fall. On the same day he died",
             "source": "sunnah.com (Muhsin Khan)"
           },
           "audio": {

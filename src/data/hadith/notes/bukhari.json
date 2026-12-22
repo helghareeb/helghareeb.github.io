@@ -7340,5 +7340,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 679, Sultanate edition 1/136.",
       "text": "The Mother of the Believers, ʿĀʾishah, reported that during his illness the Messenger of Allah ﷺ said, “Tell Abū Bakr to lead the people in prayer.” ʿĀʾishah said, “I said, ‘If Abū Bakr stands in your place, his weeping will keep the people from hearing him. Tell ʿUmar to lead the people in prayer.’” ʿĀʾishah continued, “I told Ḥafṣah, ‘Say to him, “If Abū Bakr stands in your place, his weeping will keep the people from hearing him. Tell ʿUmar to lead the people in prayer.”’” Ḥafṣah did so, and the Messenger of Allah ﷺ said, “Enough! You are like the women in Joseph’s story. Tell Abū Bakr to lead the people in prayer.” Ḥafṣah said to ʿĀʾishah, “I never get anything good from you.”"
     }
+  },
+  "680": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩٤، https://hadith.dev/service-content/345954",
+    "sharh": "يروي أنس أن أبا بكر كان يؤم الناس في مرض النبي ﷺ. وفي صلاة يوم الاثنين كشف النبي ﷺ ستر الحجرة فرأى المصلين، فلما همّ أبو بكر أن يرجع إلى الصف أشار إليهم أن يتموا صلاتهم.",
+    "fawaid": [
+      "أحال ابن حجر في طريق الزهري على موضع وفاة النبي ﷺ في آخر المغازي.",
+      "ذكر ابن رجب أن الإشارة بإتمام الصلاة كانت في صلاة الصبح يوم الاثنين، ونقل الخلاف في خروجه ﷺ بعد إرخاء الستر."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 680, Sultanate edition 1/136–137.",
+      "text": "Anas ibn Mālik al-Anṣārī, who followed, served and accompanied the Prophet ﷺ, reported that Abū Bakr was leading them in prayer during the illness in which the Prophet ﷺ died. On Monday, while they were standing in rows in prayer, the Prophet ﷺ drew back the curtain of the room and stood looking at them. His face was like a leaf of a muṣḥaf. Then he smiled broadly. We were so glad to see the Prophet ﷺ that we nearly lost our composure. Abū Bakr stepped backward to join the row, thinking that the Prophet ﷺ was coming out to lead the prayer. The Prophet ﷺ gestured to us to complete our prayer. He let the curtain fall and died later that day."
+    }
   }
 }
