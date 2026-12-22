@@ -7838,5 +7838,24 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 715, Sultanate edition 1/144.",
       "text": "The Prophet ﷺ prayed two rakʿahs of the noon prayer. He was told, “You prayed two rakʿahs.” He then prayed two more rakʿahs, ended the prayer with the salutation, and prostrated twice."
     }
+  },
+  "716": {
+    "status": "review",
+    "chapterQuran": {
+      "uthmani": "إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ",
+      "reference": "يوسف، ٨٦ (برواية حفص)",
+      "sourceUrl": "https://qurancomplex.gov.sa/quran-dev/"
+    },
+    "source": "ابن حجر، فتح الباري ٢/٢٤١، https://hadith.dev/service-content/346013، وابن رجب، فتح الباري ٤/٢٤٣، https://hadith.dev/service-content/391230",
+    "sharh": "تروي أم المؤمنين عائشة رضي الله عنها تكرار أمر النبي ﷺ أبا بكر أن يصلّي بالناس في مرضه، مع إخبارها أن البكاء يغلب أبا بكر إذا قام مقامه. وذكر البخاري في ترجمة الباب أثر سماع عبد الله بن شداد نشيج عمر في الصلاة، وذكر ابن حجر أن سعيد بن منصور وصل الأثر.",
+    "fawaid": [
+      "النشيج هو تردّد البكاء في الصدر. وذكر ابن حجر أن رواية سعيد بن منصور بيّنت أن عبد الله بن شداد سمعه من عمر في صلاة الصبح. فتح الباري ٢/٢٤١.",
+      "بيّن ابن رجب أن مناسبة الحديث للباب أن النبي ﷺ كرّر أمره لأبي بكر بالإمامة مع إخباره بما يغلبه من البكاء. فتح الباري ٤/٢٤٣."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 716, Sultanate edition 1/144–145.",
+      "text": "During his illness, the Messenger of Allah ﷺ said, “Tell Abu Bakr to lead the people in prayer.” ʿAʾishah said, “I told him, ‘When Abu Bakr stands in your place, the people will not hear him because of his weeping. Tell ʿUmar to lead.’” He said, “Tell Abu Bakr to lead the people in prayer.” ʿAʾishah asked Hafsah to make the same request, and she did. The Messenger of Allah ﷺ said, “Enough! You are like the women in the story of Yusuf. Tell Abu Bakr to lead the people in prayer.” Hafsah said to ʿAʾishah, “I could expect no good from you.”"
+    }
   }
 }

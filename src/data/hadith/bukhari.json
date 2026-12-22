@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 715,
+      "last": 716,
       "hadith": [
         {
           "n": 603,
@@ -30626,6 +30626,46 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "The Prophet (ﷺ) prayed two rak`at of Zuhr prayer (instead of four) and he was told that he had prayed two rak`at only. Then he prayed two more rak`at and finished them with the Taslim followed by two prostrations",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 716,
+          "bab": {
+            "ar": "باب إذا بكى الإمام في الصلاة. وقال عبد الله بن شداد: سمعتُ نشيج عمر وأنا في آخر الصفوف يقرأ:",
+            "en": "When the imam weeps during prayer. ʿAbd Allah ibn Shaddad heard ʿUmar sobbing from the back of the rows as he recited:"
+          },
+          "isnad": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ: حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ ، عَنْ هِشَامِ بْنِ عُرْوَةَ ، عَنْ أَبِيهِ ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ: أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+          "matn": "قَالَ فِي مَرَضِهِ: مُرُوا أَبَا بَكْرٍ يُصَلِّي بِالنَّاسِ . قَالَتْ عَائِشَةُ : قُلْتُ: إِنَّ أَبَا بَكْرٍ إِذَا قَامَ فِي مَقَامِكَ لَمْ يُسْمِعِ النَّاسَ مِنَ الْبُكَاءِ ، فَمُرْ عُمَرَ فَلْيُصَلِّ ، فَقَالَ: مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ لِلنَّاسِ. قَالَتْ عَائِشَةُ لِحَفْصَةَ : قُولِي لَهُ: إِنَّ أَبَا بَكْرٍ إِذَا قَامَ فِي مَقَامِكَ لَمْ يُسْمِعِ النَّاسَ مِنَ الْبُكَاءِ ، فَمُرْ عُمَرَ فَلْيُصَلِّ لِلنَّاسِ ، فَفَعَلَتْ حَفْصَةُ ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: مَهْ إِنَّكُنَّ لَأَنْتُنَّ صَوَاحِبُ يُوسُفَ ، مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ لِلنَّاسِ ، قَالَتْ حَفْصَةُ لِعَائِشَةَ : مَا كُنْتُ لِأُصِيبَ مِنْكِ خَيْرًا",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "مَهْ",
+              "meaning": "كلمة زجر وكفّ، أي كُففن عن هذا الطلب.",
+              "source": "سياق حديث ٧١٦، السلطانية ١/١٤٥"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧١٦، السلطانية ١/١٤٤–١٤٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 716, Sultanate edition 1/144–145"
+          },
+          "en": {
+            "narrator": "`Aisha",
+            "text": "the mother of the faithful believers: Allah's Messenger (ﷺ) in his last illness said, \"Tell Abu Bakr to lead the people in the prayer.\" I said, \"If Abu Bakr stood in your place, he would not be able to make the people hear him owing to his weeping. So please order `Umar to lead the prayer.\" He said, \"Tell Abu Bakr to lead the people in the prayer.\" I said to Hafsa, \"Say to him, 'Abu Bakr is a softhearted man and if he stood in your place he would not be able to make the people hear him owing to his weeping. So order `Umar to lead the people in the prayer.' \" Hafsa did so but Allah's Messenger (ﷺ) said, \"Keep quiet. Verily you are the companions of (Prophet) Joseph. Tell Abu Bakr to lead the people in the prayer.\" Hafsa said to me, \"I never got any good from you",
             "source": "Sunnah.com"
           },
           "audio": {
