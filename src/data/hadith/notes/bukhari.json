@@ -7424,5 +7424,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 685, Sultanate edition 1/138.",
       "text": "Mālik ibn al-Ḥuwayrith said: We came to the Prophet ﷺ as young men and stayed with him for about twenty nights. He was compassionate. He said, “Return to your homeland and teach your people. Tell them to pray this prayer at this time and that prayer at that time. When the time for prayer comes, let one of you call the adhān and let the oldest of you lead the prayer.”"
     }
+  },
+  "686": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/٢٠٢، https://hadith.dev/service-content/345964 | ابن رجب، فتح الباري، ٤/١٣٥، https://hadith.dev/service-content/391183 | العيني، عمدة القاري، ٥/٢١٢، https://hadith.dev/service-content/392962",
+    "sharh": "يذكر عتبان بن مالك أن النبي ﷺ استأذن للدخول، وسأله عن الموضع الذي يحب أن يصلي فيه، فاصطفوا خلفه وسلموا بعد سلامه. وفهم ابن رجب من إيراد القصة هنا جواز إمامة الزائر بإذن صاحب البيت، وذكر خلافًا في الكراهة. ونقل ابن حجر عن ابن المنير أن الإذن يراعي حق الإمام في التقدم وحق صاحب الدار.",
+    "fawaid": [
+      "اختار صاحب المنزل موضع الصلاة بعد أن سأله النبي ﷺ عنه.",
+      "في الرواية وصف اصطفاف المأمومين خلف الإمام وتسليمهم بعده."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 686, Sultanate edition 1/138.",
+      "text": "ʿItbān ibn Mālik al-Anṣārī said: The Prophet ﷺ asked permission, and I gave him leave. He asked, “Where in your house would you like me to pray?” I pointed to the place I preferred. He stood up and we formed a row behind him. Then he gave the salām, and we gave the salām."
+    }
   }
 }
