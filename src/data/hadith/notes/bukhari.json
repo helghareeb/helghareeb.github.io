@@ -7857,5 +7857,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 716, Sultanate edition 1/144–145.",
       "text": "During his illness, the Messenger of Allah ﷺ said, “Tell Abu Bakr to lead the people in prayer.” ʿAʾishah said, “I told him, ‘When Abu Bakr stands in your place, the people will not hear him because of his weeping. Tell ʿUmar to lead.’” He said, “Tell Abu Bakr to lead the people in prayer.” ʿAʾishah asked Hafsah to make the same request, and she did. The Messenger of Allah ﷺ said, “Enough! You are like the women in the story of Yusuf. Tell Abu Bakr to lead the people in prayer.” Hafsah said to ʿAʾishah, “I could expect no good from you.”"
     }
+  },
+  "717": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٢، https://hadith.dev/service-content/346015، وابن رجب، فتح الباري ٤/٢٤٨، https://hadith.dev/service-content/391232",
+    "sharh": "يروي النعمان بن بشير وعيد النبي ﷺ على ترك تسوية الصفوف. وشرح ابن حجر أن طريق الحديث عند مسلم يبيّن أن التنبيه وقع حين كاد النبي ﷺ يكبّر، وهو مما يوضح ترجمة البخاري.",
+    "fawaid": [
+      "ذكر ابن رجب أن رواية مسلم وصفت خروج صدر رجل من الصف قبيل التكبير، فنبّه النبي ﷺ إلى تسوية الصفوف. فتح الباري ٤/٢٤٨.",
+      "ذكر ابن حجر أن تسوية الصفوف تشمل اعتدال القائمين، وذكر سدّ الخلل في الصف. فتح الباري ٢/٢٤٢."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 717, Sultanate edition 1/145.",
+      "text": "Al-Nuʿman ibn Bashir reported that the Prophet ﷺ said, “Straighten your rows, or Allah will cause your faces to differ.”"
+    }
   }
 }

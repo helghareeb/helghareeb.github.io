@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 716,
+      "last": 717,
       "hadith": [
         {
           "n": 603,
@@ -30666,6 +30666,46 @@
           "en": {
             "narrator": "`Aisha",
             "text": "the mother of the faithful believers: Allah's Messenger (ﷺ) in his last illness said, \"Tell Abu Bakr to lead the people in the prayer.\" I said, \"If Abu Bakr stood in your place, he would not be able to make the people hear him owing to his weeping. So please order `Umar to lead the prayer.\" He said, \"Tell Abu Bakr to lead the people in the prayer.\" I said to Hafsa, \"Say to him, 'Abu Bakr is a softhearted man and if he stood in your place he would not be able to make the people hear him owing to his weeping. So order `Umar to lead the people in the prayer.' \" Hafsa did so but Allah's Messenger (ﷺ) said, \"Keep quiet. Verily you are the companions of (Prophet) Joseph. Tell Abu Bakr to lead the people in the prayer.\" Hafsa said to me, \"I never got any good from you",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 717,
+          "bab": {
+            "ar": "باب تسوية الصفوف عند الإقامة وبعدها",
+            "en": "Straightening the rows at and after the iqamah"
+          },
+          "isnad": "حَدَّثَنَا أَبُو الْوَلِيدِ هِشَامُ بْنُ عَبْدِ الْمَلِكِ قَالَ: حَدَّثَنَا شُعْبَةُ قَالَ: أَخْبَرَنِي عَمْرُو بْنُ مُرَّةَ قَالَ: سَمِعْتُ سَالِمَ بْنَ أَبِي الْجَعْدِ قَالَ: سَمِعْتُ النُّعْمَانَ بْنَ بَشِيرٍ يَقُولُ: قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ:",
+          "matn": "لَتُسَوُّنَّ صُفُوفَكُمْ ، أَوْ لَيُخَالِفَنَّ اللهُ بَيْنَ وُجُوهِكُمْ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "لَتُسَوُّنَّ",
+              "meaning": "لتُعدِّلنَّ صفوفكم حتى يستوي القائمون فيها، وتسدّوا مواضع الخلل.",
+              "source": "ابن حجر، فتح الباري ٢/٢٤٢"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧١٧، السلطانية ١/١٤٥",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 717, Sultanate edition 1/145"
+          },
+          "en": {
+            "narrator": "An-Nu`man bin 'Bashir",
+            "text": "The Prophet (ﷺ) said, \"Straighten your rows or Allah will alter your faces",
             "source": "Sunnah.com"
           },
           "audio": {
