@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 695,
+      "last": 696,
       "hadith": [
         {
           "n": 603,
@@ -29786,6 +29786,46 @@
           "en": {
             "narrator": "'Ubaid-Ullah bin Adi bin Khiyar",
             "text": "I went to 'Uthman bin Affan while he was besieged, and said to him, \"You are the chief of all Muslims in general and you see what has befallen you. We are led in the Salat (prayer) by a leader of Al-Fitan (trials and afflictions etc.) and we are afraid of being sinful in following him.\" 'Uthman said. \"As-Salat (the prayers) is the best of all deeds so when the people do good deeds do the same with them and when they do bad deeds, avoid those bad deeds.\"",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 696,
+          "bab": {
+            "ar": "باب إمامة المفتون والمبتدع",
+            "en": "Prayer led by one involved in turmoil or innovation"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبَانَ : حَدَّثَنَا غُنْدَرٌ ، عَنْ شُعْبَةَ ، عَنْ أَبِي التَّيَّاحِ: أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ :",
+          "matn": "قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِأَبِي ذَرٍّ : اسْمَعْ وَأَطِعْ وَلَوْ لِحَبَشِيٍّ ، كَأَنَّ رَأْسَهُ زَبِيبَةٌ .",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "زَبِيبَةٌ",
+              "meaning": "واحدة الزبيب. وذكر ابن حجر في وجه الشبه أقوالًا، منها صغر الرأس أو هيئة شعره.",
+              "source": "فتح الباري ٢/٢١٨، بإحالة ٢/٢٢٣"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٩٦، السلطانية ١/١٤١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 696, Sultanate edition 1/141"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "The Prophet (ﷺ) said to Abu-Dhar, \"Listen and obey (your chief) even if he is an Ethiopian with a head like a raisin.\"",
             "source": "Sunnah.com"
           },
           "audio": {

@@ -7558,5 +7558,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 695, Sultanate edition 1/141.",
       "text": "ʿUbayd Allāh ibn ʿAdī ibn Khiyār visited ʿUthmān ibn ʿAffān while he was besieged and asked, “You are the imam of the people, and you see what has happened to you. A leader of the turmoil leads us in prayer, and we fear incurring sin.” ʿUthmān said, “Prayer is the best thing people do. When they do good, do good with them. When they do wrong, keep away from their wrongdoing.”"
     }
+  },
+  "696": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٢٣، https://hadith.dev/service-content/345980، والإحالة إلى ٢/٢١٨",
+    "sharh": "يروي أنس رضي الله عنه خطاب النبي ﷺ لأبي ذر بالأمر بالسمع والطاعة. وأحال ابن حجر في شرحه إلى الرواية السابقة التي فسّر الأمر فيها بالطاعة فيما فيه طاعة لله. ورجّح في هذا الإسناد أن محمد بن أبان هو البلخي، مع ذكر احتمال الواسطي.",
+    "fawaid": [
+      "يفسّر الشرح الرواية في ضوء لفظ الطريق المتقدّم، مع حفظ خطاب أبي ذر بصيغة الإفراد في هذا الموضع."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 696, Sultanate edition 1/141.",
+      "text": "Anas ibn Mālik reported that the Prophet ﷺ said to Abū Dharr, “Listen and obey, even if it is an Abyssinian whose head is like a raisin.”"
+    }
   }
 }
