@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 707,
+      "last": 708,
       "hadith": [
         {
           "n": 603,
@@ -30306,6 +30306,46 @@
           "en": {
             "narrator": "`Abdullah bin 'Abi Qatada",
             "text": "My father said, \"The Prophet (ﷺ) said, 'When I stand for prayer, I intend to prolong it but on hearing the cries of a child, I cut it short, as I dislike to trouble the child's mother",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 708,
+          "bab": {
+            "ar": "باب من أخف الصلاة عند بكاء الصبي",
+            "en": "Shortening the prayer upon hearing a child cry"
+          },
+          "isnad": "حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ قَالَ: حَدَّثَنَا سُلَيْمَانُ بْنُ بِلَالٍ قَالَ: حَدَّثَنَا شَرِيكُ بْنُ عَبْدِ اللهِ قَالَ: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يَقُولُ:",
+          "matn": "مَا صَلَّيْتُ وَرَاءَ إِمَامٍ قَطُّ أَخَفَّ صَلَاةً وَلَا أَتَمَّ مِنَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، وَإِنْ كَانَ لَيَسْمَعُ بُكَاءَ الصَّبِيِّ فَيُخَفِّفُ؛ مَخَافَةَ أَنْ تُفْتَنَ أُمُّهُ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "تُفْتَنَ أُمُّهُ",
+              "meaning": "يشغلها بكاؤه عن صلاتها.",
+              "source": "ابن حجر، فتح الباري ٢/٢٣٧، https://hadith.dev/service-content/346001"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٠٨، السلطانية ١/١٤٣",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 708, Sultanate edition 1/143"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "I never prayed behind any Imam a prayer lighter and more perfect than that behind the Prophet (ﷺ) and he used to cut short the prayer whenever he heard the cries of a child lest he should put the child's mother to trial",
             "source": "Sunnah.com"
           },
           "audio": {

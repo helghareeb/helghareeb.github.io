@@ -7734,5 +7734,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 707, Sultanate edition 1/143.",
       "text": "When I stand to pray, I intend to make the prayer long. Then I hear a child crying and shorten my prayer, because I do not want to burden the child's mother."
     }
+  },
+  "708": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣٧، https://hadith.dev/service-content/346001، وابن رجب، فتح الباري ٤/٢٢٣، https://hadith.dev/service-content/391219",
+    "sharh": "ذكر أنس خفة صلاة النبي ﷺ وتمامها، وأنه كان يخفِّف عند بكاء الصبي مراعاةً لأمه. وذكر ابن حجر أن شريكًا في الإسناد هو ابن أبي نمر، وأن لمسلم من طريق أخرى عن أنس بيانًا للتخفيف بقراءة سورة قصيرة. وأوضح ابن رجب أن بعض الرواة عن شريك اقتصروا على صدر الحديث.",
+    "fawaid": [
+      "بيّن ابن حجر أن تخفيفَ الصلاة عند بكاء الصبي يشمل تقصير القراءة، وعزا إلى مسلم من طريق ثابت عن أنس بيان ذلك بقراءة سورة قصيرة. فتح الباري ٢/٢٣٧."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 708, Sultanate edition 1/143.",
+      "text": "I have never prayed behind an imam whose prayer was briefer or more complete than that of the Prophet ﷺ. When he heard a child crying, he would shorten the prayer out of concern that the crying might distract the child's mother."
+    }
   }
 }
