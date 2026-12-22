@@ -7597,5 +7597,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 698, Sultanate edition 1/141.",
       "text": "Ibn ʿAbbās said, “I slept at Maymūnah’s home while the Prophet ﷺ was there that night. He performed ablution, then stood to pray. I stood on his left. He took hold of me and put me on his right. He prayed thirteen rakʿahs, then slept until his breathing became audible. His breathing would become audible when he slept. Then the caller to prayer came to him. He went out and prayed without performing ablution again.”"
     }
+  },
+  "699": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري لابن حجر ٢/٢٢٥، https://hadith.dev/service-content/345986، وفتح الباري لابن رجب ٤/١٩٨، https://hadith.dev/service-content/391206",
+    "sharh": "يذكر ابن عباس رضي الله عنهما أنه قام مع النبي ﷺ في صلاة الليل، فأقامه النبي ﷺ عن يمينه. وبيّن ابن حجر أن لفظ هذه الرواية لا يصرّح بنية الإمامة في أول الصلاة ولا بعد قيام ابن عباس معه، وأن إقامته في موضع المأموم تُشعر بنية الإمامة حينئذ. وميّز ابن رجب بين مسألة الاقتداء بمن بدأ صلاته منفردًا ومسألة نية الإمامة في أثناء الصلاة.",
+    "fawaid": [
+      "وقع الاستدلال بالحديث في باب نية الإمامة، وموضع الدلالة عند ابن حجر فعل النبي ﷺ حين أقام ابن عباس في موقف المأموم."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 699, Sultanate edition 1/141.",
+      "text": "Ibn ʿAbbās said, “I spent the night at my aunt’s home. The Prophet ﷺ got up to pray during the night. I got up to pray with him and stood on his left, so he took me by the head and placed me on his right.”"
+    }
   }
 }

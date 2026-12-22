@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 698,
+      "last": 699,
       "hadith": [
         {
           "n": 603,
@@ -29911,6 +29911,46 @@
           "en": {
             "narrator": "Ibn `Abbas",
             "text": "One night I slept at the house of (my aunt) Maimuna and the Prophet (ﷺ) was there on that night. He performed ablution and stood up for the prayer. I joined him and stood on his left side but he drew me to his right and prayed thirteen rak`at and then slept till I heard his breath sounds. And whenever he slept, he used to breathe with audible sounds. The Mu'adh-dhin came to the Prophet (ﷺ) and he went out and prayed the morning prayer) without repeating the ablution.",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 699,
+          "bab": {
+            "ar": "باب إذا لم ينو الإمام أن يؤم ثم جاء قوم فأمهم",
+            "en": "When someone joins a person who began praying alone"
+          },
+          "isnad": "حَدَّثَنَا مُسَدَّدٌ قَالَ: حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ ، عَنْ أَيُّوبَ ، عَنْ عَبْدِ اللهِ بْنِ سَعِيدِ بْنِ جُبَيْرٍ ، عَنْ أَبِيهِ ، عَنِ ابْنِ عَبَّاسٍ قَالَ:",
+          "matn": "بِتُّ عِنْدَ خَالَتِي ، فَقَامَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي مِنَ اللَّيْلِ ، فَقُمْتُ أُصَلِّي مَعَهُ ، فَقُمْتُ عَنْ يَسَارِهِ ، فَأَخَذَ بِرَأْسِي فَأَقَامَنِي عَنْ يَمِينِهِ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "فَأَقَامَنِي عَنْ يَمِينِهِ",
+              "meaning": "جعلني عن يمينه في موضع المأموم.",
+              "source": "فتح الباري لابن حجر ٢/٢٢٥"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٩٩، السلطانية ١/١٤١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 699, Sultanate edition 1/141"
+          },
+          "en": {
+            "narrator": "Ibn `Abbas",
+            "text": "Once I passed the night in the house of my aunt Maimuna. The Prophet (ﷺ) stood for the night prayer and I joined him and stood on his left side but he drew me to his right by holding me by the head.",
             "source": "Sunnah.com"
           },
           "audio": {
