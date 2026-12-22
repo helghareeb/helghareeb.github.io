@@ -7747,5 +7747,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 708, Sultanate edition 1/143.",
       "text": "I have never prayed behind an imam whose prayer was briefer or more complete than that of the Prophet ﷺ. When he heard a child crying, he would shorten the prayer out of concern that the crying might distract the child's mother."
     }
+  },
+  "709": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣٧، https://hadith.dev/service-content/346002، وابن رجب، فتح الباري ٤/٢٢٤، https://hadith.dev/service-content/391220",
+    "sharh": "روى أنس أن النبي ﷺ كان يدخل الصلاة يريد إطالتها، ثم يخفّفها عند سماع بكاء الصبي مراعاةً لما تجد أمه من الحزن. وبيّن ابن حجر أن سعيدًا في هذا الإسناد هو ابن أبي عروبة.",
+    "fawaid": [
+      "من نوى الإتيان بمستحب في الصلاة جاز له تركه عند الحاجة. ذكر ابن حجر هذا الاستدلال وبيّن خلاف أشهب في إتمام النافلة التي نوى أداءها قائمًا. فتح الباري ٢/٢٣٧."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 709, Sultanate edition 1/143.",
+      "text": "I enter the prayer intending to make it long. Then I hear a child crying and shorten my prayer, because I know how distressed the child's mother is by the crying."
+    }
   }
 }
