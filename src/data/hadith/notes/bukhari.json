@@ -7623,5 +7623,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 700, Sultanate edition 1/141.",
       "text": "Jābir ibn ʿAbd Allāh reported that Muʿādh ibn Jabal used to pray with the Prophet ﷺ, then return and lead his people in prayer."
     }
+  },
+  "701": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٢٧، https://hadith.dev/service-content/345989، وابن رجب، فتح الباري ٤/٢٠١، https://hadith.dev/service-content/391208",
+    "sharh": "فصّل جابر رضي الله عنه هنا ما اختصره الطريق السابق. فقرأ معاذ بالبقرة في صلاة العشاء فانصرف رجل، وبلغ النبي ﷺ ما كان من معاذ. وذكر ابن حجر أن المراد بقراءة البقرة افتتاحها، كما صُرّح به في طريق مسلم. وبيّن ابن رجب أن انصراف الرجل هو موضع استدلال البخاري للباب. وفي آخر الطريق قول عمرو بن دينار إنه لا يحفظ السورتين. ولفظ قوله «قَالَ عَمْرٌو : لَا أَحْفَظُهُمَا».",
+    "fawaid": [
+      "قال ابن رجب إن انصراف الرجل في هذا الطريق هو موضع الاستدلال للترجمة. فتح الباري ٤/٢٠١."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 701, Sultanate edition 1/141–142.",
+      "text": "Jābir ibn ʿAbd Allāh said that Muʿādh ibn Jabal used to pray with the Prophet ﷺ, then return and lead his people in prayer. He led the night prayer and began reciting al-Baqarah. A man left, and it seems Muʿādh criticized him. Word reached the Prophet ﷺ, who said three times that he was putting people to trial, using one of two expressions as reported. He told him to recite two sūrahs from the middle of the Mufaṣṣal. ʿAmr said, “I do not remember them.”"
+    }
   }
 }

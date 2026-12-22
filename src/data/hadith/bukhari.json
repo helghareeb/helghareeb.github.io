@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 700,
+      "last": 701,
       "hadith": [
         {
           "n": 603,
@@ -29991,6 +29991,51 @@
           "en": {
             "narrator": "Mu`adh bin Jabal",
             "text": "I used to pray the `Isha prayer with the Prophet (ﷺ) and then go to lead my people in the prayer",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 701,
+          "bab": {
+            "ar": "باب إذا طول الإمام وكان للرجل حاجة فخرج فصلى",
+            "en": "When the imam prolongs the prayer and a person leaves to pray on his own"
+          },
+          "isnad": "وَحَدَّثَنِي مُحَمَّدُ بْنُ بَشَّارٍ قَالَ: حَدَّثَنَا غُنْدَرٌ قَالَ: حَدَّثَنَا شُعْبَةُ ، عَنْ عَمْرٍو قَالَ: سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللهِ قَالَ:",
+          "matn": "كَانَ مُعَاذُ بْنُ جَبَلٍ يُصَلِّي مَعَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، ثُمَّ يَرْجِعُ فَيَؤُمُّ قَوْمَهُ ، فَصَلَّى الْعِشَاءَ فَقَرَأَ بِالْبَقَرَةِ ، فَانْصَرَفَ الرَّجُلُ فَكَأَنَّ مُعَاذًا تَنَاوَلَ مِنْهُ ، فَبَلَغَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: فَتَّانٌ فَتَّانٌ فَتَّانٌ. ثَلَاثَ مِرَارٍ ، أَوْ قَالَ: فَاتِنًا فَاتِنًا فَاتِنٌ. وَأَمَرَهُ بِسُورَتَيْنِ مِنْ أَوْسَطِ الْمُفَصَّلِ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "تَنَاوَلَ مِنْهُ",
+              "meaning": "نال منه باللوم.",
+              "source": "ابن حجر، فتح الباري ٢/٢٢٧، https://hadith.dev/service-content/345989"
+            },
+            {
+              "word": "فَتَّانٌ",
+              "meaning": "كثير التسبّب في الفتنة. والمراد هنا التنفير من الصلاة بالإطالة.",
+              "source": "ابن حجر، فتح الباري ٢/٢٢٧، https://hadith.dev/service-content/345989"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٠١، السلطانية ١/١٤١–١٤٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 701, Sultanate edition 1/141–142"
+          },
+          "en": {
+            "narrator": "`Amr",
+            "text": "Jabir bin `Abdullah said, \"Mu`adh bin Jabal used to pray with the Prophet (ﷺ) and then go to lead his people in prayer Once he led the `Isha' prayer and recited Surat \"Al-Baqara.\" Somebody left the prayer and Mu`adh criticized him. The news reached the Prophet (ﷺ) and he said to Mu`adh, 'You are putting the people to trial,' and repeated it thrice (or said something similar) and ordered him to recite two medium Suras of Mufassal.\" (`Amr said that he had forgotten the names of those Suras)",
             "source": "Sunnah.com"
           },
           "audio": {
