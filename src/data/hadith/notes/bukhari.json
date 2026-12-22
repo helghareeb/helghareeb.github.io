@@ -7452,5 +7452,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 687, Sultanate edition 1/138–139.",
       "text": "ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUtbah said: I went to ʿĀʾishah and asked, “Will you tell me about the illness of the Messenger of Allah ﷺ?” She said, “Yes. The Prophet ﷺ grew very ill and asked, ‘Have the people prayed?’ We said, ‘No, they are waiting for you.’ He said, ‘Put some water for me in the basin.’ We did so. He bathed, then tried to rise and fainted. When he regained consciousness, he asked, ‘Have the people prayed?’ We said, ‘No, they are waiting for you, Messenger of Allah.’ He told us to put some water for him in the basin. He sat and bathed, then tried to rise and fainted. When he regained consciousness, he asked, ‘Have the people prayed?’ We said, ‘No, they are waiting for you, Messenger of Allah.’ He again told us to put some water for him in the basin. He sat and bathed, then tried to rise and fainted. When he regained consciousness, he asked, ‘Have the people prayed?’ We said, ‘No, they are waiting for you, Messenger of Allah.’ The people remained in the mosque waiting for the Prophet ﷺ for the night prayer. He sent word to Abū Bakr to lead the people in prayer. The messenger came and told Abū Bakr, ‘The Messenger of Allah ﷺ directs you to lead the people in prayer.’ Abū Bakr, a tender-hearted man, said, ‘ʿUmar, lead the people in prayer.’ ʿUmar replied, ‘You have more right to do so.’ Abū Bakr led the prayer on those days. When the Prophet ﷺ felt some relief, he came out for the noon prayer supported by two men, one of whom was al-ʿAbbās. Abū Bakr was leading the people and moved to step back when he saw him. The Prophet ﷺ signalled to him to stay where he was and said to the two men, ‘Seat me beside him.’ They seated him beside Abū Bakr.” The report continues: “Abū Bakr prayed following the Prophet ﷺ, and the people followed Abū Bakr, while the Prophet ﷺ remained seated.” ʿUbayd Allāh said: “I went to ʿAbd Allāh ibn ʿAbbās and asked if I might relate what ʿĀʾishah had told me about the Prophet’s illness. He said, ‘Go ahead.’ I related it to him. He took no issue with anything, and asked, ‘Did she name the man who was with al-ʿAbbās?’ I said, ‘No.’ He said, ‘It was ʿAlī.’”"
     }
+  },
+  "688": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٠٨، https://hadith.dev/service-content/345967 | العيني، عمدة القاري ٥/٢١٧، https://hadith.dev/service-content/392965 | ابن حجر، فتح الباري ٣/١٣٠، https://hadith.dev/service-content/346805",
+    "sharh": "قال ابن حجر إن «شاكٍ» من الشكاية وهي المرض. وفي خبر أم المؤمنين عائشة صلاته ﷺ في بيته جالسًا، وإشارته إلى من صلوا وراءه قيامًا أن يجلسوا، ثم بيانه متابعتهم للإمام. تُقرأ هذه الرواية في سياق الباب مع الرواية ٦٨٧، مع حفظ الفرق بين الواقعتين. في هامش السلطانية ١/١٣٩ عند «فارفعوا» زيادة التسميع والتحميد. وردت الزيادة في ترجمة Sunnah.com، وتتبّع ترجمة المشروع أصل السطر.",
+    "fawaid": [
+      "بيّن النبي ﷺ متابعة المأموم لإمامه عند الركوع والرفع.",
+      "أشار النبي ﷺ إلى المصلين في الصلاة أن يجلسوا، واستشهد ابن حجر بهذه الإشارة عند شرح طريق الحديث في أبواب السهو."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 688, Sultanate edition 1/139.",
+      "text": "The Messenger of Allah ﷺ prayed in his house while he was ill. He prayed sitting, and people prayed behind him standing. He motioned to them to sit. When he finished, he said, “The imam has been appointed to be followed. When he bows, bow. When he rises, rise. When he prays sitting, pray sitting.”"
+    }
   }
 }
