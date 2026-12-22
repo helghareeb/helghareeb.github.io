@@ -7649,5 +7649,18 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 702, Sultanate edition 1/142.",
       "text": "Abū Masʿūd reported that a man said, “By Allah, Messenger of Allah, I delay coming to the dawn prayer because so-and-so makes it too long for us.” Abū Masʿūd said he had never seen the Messenger of Allah ﷺ angrier in an admonition than he was that day. He then said, “Some of you drive people away. Whoever leads people in prayer should make it brief, for among them are the weak, the elderly and those who have something they need to attend to.”"
     }
+  },
+  "703": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٣٣، https://hadith.dev/service-content/345993، وابن رجب، فتح الباري ٤/٢١٤، https://hadith.dev/service-content/391212",
+    "sharh": "فرّق الحديث بين صلاة الإمام بالناس وصلاة المنفرد. وبيّن ابن حجر أن الأمر بالتخفيف هنا في حق الإمام مراعاةً لأحوال من خلفه. وفسّر ابن رجب «لنفسه» بالمنفرد الذي لا يأتمّ به أحد. وفي «منهم» اختلاف رواية ذكره ابن حجر، وأُثبت لفظ الشاهد السلطاني.",
+    "fawaid": [
+      "فرّق الحديث بين أحوال الإمام والمنفرد. ابن رجب، فتح الباري ٤/٢١٤."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 703, Sultanate edition 1/142.",
+      "text": "Abū Hurayrah reported that the Messenger of Allah ﷺ said, “If one of you leads people in prayer, let him make it brief, for among them are the weak, the ill and the elderly. When one of you prays alone, let him pray as long as he wishes.”"
+    }
   }
 }

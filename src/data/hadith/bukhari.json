@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 702,
+      "last": 703,
       "hadith": [
         {
           "n": 603,
@@ -30081,6 +30081,51 @@
           "en": {
             "narrator": "Abu Mas`ud",
             "text": "A man came and said, \"O Allah's Messenger (ﷺ)! By Allah, I keep away from the morning prayer only because So and so prolongs the prayer when he leads us in it.\" The narrator said, \"I never saw Allah's Apostle more furious in giving advice than he was at that time. He then said, \"Some of you make people dislike good deeds (the prayer). So whoever among you leads the people in prayer should shorten it because among them are the weak, the old and the needy",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 703,
+          "bab": {
+            "ar": "باب إذا صلى لنفسه فليطول ما شاء",
+            "en": "When praying alone, one may pray at length"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يُوسُفَ قَالَ: أَخْبَرَنَا مَالِكٌ ، عَنْ أَبِي الزِّنَادِ ، عَنِ الْأَعْرَجِ ، عَنْ أَبِي هُرَيْرَةَ : أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "إِذَا صَلَّى أَحَدُكُمْ لِلنَّاسِ فَلْيُخَفِّفْ ، فَإِنَّ مِنْهُمُ الضَّعِيفَ وَالسَّقِيمَ وَالْكَبِيرَ ، وَإِذَا صَلَّى أَحَدُكُمْ لِنَفْسِهِ فَلْيُطَوِّلْ مَا شَاءَ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "السَّقِيمَ",
+              "meaning": "المريض.",
+              "source": "ابن حجر، فتح الباري ٢/٢٣٣، https://hadith.dev/service-content/345993"
+            },
+            {
+              "word": "لِنَفْسِهِ",
+              "meaning": "منفردًا، لا يأتمّ به أحد.",
+              "source": "ابن رجب، فتح الباري ٤/٢١٤، https://hadith.dev/service-content/391212"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٠٣، السلطانية ١/١٤٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 703, Sultanate edition 1/142"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "Allah's Messenger (ﷺ) said, \"If anyone of you leads the people in the prayer, he should shorten it for amongst them are the weak, the sick and the old; and if anyone among you prays alone then he may prolong (the prayer) as much as he wishes",
             "source": "Sunnah.com"
           },
           "audio": {
