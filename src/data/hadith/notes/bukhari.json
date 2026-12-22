@@ -7382,5 +7382,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 682, Sultanate edition 1/137.",
       "text": "When the Messenger of Allah ﷺ became gravely ill, he was asked about the prayer. He said, “Tell Abū Bakr to lead the people in prayer.” ʿĀʾishah said, “Abū Bakr is tenderhearted. When he recites, weeping overcomes him.” He said, “Tell him to lead the prayer.” She raised the matter with him again. He said, “Tell him to lead the prayer. You are like the women in Joseph’s story.” Al-Bukhari’s follow-ups. Al-Zubaydī, al-Zuhrī’s nephew and Isḥāq ibn Yaḥyā al-Kalbī also transmitted it from al-Zuhrī. ʿUqayl and Maʿmar transmitted it from al-Zuhrī, from Ḥamzah, from the Prophet ﷺ."
     }
+  },
+  "683": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري، ٢/١٩٥، https://hadith.dev/service-content/345958 | ابن رجب، فتح الباري، ٤/١٢٥، https://hadith.dev/service-content/391176 | العيني، عمدة القاري، ٥/٢٠٦، https://hadith.dev/service-content/392956",
+    "sharh": "روت أم المؤمنين عائشة أن النبي ﷺ أمر أبا بكر أن يصلي بالناس في مرضه. وصرّح البخاري باسم عروة عند ابتداء خبر خروج النبي ﷺ وجلوسه إلى جنب أبي بكر. فرّق ابن رجب بين الموضعين، وذكر ابن حجر طرقًا وردت فيها التتمة موصولةً بما قبلها.",
+    "fawaid": [
+      "تميّز روايةُ أم المؤمنين عائشة عن تتمة عروة بعبارة «قال عروة».",
+      "ذكر ابن رجب أن مناسبة الخبر للباب في صلاة أبي بكر إلى جنب النبي ﷺ حين صلّى النبي ﷺ جالسًا."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 683, Sultanate edition 1/137.",
+      "text": "ʿĀʾishah said: The Messenger of Allah ﷺ told Abū Bakr to lead the people in prayer during his illness, and Abū Bakr led them. ʿUrwah said: The Messenger of Allah ﷺ felt some relief and came out while Abū Bakr was leading the people. When Abū Bakr saw him, he began to step back, but the Prophet ﷺ gestured to him to stay where he was. The Messenger of Allah ﷺ sat beside Abū Bakr. Abū Bakr followed the Messenger of Allah ﷺ in prayer, and the people followed Abū Bakr."
+    }
   }
 }
