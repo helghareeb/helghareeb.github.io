@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 713,
+      "last": 714,
       "hadith": [
         {
           "n": 603,
@@ -30546,6 +30546,46 @@
           "en": {
             "narrator": "`Aisha",
             "text": "When Allah's Messenger (ﷺ) became seriously ill, Bilal came to him for the prayer. He said, \"Tell Abu Bakr to lead the people in the prayer.\" I said, \"O Allah's Messenger (ﷺ)! Abu Bakr is a softhearted man and if he stands in your place, he would not be able to make the people hear him. Will you order `Umar (to lead the prayer)?\" The Prophet (ﷺ) said, \"Tell Abu Bakr to lead the people in the prayer.\" Then I said to Hafsa, \"Tell him, Abu Bakr is a softhearted man and if he stands in his place, he would not be able to make the people hear him. Would you order `Umar to lead the prayer?' \" Hafsa did so. The Prophet (ﷺ) said, \"Verily you are the companions of Joseph. Tell Abu Bakr to lead the people in the prayer.\" So Abu Bakr stood for the prayer. In the meantime Allah's Messenger (ﷺ) felt better and came out with the help of two persons and both of his legs were dragging on the ground till he entered the mosque. When Abu Bakr heard him coming, he tried to retreat but Allah's Messenger (ﷺ) beckoned him to carry on. The Prophet (ﷺ) sat on his left side. Abu Bakr was praying while standing and Allah's Messenger (ﷺ) was leading the prayer while sitting. Abu Bakr was following the Prophet (ﷺ) and the people were following Abu Bakr (in the prayer)",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 714,
+          "bab": {
+            "ar": "باب هل يأخذ الإمام إذا شك بقول الناس",
+            "en": "May the imam rely on what the congregation says if he is unsure?"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ ، عَنْ مَالِكِ بْنِ أَنَسٍ ، عَنْ أَيُّوبَ بْنِ أَبِي تَمِيمَةَ السَّخْتِيَانِيِّ ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ ، عَنْ أَبِي هُرَيْرَةَ : أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+          "matn": "انْصَرَفَ مِنَ اثْنَتَيْنِ ، فَقَالَ لَهُ ذُو الْيَدَيْنِ : أَقَصُرَتِ الصَّلَاةُ ، أَمْ نَسِيتَ يَا رَسُولَ اللهِ؟ فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أَصَدَقَ ذُو الْيَدَيْنِ؟ . فَقَالَ النَّاسُ: نَعَمْ ، فَقَامَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ، فَصَلَّى اثْنَتَيْنِ أُخْرَيَيْنِ ، ثُمَّ سَلَّمَ ، ثُمَّ كَبَّرَ ، فَسَجَدَ مِثْلَ سُجُودِهِ أَوْ أَطْوَلَ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "انْصَرَفَ مِنَ اثْنَتَيْنِ",
+              "meaning": "سلّم من الصلاة بعد ركعتين، ثم أتمّ ما بقي بعد التذكير.",
+              "source": "سياق صحيح البخاري ٧١٤، السلطانية ١/١٤٤"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧١٤، السلطانية ١/١٤٤",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 714, Sultanate edition 1/144"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "Once Allah's Messenger (ﷺ) prayed two rak`at (instead of four) and finished his prayer. Dhul-Yadain asked him whether the prayer had been reduced or whether he had forgotten. Allah's Messenger (ﷺ) asked the people whether Dhul-Yadain was telling the truth. The people replied in the affirmative. Then Allah's Apostle stood up, offered the remaining two rak`at and then finished his prayer with Taslim and then said, \"Allahu Akbar.\" He followed it with two prostrations like ordinary prostrations or a bit longer",
             "source": "Sunnah.com"
           },
           "audio": {
