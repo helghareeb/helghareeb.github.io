@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 688,
+      "last": 689,
       "hadith": [
         {
           "n": 603,
@@ -29506,6 +29506,46 @@
           "en": {
             "narrator": "Aisha",
             "text": "the mother of the believers: Allah's Messenger (ﷺ) during his illness prayed at his house while sitting whereas some people prayed behind him standing. The Prophet (ﷺ) beckoned them to sit down. On completion of the prayer, he said, 'The Imam is to be followed: bow when he bows, raise up your heads (stand erect) when he raises his head and when he says, 'Sami`a l-lahu liman hamidah' (Allah heard those who sent praises to Him) say then 'Rabbana wa laka l-hamd' (O our Lord! All the praises are for You), and if he prays sitting then pray sitting",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 689,
+          "bab": {
+            "ar": "باب إنما جعل الإمام ليؤتم به",
+            "en": "The imam has been appointed to be followed"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يُوسُفَ قَالَ: أَخْبَرَنَا مَالِكٌ ، عَنِ ابْنِ شِهَابٍ ، عَنْ أَنَسِ بْنِ مَالِكٍ :",
+          "matn": "أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَكِبَ فَرَسًا فَصُرِعَ عَنْهُ ، فَجُحِشَ شِقُّهُ الْأَيْمَنُ ، فَصَلَّى صَلَاةً مِنَ الصَّلَوَاتِ وَهُوَ قَاعِدٌ ، فَصَلَّيْنَا وَرَاءَهُ قُعُودًا ، فَلَمَّا انْصَرَفَ قَالَ: إِنَّمَا جُعِلَ الْإِمَامُ لِيُؤْتَمَّ بِهِ؛ فَإِذَا صَلَّى قَائِمًا فَصَلُّوا قِيَامًا ، فَإِذَا رَكَعَ فَارْكَعُوا ، وَإِذَا رَفَعَ فَارْفَعُوا ، وَإِذَا قَالَ: سَمِعَ اللهُ لِمَنْ حَمِدَهُ ، فَقُولُوا: رَبَّنَا وَلَكَ الْحَمْدُ ، وَإِذَا صَلَّى قَائِمًا فَصَلُّوا قِيَامًا ، وَإِذَا صَلَّى جَالِسًا فَصَلُّوا جُلُوسًا أَجْمَعُونَ",
+          "grade": {
+            "ar": "صحيح",
+            "en": "Sahih"
+          },
+          "gharib": [
+            {
+              "word": "فَجُحِشَ",
+              "meaning": "فخُدِش جلده.",
+              "source": "ابن حجر، فتح الباري ٢/٢٠٨، https://hadith.dev/service-content/345967"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٦٨٩، السلطانية ١/١٣٩–١٤٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 689, Sultanate edition 1/139–140"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "Once Allah's Messenger (ﷺ) rode a horse and fell down and the right side (of his body) was injured. He offered one of the prayers while sitting and we also prayed behind him sitting. When he completed the prayer, he said, \"The Imam is to be followed. Pray standing if he prays standing and bow when he bows; rise when he rises; and if he says, 'Sami`a l-lahu-liman hamidah, say then, 'Rabbana wa laka lhamd' and pray standing if he prays standing and pray sitting (all of you) if he prays sitting.\" Humaid said: The saying of the Prophet (ﷺ) \"Pray sitting, if he (Imam) prays sitting\" was said in his former illness (during his early life) but the Prophet (ﷺ) prayed sitting afterwards (in the last illness) and the people were praying standing behind him and the Prophet (ﷺ) did not order them to sit. We should follow the latest actions of the Prophet",
             "source": "Sunnah.com"
           },
           "audio": {

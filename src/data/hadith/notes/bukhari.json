@@ -7466,5 +7466,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 688, Sultanate edition 1/139.",
       "text": "The Messenger of Allah ﷺ prayed in his house while he was ill. He prayed sitting, and people prayed behind him standing. He motioned to them to sit. When he finished, he said, “The imam has been appointed to be followed. When he bows, bow. When he rises, rise. When he prays sitting, pray sitting.”"
     }
+  },
+  "689": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢١٠، https://hadith.dev/service-content/345968 | العيني، عمدة القاري ٥/٢١٨، https://hadith.dev/service-content/392966",
+    "sharh": "تعقيب البخاري بعد تمام المتن في السلطانية ١/١٤٠: «قَالَ أَبُو عَبْدِ اللهِ : قَالَ الْحُمَيْدِيُّ : قَوْلُهُ: إِذَا صَلَّى جَالِسًا فَصَلُّوا جُلُوسًا . هُوَ فِي مَرَضِهِ الْقَدِيمِ ، ثُمَّ صَلَّى بَعْدَ ذَلِكَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ جَالِسًا ، وَالنَّاسُ خَلْفَهُ قِيَامًا ، لَمْ يَأْمُرْهُمْ بِالْقُعُودِ ، وَإِنَّمَا يُؤْخَذُ بِالْآخِرِ فَالْآخِرِ ، مِنْ فِعْلِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ .» روى أنس سقوط النبي ﷺ عن الفرس والصلاة جالسًا، وذكر التسميع والتحميد وتكرار الأمر بالقيام في متن طريق الزهري. وشرح ابن حجر اختلاف الرواية في واو «ولك الحمد». ونقل البخاري بعد تمام الخبر كلام الحميدي في المرض القديم والعمل بالآخر. ونسبت ترجمة Sunnah.com هذا التعليق إلى Humaid، والمثبت في السلطانية الحميدي.",
+    "fawaid": [
+      "بيّن الحديث الاقتداء بالإمام في القيام والركوع والرفع.",
+      "ذكر أنس التسميع والتحميد في روايته، وذكر ابن حجر اختلاف النقل في إثبات الواو وحذفها."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 689, Sultanate edition 1/139–140.",
+      "text": "The Messenger of Allah ﷺ rode a horse and was thrown from it, scraping his right side. He offered one of the prayers seated, and we prayed behind him seated. When he finished, he said, “The imam has been appointed to be followed. When he prays standing, pray standing. When he bows, bow. When he rises, rise. When he says, ‘Allah hears whoever praises Him,’ say, ‘Our Lord, to You belongs praise.’ When he prays standing, pray standing. When he prays sitting, all of you pray sitting.” Abū ʿAbd Allāh al-Bukhārī said: Al-Ḥumaydī said, “His instruction that they pray sitting if he prays sitting concerns his earlier illness. Later, the Prophet ﷺ prayed sitting while the people behind him stood, and he did not tell them to sit. The later practice of the Prophet ﷺ is the one to follow.”"
+    }
   }
 }
