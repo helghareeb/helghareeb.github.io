@@ -8202,5 +8202,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 740, Sultanate edition 1/148–149.",
       "text": "Sahl ibn Sad said that people were instructed to place their right hand on their left forearm during prayer."
     }
+  },
+  "741": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٦٣، https://hadith.dev/service-content/346054، وابن رجب، فتح الباري ٤/٣٣٦، https://hadith.dev/service-content/391267",
+    "sharh": "سأل النبي ﷺ أصحابه عن موضع قبلته، وأخبرهم أنه يرى ركوعهم وخشوعهم من وراء ظهره. وأورد البخاري الخبر في باب الخشوع في الصلاة.",
+    "fawaid": [
+      "ذكر ابن حجر أن الحديث سبق في باب عظة الإمام الناس في إتمام الصلاة وذكر القبلة من طريق أخرى عن مالك. فتح الباري ٢/٢٦٣.",
+      "ذكر ابن رجب أن البخاري أورد خبري أبي هريرة وأنس هنا لدلالتهما على الخشوع في الصلاة. فتح الباري ٤/٣٣٦."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 741, Sultanate edition 1/149.",
+      "text": "Abu Hurayra reported that the Messenger of Allah ﷺ said, “Do you see my qibla here? By Allah, neither your bowing nor your humility in prayer is hidden from me. I see you behind my back.”"
+    }
   }
 }

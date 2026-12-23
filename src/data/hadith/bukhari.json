@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 740,
+      "last": 741,
       "hadith": [
         {
           "n": 603,
@@ -31681,6 +31681,46 @@
           "en": {
             "narrator": "Sahl bin Sa`d",
             "text": "The people were ordered to place the right hand on the left forearm in the prayer. Abu Hazim said, \"I knew that the order was from the Prophet (ﷺ)",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 741,
+          "bab": {
+            "ar": "باب الخشوع في الصلاة",
+            "en": "Humility in prayer"
+          },
+          "isnad": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ: حَدَّثَنِي مَالِكٌ ، عَنْ أَبِي الزِّنَادِ ، عَنِ الْأَعْرَجِ ، عَنْ أَبِي هُرَيْرَةَ : أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "هَلْ تَرَوْنَ قِبْلَتِي هَا هُنَا ، وَاللهِ مَا يَخْفَى عَلَيَّ رُكُوعُكُمْ وَلَا خُشُوعُكُمْ ، وَإِنِّي لَأَرَاكُمْ وَرَاءَ ظَهْرِي.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "خُشُوعُكُمْ",
+              "meaning": "خشوع القلب وما يظهر من أثره في سكون الجوارح في الصلاة.",
+              "source": "ابن حجر، فتح الباري ٢/٢٦٣، https://hadith.dev/service-content/346054"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٤١، السلطانية ١/١٤٩",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 741, Sultanate edition 1/149"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "Allah's Messenger (ﷺ) said, \"You see me facing the Qibla; but, by Allah, nothing is hidden from me regarding your bowing and submissiveness and I see you from behind my back",
             "source": "Sunnah.com"
           },
           "audio": {
