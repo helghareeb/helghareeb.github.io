@@ -8127,5 +8127,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 735, Sultanate edition 1/148.",
       "text": "Ibn Umar reported that the Messenger of Allah ﷺ would raise his hands to the level of his shoulders when he began the prayer, when he said the takbir for bowing, and again when he raised his head from bowing. He would say, ‘Allah hears whoever praises Him. Our Lord, to You belongs all praise.’ He did not do this during prostration."
     }
+  },
+  "736": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٦، https://hadith.dev/service-content/346045، وابن رجب، فتح الباري ٤/٣٠٣، https://hadith.dev/service-content/391259",
+    "sharh": "وصف ابن عمر في طريق يونس رفع النبي ﷺ يديه إلى محاذاة منكبيه عند قيامه للصلاة، وعند التكبير للركوع، وعند الرفع منه. وذكر التسميع، وختم بنفي رفع اليدين على هذه الصفة في السجود.",
+    "fawaid": [
+      "ذكر ابن حجر أن البخاري أفرد لمسألة رفع اليدين جزءًا. فتح الباري ٢/٢٥٦.",
+      "أورد ابن رجب حديث ابن عمر وحديث مالك بن الحويرث في شرح هذه الترجمة، وميّز إسناد كلٍّ منهما. فتح الباري ٤/٣٠٣."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 736, Sultanate edition 1/148.",
+      "text": "Ibn Umar said, ‘I saw the Messenger of Allah ﷺ raise his hands to the level of his shoulders when he stood to pray. He did so when he said the takbir for bowing and when he raised his head from bowing. He would say, “Allah hears whoever praises Him.” He did not raise his hands like that during prostration.’"
+    }
   }
 }

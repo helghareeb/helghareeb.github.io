@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 735,
+      "last": 736,
       "hadith": [
         {
           "n": 603,
@@ -31476,6 +31476,51 @@
           "en": {
             "narrator": "Salim bin `Abdullah",
             "text": "My father said, \"Allah's Messenger (ﷺ) used to raise both his hands up to the level of his shoulders when opening the prayer; and on saying the Takbir for bowing. And on raising his head from bowing he used to do the same and then say \"Sami`a l-lahu liman hamidah, Rabbana wa laka l-hamd.\" And he did not do that (i.e. raising his hands) in prostrations",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 736,
+          "bab": {
+            "ar": "باب رفع اليدين إذا كبر وإذا ركع وإذا رفع",
+            "en": "Raising the hands when saying the takbir, bowing and rising"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ قَالَ: أَخْبَرَنَا عَبْدُ اللهِ قَالَ: أَخْبَرَنَا يُونُسُ ، عَنِ الزُّهْرِيِّ: أَخْبَرَنِي سَالِمُ بْنُ عَبْدِ اللهِ ، عَنْ عَبْدِ اللهِ بْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا قَالَ:",
+          "matn": "رَأَيْتُ رَسُولَ اللهِ ﷺ إِذَا قَامَ فِي الصَّلَاةِ رَفَعَ يَدَيْهِ ، حَتَّى يَكُونَا حَذْوَ مَنْكِبَيْهِ ، وَكَانَ يَفْعَلُ ذَلِكَ حِينَ يُكَبِّرُ لِلرُّكُوعِ ، وَيَفْعَلُ ذَلِكَ إِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ ، وَيَقُولُ: سَمِعَ اللهُ لِمَنْ حَمِدَهُ. وَلَا يَفْعَلُ ذَلِكَ فِي السُّجُودِ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "حَذْوَ مَنْكِبَيْهِ",
+              "meaning": "بمحاذاة كتفيه.",
+              "source": "ابن الأثير، النهاية ١/٣٥٧، مادة حذا، https://hadith.dev/service-content/760545"
+            },
+            {
+              "word": "سَمِعَ اللهُ لِمَنْ حَمِدَهُ",
+              "meaning": "أجاب الله من حمده وتقبّل منه.",
+              "source": "ابن الأثير، النهاية ٢/٤٠١، https://hadith.dev/service-content/762780"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٣٦، السلطانية ١/١٤٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 736, Sultanate edition 1/148"
+          },
+          "en": {
+            "narrator": "`Abdullah bin `Umar",
+            "text": "I saw that whenever Allah's Messenger (ﷺ) stood for the prayer, he used to raise both his hands up to the shoulders, and used to do the same on saying the Takbir for bowing and on raising his head from it and used to say, \"Sami`a l-lahu liman hamidah\". But he did not do that (i.e. raising his hands) in prostrations",
             "source": "Sunnah.com"
           },
           "audio": {
