@@ -8025,5 +8025,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 728, Sultanate edition 1/146.",
       "text": "Ibn ‘Abbas said, “One night I stood praying to the left of the Prophet ﷺ. He took me by the hand or by the upper arm and made me stand on his right, gesturing with his hand for me to pass behind him.”"
     }
+  },
+  "729": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٠، https://hadith.dev/service-content/346035، وابن رجب، فتح الباري ٤/٢٧٥ و٢٧٩، https://hadith.dev/service-content/391250، https://hadith.dev/service-content/391251",
+    "sharh": "صلّى النبي ﷺ ليلًا في حجرته، واقتدى به بعض الناس حين رأوه من وراء جدار قصير. ثم ترك الخروج خشية أن تُفرض عليهم صلاة الليل. وأورد البخاري قبل إسناد الحديث قول الحسن: «لا بأس أن تصلي وبينك وبينه نهر»، وقول أبي مجلز: «يأتم بالإمام وإن كان بينهما طريق أو جدار إذا سمع تكبير الإمام».",
+    "fawaid": [
+      "قيّد ابن رجب دلالة هذا الخبر بقِصَر الجدار ورؤية المأمومين النبي ﷺ، وفرّق بين هذه الصورة والحائل المانع من الرؤية. فتح الباري ٤/٢٧٩.",
+      "ذكر ابن حجر الخلاف في الاقتداء مع الحائل، ومنه التفريق بين المسجد وغيره. فتح الباري ٢/٢٥٠.",
+      "في شاهد السلطانية «أو ثلاثًا»، ووقع في النص الرقمي المحلي «أو ثلاثة»."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 729, Sultanate edition 1/146–147.",
+      "text": "Aisha said, “The Messenger of Allah ﷺ used to pray at night in his chamber. Its wall was low, and the people saw him, so some stood behind him in prayer. In the morning they spoke about it. He stood to pray on the second night, and some people followed him again. They did so for two or three nights. After that, the Messenger of Allah ﷺ stayed inside and did not come out. In the morning the people mentioned it, and he said, ‘I feared that the night prayer might be made obligatory for you.’”"
+    }
   }
 }
