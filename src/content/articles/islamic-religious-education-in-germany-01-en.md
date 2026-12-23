@@ -7,6 +7,7 @@ category: "Education"
 translationKey: "islamic-religious-education-in-germany-01"
 series: "Islamic Religious Education in Germany"
 seriesSlug: "islamic-religious-education-in-germany"
+externalUrl: "https://www.alukah.net/world_muslims/0/186709/"
 seriesOrder: 1
 articleType: "Translation"
 readingTime: "9 minutes"
