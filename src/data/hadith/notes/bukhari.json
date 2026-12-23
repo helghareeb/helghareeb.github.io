@@ -8141,5 +8141,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 736, Sultanate edition 1/148.",
       "text": "Ibn Umar said, ‘I saw the Messenger of Allah ﷺ raise his hands to the level of his shoulders when he stood to pray. He did so when he said the takbir for bowing and when he raised his head from bowing. He would say, “Allah hears whoever praises Him.” He did not raise his hands like that during prostration.’"
     }
+  },
+  "737": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٨، https://hadith.dev/service-content/346046، والعيني، عمدة القاري ٥/٢٧٥، https://hadith.dev/service-content/393051",
+    "sharh": "رأى أبو قلابة مالك بن الحويرث يرفع يديه عند التكبير للصلاة، وعند إرادة الركوع، وعند رفع رأسه من الركوع. وذكر مالك أن النبي ﷺ فعل ذلك.",
+    "fawaid": [
+      "بيّن ابن حجر أن خالدًا الثاني في هذا الإسناد هو خالد الحذّاء. فتح الباري ٢/٢٥٨.",
+      "نَبَّه العيني إلى أن أبا قلابة هو الذي رأى الفعل، وأن مالك بن الحويرث هو الذي حدّث عن فعل النبي ﷺ. عمدة القاري ٥/٢٧٥."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 737, Sultanate edition 1/148.",
+      "text": "Abu Qilaba saw Malik ibn al-Huwayrith say the takbir and raise his hands when he began his prayer. Malik raised his hands when he was about to bow and again when he raised his head from bowing. Malik related that the Messenger of Allah ﷺ had done the same."
+    }
   }
 }
