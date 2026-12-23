@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 730,
+      "last": 731,
       "hadith": [
         {
           "n": 603,
@@ -31246,6 +31246,56 @@
           "en": {
             "narrator": "`Aisha",
             "text": "The Prophet (ﷺ) had a mat which he used to spread during the day and use as a curtain at night. So a number of people gathered at night facing it and prayed behind him",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 731,
+          "bab": {
+            "ar": "باب صلاة الليل",
+            "en": "Night prayer"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ الْأَعْلَى بْنُ حَمَّادٍ قَالَ: حَدَّثَنَا وُهَيْبٌ قَالَ: حَدَّثَنَا مُوسَى بْنُ عُقْبَةَ ، عَنْ سَالِمٍ أَبِي النَّضْرِ ، عَنْ بُسْرِ بْنِ سَعِيدٍ ، عَنْ زَيْدِ بْنِ ثَابِتٍ :",
+          "matn": "أَنَّ رَسُولَ اللهِ ﷺ اتَّخَذَ حُجْرَةً قَالَ: حَسِبْتُ أَنَّهُ قَالَ مِنْ حَصِيرٍ ، فِي رَمَضَانَ ، فَصَلَّى فِيهَا لَيَالِيَ ، فَصَلَّى بِصَلَاتِهِ نَاسٌ مِنْ أَصْحَابِهِ ، فَلَمَّا عَلِمَ بِهِمْ جَعَلَ يَقْعُدُ ، فَخَرَجَ إِلَيْهِمْ فَقَالَ: قَدْ عَرَفْتُ الَّذِي رَأَيْتُ مِنْ صَنِيعِكُمْ ، فَصَلُّوا أَيُّهَا النَّاسُ فِي بُيُوتِكُمْ ، فَإِنَّ أَفْضَلَ الصَّلَاةِ صَلَاةُ الْمَرْءِ فِي بَيْتِهِ إِلَّا الْمَكْتُوبَةَ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "حُجْرَةً",
+              "meaning": "موضعًا محاطًا بحاجز اتخذه للصلاة.",
+              "source": "ابن رجب، فتح الباري ٤/٢٨١، https://hadith.dev/service-content/391253"
+            },
+            {
+              "word": "مِنْ صَنِيعِكُمْ",
+              "meaning": "من فعلكم. وبيّن ابن حجر أن المراد يشمل ما فعلوه ليخرج إليهم.",
+              "source": "ابن حجر، فتح الباري ٢/٢٥٢، https://hadith.dev/service-content/346038"
+            },
+            {
+              "word": "الْمَكْتُوبَةَ",
+              "meaning": "الصلاة المفروضة.",
+              "source": "ابن حجر، فتح الباري ٢/٢٥٢، https://hadith.dev/service-content/346038"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٣١، السلطانية ١/١٤٧",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 731, Sultanate edition 1/147"
+          },
+          "en": {
+            "narrator": "Zaid bin Thabit",
+            "text": "Allah's Messenger (ﷺ) made a small room in the month of Ramadan (Sa`id said, \"I think that Zaid bin Thabit said that it was made of a mat\") and he prayed there for a few nights, and so some of his companions prayed behind him. When he came to know about it, he kept on sitting. In the morning, he went out to them and said, \"I have seen and understood what you did. You should pray in your houses, for the best prayer of a person is that which he prays in his house except the compulsory prayers",
             "source": "Sunnah.com"
           },
           "audio": {

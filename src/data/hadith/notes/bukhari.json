@@ -8055,5 +8055,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 730, Sultanate edition 1/147.",
       "text": "Aisha reported that the Prophet ﷺ had a mat that he spread out during the day and used as a screen at night. Some people came and prayed behind him."
     }
+  },
+  "731": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٢، https://hadith.dev/service-content/346038، وابن رجب، فتح الباري ٤/٢٨١، https://hadith.dev/service-content/391253",
+    "sharh": "اتخذ النبي ﷺ موضعًا يصلّي فيه في رمضان، فصلّى خلفه بعض أصحابه. فلما علم بهم أرشدهم إلى الصلاة في بيوتهم، وذكر فضلها فيما سوى الصلاة المكتوبة. وفي هذا الإسناد بقي تعيين الحصير على صيغة التردّد. وذكر ابن رجب أن رواية البخاري في الاعتصام من طريق عفّان تُصرّح بالحصير.",
+    "fawaid": [
+      "بعد تمام المتن أورد البخاري متابعة عفّان وفيها تصريح موسى بن عقبة بالسماع من أبي النضر. «قَالَ عَفَّانُ : حَدَّثَنَا وُهَيْبٌ : حَدَّثَنَا مُوسَى : سَمِعْتُ أَبَا النَّضْرِ عَنْ بُسْرٍ ، عَنْ زَيْدٍ ، عَنِ النَّبِيِّ ﷺ». السلطانية ١/١٤٧.",
+      "أبقى شاهد السلطانية التردّد في تعيين الحصير بلفظ «حسبت أنه قال». وذكر ابن رجب أن طريق عفّان في الاعتصام صرّح بالحصير من غير شكّ. فتح الباري ٤/٢٨١.",
+      "فسّر ابن حجر «من صنيعكم» بما فعلوه ليخرج إليهم النبي ﷺ، ومن ذلك رفع الصوت في طرق أخرى. فتح الباري ٢/٢٥٢."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 731, Sultanate edition 1/147.",
+      "text": "Zayd ibn Thabit reported that the Messenger of Allah ﷺ set up an enclosure in Ramadan. The narrator added, ‘I think he said it was made of a mat.’ He prayed there for several nights, and some of his companions followed him in prayer. When he became aware of them, he began to remain seated. Then he came out to them and said, ‘I know what I saw you doing. People, pray in your homes, for a person’s best prayer is at home, except for the obligatory prayer.’"
+    }
   }
 }
