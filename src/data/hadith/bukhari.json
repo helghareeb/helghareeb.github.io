@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 739,
+      "last": 740,
       "hadith": [
         {
           "n": 603,
@@ -31641,6 +31641,46 @@
           "en": {
             "narrator": "Nafi`",
             "text": "Whenever Ibn `Umar started the prayer with Takbir, he used to raise his hands: whenever he bowed, he used to raise his hands (before bowing) and also used to raise his hands on saying, \"Sami`a l-lahu liman hamidah\", and he used to do the same on rising from the second rak`a (for the 3rd rak`a). Ibn `Umar said: \"The Prophet (ﷺ) used to do the same",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 740,
+          "bab": {
+            "ar": "باب وضع اليمنى على اليسرى في الصلاة",
+            "en": "Placing the right hand over the left in prayer"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ ، عَنْ مَالِكٍ ، عَنْ أَبِي حَازِمٍ ، عَنْ سَهْلِ بْنِ سَعْدٍ قَالَ:",
+          "matn": "كَانَ النَّاسُ يُؤْمَرُونَ أَنْ يَضَعَ الرَّجُلُ الْيَدَ الْيُمْنَى عَلَى ذِرَاعِهِ الْيُسْرَى فِي الصَّلَاةِ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "يُؤْمَرُونَ",
+              "meaning": "أُطلق الأمر في اللفظ، وحمله ابن حجر على أمر النبي ﷺ.",
+              "source": "ابن حجر، فتح الباري ٢/٢٦٢، https://hadith.dev/service-content/346052"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٤٠، السلطانية ١/١٤٨–١٤٩",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 740, Sultanate edition 1/148–149"
+          },
+          "en": {
+            "narrator": "Sahl bin Sa`d",
+            "text": "The people were ordered to place the right hand on the left forearm in the prayer. Abu Hazim said, \"I knew that the order was from the Prophet (ﷺ)",
             "source": "Sunnah.com"
           },
           "audio": {

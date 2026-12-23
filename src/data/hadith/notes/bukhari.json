@@ -8186,5 +8186,21 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 739, Sultanate edition 1/148.",
       "text": "Nafi reported that Ibn Umar raised his hands when he began the prayer with the takbir, when he bowed, when he said “Allah hears whoever praises Him,” and when he rose after two rakahs. Ibn Umar attributed this practice to the Prophet ﷺ."
     }
+  },
+  "740": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٦٢، https://hadith.dev/service-content/346052، وابن رجب، فتح الباري ٤/٣٣١، https://hadith.dev/service-content/391265",
+    "sharh": "ذكر سهل بن سعد أن الناس كانوا يؤمرون بوضع اليد اليمنى على الذراع اليسرى في الصلاة. وبيّن أبو حازم وجه نسبته إلى النبي ﷺ، وحُفظ اختلاف الصيغة في رواية إسماعيل.",
+    "fawaid": [
+      "قول أبي حازم بعد حديث سهل: «قال أبو حازم لا أعلمه إلا ينمي ذلك إلى النبي ﷺ». السلطانية ١/١٤٩.",
+      "لفظ إسماعيل عند البخاري: «قال إسماعيل ينمى ذلك ولم يقل ينمي». السلطانية ١/١٤٩.",
+      "فسّر ابن حجر الترجمة بوضع اليدين حال القيام. فتح الباري ٢/٢٦٢.",
+      "بيّن ابن رجب أن إسماعيل هو ابن أبي أويس، وأن «يُنمى» مبني للمفعول ومعناه يُرفع ويُسند. فتح الباري ٤/٣٣١."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 740, Sultanate edition 1/148–149.",
+      "text": "Sahl ibn Sad said that people were instructed to place their right hand on their left forearm during prayer."
+    }
   }
 }
