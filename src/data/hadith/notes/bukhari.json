@@ -7983,5 +7983,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 725, Sultanate edition 1/146.",
       "text": "Anas ibn Malik reported that the Prophet ﷺ said, “Straighten your rows, for I can see you from behind my back.” Anas added, “One of us would place his shoulder against his companion’s shoulder and his foot against his companion’s foot.”"
     }
+  },
+  "726": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٧، https://hadith.dev/service-content/346029، وابن رجب، فتح الباري ٤/٢٦٥، https://hadith.dev/service-content/391244، والعيني، عمدة القاري ٥/٢٦٠، https://hadith.dev/service-content/393032",
+    "sharh": "قام ابن عباس عن يسار النبي ﷺ في صلاة الليل، فأخذ برأسه من وراء ظهره وحوّله إلى يمينه. حمل ابن حجر تمام الصلاة في ترجمة الباب على المأموم الذي صُحِّح موقفه، وذكر العيني احتمال عود الضمير إلى الإمام أيضًا.",
+    "fawaid": [
+      "استدل ابن رجب على جواز تحويل المأموم في الصلاة لمصلحة، ولو فارق الصف زمنًا يسيرًا حتى يستقر في موقفه. فتح الباري ٤/٢٦٥.",
+      "فرّق ابن حجر بين هذه الترجمة وترجمة سابقة ذكرت عدم فساد صلاتَي الإمام والمأموم بالحركة اليسيرة. فتح الباري ٢/٢٤٧."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 726, Sultanate edition 1/146.",
+      "text": "Ibn ‘Abbas said, “One night I prayed with the Prophet ﷺ and stood to his left. The Messenger of Allah ﷺ took hold of my head from behind and moved me to his right. He prayed and slept. Then the caller to prayer came to him, and he rose and prayed without performing ablution.”"
+    }
   }
 }

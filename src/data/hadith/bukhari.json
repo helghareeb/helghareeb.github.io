@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 725,
+      "last": 726,
       "hadith": [
         {
           "n": 603,
@@ -31037,6 +31037,51 @@
             "narrator": "Anas bin Malik",
             "text": "The Prophet (ﷺ) said, \"Straighten your rows for I see you from behind my back.\" Anas added, \"Everyone of us used to put his shoulder with the shoulder of his companion and his foot with the foot of his companion.\"",
             "source": "Sunnah.com, https://sunnah.com/bukhari:725"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 726,
+          "bab": {
+            "ar": "باب إذا قام الرجل عن يسار الإمام وحوله الإمام خلفه إلى يمينه تمت صلاته",
+            "en": "Moving a lone follower from the imam’s left to his right"
+          },
+          "isnad": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ قَالَ: حَدَّثَنَا دَاوُدُ ، عَنْ عَمْرِو بْنِ دِينَارٍ ، عَنْ كُرَيْبٍ ، مَوْلَى ابْنِ عَبَّاسٍ ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا قَالَ:",
+          "matn": "صَلَّيْتُ مَعَ النَّبِيِّ ﷺ ذَاتَ لَيْلَةٍ ، فَقُمْتُ عَنْ يَسَارِهِ ، فَأَخَذَ رَسُولُ اللهِ ﷺ بِرَأْسِي مِنْ وَرَائِي ، فَجَعَلَنِي عَنْ يَمِينِهِ ، فَصَلَّى وَرَقَدَ ، فَجَاءَهُ الْمُؤَذِّنُ ، فَقَامَ وَصَلَّى وَلَمْ يَتَوَضَّأْ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "مِنْ وَرَائِي",
+              "meaning": "من خلفي. وأدار النبي ﷺ ابن عباس من ورائه إلى يمينه.",
+              "source": "ابن رجب، فتح الباري ٤/٢٦٥، https://hadith.dev/service-content/391244"
+            },
+            {
+              "word": "رَقَدَ",
+              "meaning": "نام.",
+              "source": "ابن منظور، لسان العرب، مادة رقد"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٢٦، السلطانية ١/١٤٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 726, Sultanate edition 1/146"
+          },
+          "en": {
+            "narrator": "Ibn `Abbas",
+            "text": "I prayed with the Prophet (ﷺ) one night and stood on his left side. Allah's Messenger (ﷺ) caught hold of my head from behind and drew me to his right and then offered the prayer and slept. Later the Mu'adh-dhin came and the Prophet (ﷺ) stood up for prayer without performing ablution",
+            "source": "Sunnah.com"
           },
           "audio": {
             "reader": {
