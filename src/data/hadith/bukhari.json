@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 733,
+      "last": 734,
       "hadith": [
         {
           "n": 603,
@@ -31386,6 +31386,51 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "Allah's Messenger (ﷺ) fell from a horse and got injured so he led the prayer sitting and we also prayed sitting. When he completed the prayer he said, \"The Imam is to be followed; if he says Takbir then say Takbir, bow if he bows; raise your heads when he raises his head, when he says, 'Sami`a l-lahu liman hamidah say, 'Rabbana laka l-hamd', and prostrate when he prostrates",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 734,
+          "bab": {
+            "ar": "باب إيجاب التكبير وافتتاح الصلاة",
+            "en": "The obligation to say the takbir when opening the prayer"
+          },
+          "isnad": "حَدَّثَنَا أَبُو الْيَمَانِ قَالَ: أَخْبَرَنَا شُعَيْبٌ قَالَ: حَدَّثَنِي أَبُو الزِّنَادِ ، عَنِ الْأَعْرَجِ ، عَنْ أَبِي هُرَيْرَةَ قَالَ: قَالَ النَّبِيُّ ﷺ:",
+          "matn": "إِنَّمَا جُعِلَ الْإِمَامُ لِيُؤْتَمَّ بِهِ ، فَإِذَا كَبَّرَ فَكَبِّرُوا ، وَإِذَا رَكَعَ فَارْكَعُوا ، وَإِذَا قَالَ: سَمِعَ اللهُ لِمَنْ حَمِدَهُ ، فَقُولُوا: رَبَّنَا وَلَكَ الْحَمْدُ ، وَإِذَا سَجَدَ فَاسْجُدُوا ، وَإِذَا صَلَّى جَالِسًا ، فَصَلُّوا جُلُوسًا أَجْمَعُونَ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "لِيُؤْتَمَّ بِهِ",
+              "meaning": "ليقتدي المأموم به ويتابعه في أقوال الصلاة وأفعالها.",
+              "source": "ابن رجب، فتح الباري ٤/٢٨٣، https://hadith.dev/service-content/391255"
+            },
+            {
+              "word": "سَمِعَ اللهُ لِمَنْ حَمِدَهُ",
+              "meaning": "أجاب الله من حمده وتقبّل منه.",
+              "source": "ابن الأثير، النهاية ٢/٤٠١، https://hadith.dev/service-content/762780"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٣٤، السلطانية ١/١٤٧–١٤٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 734, Sultanate edition 1/147–148"
+          },
+          "en": {
+            "narrator": "Abu Huraira",
+            "text": "The Prophet (ﷺ) said, \"The Imam is to be followed. Say the Takbir when he says it; bow if he bows; if he says 'Sami`a l-lahu liman hamidah', say, ' Rabbana wa laka l-hamd', prostrate if he prostrates and pray sitting altogether if he prays sitting",
             "source": "Sunnah.com"
           },
           "audio": {

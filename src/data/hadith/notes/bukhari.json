@@ -8099,5 +8099,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 733, Sultanate edition 1/147.",
       "text": "Anas ibn Malik reported that the Messenger of Allah ﷺ fell from a horse and was scraped. He led us in prayer while seated, and we prayed with him seated. Then he turned away and said, ‘The imam is to be followed,’ or, ‘The imam is appointed to be followed. When he says the takbir, say it. When he bows, bow. When he rises, rise. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.” When he prostrates, prostrate.’"
     }
+  },
+  "734": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٣، https://hadith.dev/service-content/346041، وابن رجب، فتح الباري ٤/٢٨٣، https://hadith.dev/service-content/391255",
+    "sharh": "بيّن النبي ﷺ في حديث أبي هريرة معنى الاقتداء بالإمام، فذكر متابعة تكبيره وركوعه وسجوده، وجواب المأموم عند تسميعه. وختم هذا الطريق ببيان صلاة المأمومين جلوسًا إذا صلى إمامهم جالسًا.",
+    "fawaid": [
+      "أورد البخاري هذا الطريق عن أبي هريرة عقب طريقي أنس في باب إيجاب التكبير وافتتاح الصلاة. السلطانية ١/١٤٧–١٤٨.",
+      "ذكر ابن رجب أن الأمر بالتكبير عقب تكبير الإمام وجه استدلال البخاري بهذه الروايات في الباب. فتح الباري ٤/٢٨٣."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 734, Sultanate edition 1/147–148.",
+      "text": "Abu Hurayra reported that the Prophet ﷺ said, ‘The imam is appointed to be followed. When he says the takbir, say it. When he bows, bow. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.” When he prostrates, prostrate. When he prays seated, all of you should pray seated.’"
+    }
   }
 }
