@@ -8113,5 +8113,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 734, Sultanate edition 1/147–148.",
       "text": "Abu Hurayra reported that the Prophet ﷺ said, ‘The imam is appointed to be followed. When he says the takbir, say it. When he bows, bow. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.” When he prostrates, prostrate. When he prays seated, all of you should pray seated.’"
     }
+  },
+  "735": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٥، https://hadith.dev/service-content/346043، وابن رجب، فتح الباري ٤/٢٩٦، https://hadith.dev/service-content/391257",
+    "sharh": "وصف ابن عمر رفع النبي ﷺ يديه إلى مستوى منكبيه عند افتتاح الصلاة، وعند التكبير للركوع، وعند الرفع منه. وذكر التسميع والتحميد بعد الركوع، وختم روايته بأنه لم يكن يرفع يديه كذلك في السجود.",
+    "fawaid": [
+      "ربط ابن حجر بين لفظ «إذا افتتح الصلاة» وترجمة البخاري في مقارنة الرفع للافتتاح، وذكر اختلاف ألفاظ الطرق في الترتيب بين الرفع والتكبير. فتح الباري ٢/٢٥٥.",
+      "أورد ابن رجب رفع اليدين عند افتتاح الصلاة ضمن مسائل الباب. فتح الباري ٤/٢٩٦."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 735, Sultanate edition 1/148.",
+      "text": "Ibn Umar reported that the Messenger of Allah ﷺ would raise his hands to the level of his shoulders when he began the prayer, when he said the takbir for bowing, and again when he raised his head from bowing. He would say, ‘Allah hears whoever praises Him. Our Lord, to You belongs all praise.’ He did not do this during prostration."
+    }
   }
 }
