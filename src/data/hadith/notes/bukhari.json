@@ -8085,5 +8085,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 732, Sultanate edition 1/147.",
       "text": "Anas ibn Malik reported that the Messenger of Allah ﷺ rode a horse and the skin on his right side was scraped. Anas said that the Prophet led them in one of the prayers that day while seated, and they prayed behind him seated. When he finished the prayer, he said, ‘The imam is appointed to be followed. When he prays standing, pray standing. When he bows, bow. When he rises, rise. When he prostrates, prostrate. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.”’"
     }
+  },
+  "733": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٣، https://hadith.dev/service-content/346041، وابن رجب، فتح الباري ٤/٢٨٣، https://hadith.dev/service-content/391255",
+    "sharh": "ذكر أنس أن النبي ﷺ سقط عن الفرس فأصيب، فصلّى قاعدًا وصلّوا معه قعودًا. ثم بيّن لهم كيف يقتدون بالإمام في التكبير والركوع والرفع والتسميع والسجود. وأثبت البخاري في طريق الليث التردّد بين «إنما الإمام» و«إنما جُعل الإمام».",
+    "fawaid": [
+      "نبّه ابن رجب إلى أن لفظ «فإذا كبر فكبروا» ورد في طريق الليث عن الزهري، وإلى صلته بترجمة الباب. فتح الباري ٤/٢٨٣.",
+      "في سطر متن السلطانية «ربنا لك الحمد»، ووردت الواو في حاشية الطبعة وفي نقل ابن رجب لهذا الطريق. السلطانية ١/١٤٧، وفتح الباري ٤/٢٨٣."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 733, Sultanate edition 1/147.",
+      "text": "Anas ibn Malik reported that the Messenger of Allah ﷺ fell from a horse and was scraped. He led us in prayer while seated, and we prayed with him seated. Then he turned away and said, ‘The imam is to be followed,’ or, ‘The imam is appointed to be followed. When he says the takbir, say it. When he bows, bow. When he rises, rise. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.” When he prostrates, prostrate.’"
+    }
   }
 }
