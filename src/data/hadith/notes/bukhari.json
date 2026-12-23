@@ -8216,5 +8216,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 741, Sultanate edition 1/149.",
       "text": "Abu Hurayra reported that the Messenger of Allah ﷺ said, “Do you see my qibla here? By Allah, neither your bowing nor your humility in prayer is hidden from me. I see you behind my back.”"
     }
+  },
+  "742": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٦٤، https://hadith.dev/service-content/346055، وابن رجب، فتح الباري ٤/٣٣٦، https://hadith.dev/service-content/391267، والعيني، عمدة القاري ٥/٢٨١، https://hadith.dev/service-content/393060",
+    "sharh": "أمر النبي ﷺ بإتمام الركوع والسجود، وأخبر أنه يرى المصلين من خلفه عند ركوعهم وسجودهم. وأثبت البخاري في هذه الطريق تردّد الراوي بين «من بعدي» و«من بعد ظهري».",
+    "fawaid": [
+      "فسّر ابن حجر الإقامة هنا بالإكمال، وذكر ورود لفظ «أتمّوا» في طريق معاذ عن شعبة عند الإسماعيلي. فتح الباري ٢/٢٦٤.",
+      "بيّن العيني أن غندرًا في الإسناد هو محمد بن جعفر البصري. عمدة القاري ٥/٢٨١."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 742, Sultanate edition 1/149.",
+      "text": "Anas ibn Malik reported that the Prophet ﷺ said, “Perform the bowing and prostration fully. By Allah, I see you from behind me,” or, as he may have said, “from behind my back,” “when you bow and prostrate.”"
+    }
   }
 }
