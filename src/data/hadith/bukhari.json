@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 723,
+      "last": 724,
       "hadith": [
         {
           "n": 603,
@@ -30952,6 +30952,46 @@
             "narrator": "Narrated Anas ibn Malik",
             "text": "The Prophet ﷺ said, “Straighten your rows, for straightening the rows is part of properly performing the prayer.”",
             "source": "Project translation based on the Sultanate edition 1/145–146"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 724,
+          "bab": {
+            "ar": "باب إثم من لم يتم الصفوف",
+            "en": "The sin of failing to straighten the rows"
+          },
+          "isnad": "حَدَّثَنَا مُعَاذُ بْنُ أَسَدٍ قَالَ: أَخْبَرَنَا الْفَضْلُ بْنُ مُوسَى قَالَ: أَخْبَرَنَا سَعِيدُ بْنُ عُبَيْدٍ الطَّائِيُّ ، عَنْ بُشَيْرِ بْنِ يَسَارٍ الْأَنْصَارِيِّ ، عَنْ أَنَسِ بْنِ مَالِكٍ :",
+          "matn": "أَنَّهُ قَدِمَ الْمَدِينَةَ ، فَقِيلَ لَهُ: مَا أَنْكَرْتَ مِنَّا مُنْذُ يَوْمِ عَهِدْتَ رَسُولَ اللهِ ﷺ؟ قَالَ: مَا أَنْكَرْتُ شَيْئًا إِلَّا أَنَّكُمْ لَا تُقِيمُونَ الصُّفُوفَ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "لَا تُقِيمُونَ الصُّفُوفَ",
+              "meaning": "لا تُسوّون صفوف المصلين.",
+              "source": "العيني، عمدة القاري ٥/٢٥٧، https://hadith.dev/service-content/393028"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، أثر أنس ٧٢٤، السلطانية ١/١٤٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, report of Anas 724, Sultanate edition 1/146"
+          },
+          "en": {
+            "narrator": "",
+            "text": "When Anas ibn Malik arrived in Medina, he was asked, “What have you found amiss among us since the time you knew the Messenger of Allah ﷺ?” He replied, “I have found nothing amiss except that you do not straighten the rows.” Al-Bukhari adds: ‘Uqbah ibn ‘Ubayd reported from Bushayr ibn Yasar that Anas ibn Malik came to them in Medina and related this account.",
+            "source": "Project translation based on the Sultanate edition 1/146"
           },
           "audio": {
             "reader": {

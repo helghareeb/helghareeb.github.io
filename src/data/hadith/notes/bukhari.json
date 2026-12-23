@@ -7955,5 +7955,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 723, Sultanate edition 1/145–146.",
       "text": "Anas ibn Malik reported that the Prophet ﷺ said, “Straighten your rows, for straightening the rows is part of properly performing the prayer.”"
     }
+  },
+  "724": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٥، https://hadith.dev/service-content/346025، وابن رجب، فتح الباري ٤/٢٦٠، https://hadith.dev/service-content/391240، والعيني، عمدة القاري ٥/٢٥٧، https://hadith.dev/service-content/393028",
+    "sharh": "أثرٌ موقوف على أنس بن مالك. سُئل أنس بن مالك عند قدومه المدينة عمّا أنكره منذ عهد رسول الله ﷺ، فذكر ترك إقامة الصفوف. وأتبع البخاري الأثر بطريق عقبة بن عبيد عن بشير بن يسار. وتعقيب البخاري بلفظ السلطانية بعد الأثر: «وَقَالَ عُقْبَةُ بْنُ عُبَيْدٍ ، عَنْ بُشَيْرِ بْنِ يَسَارٍ : قَدِمَ عَلَيْنَا أَنَسُ بْنُ مَالِكٍ الْمَدِينَةَ : بِهَذَا».",
+    "fawaid": [
+      "بيّن العيني صلة الأثر بترجمة الباب، فقد أنكر أنس ترك إقامة الصفوف. عمدة القاري ٥/٢٥٧.",
+      "ذكر ابن رجب أن عقبة أخو سعيد بن عبيد، وأن البخاري علّق روايته هنا وخرجها أحمد موصولة. فتح الباري ٤/٢٦٠."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, report of Anas 724, Sultanate edition 1/146.",
+      "text": "When Anas ibn Malik arrived in Medina, he was asked, “What have you found amiss among us since the time you knew the Messenger of Allah ﷺ?” He replied, “I have found nothing amiss except that you do not straighten the rows.” Al-Bukhari adds: ‘Uqbah ibn ‘Ubayd reported from Bushayr ibn Yasar that Anas ibn Malik came to them in Medina and related this account."
+    }
   }
 }
