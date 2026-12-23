@@ -8040,5 +8040,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 729, Sultanate edition 1/146–147.",
       "text": "Aisha said, “The Messenger of Allah ﷺ used to pray at night in his chamber. Its wall was low, and the people saw him, so some stood behind him in prayer. In the morning they spoke about it. He stood to pray on the second night, and some people followed him again. They did so for two or three nights. After that, the Messenger of Allah ﷺ stayed inside and did not come out. In the morning the people mentioned it, and he said, ‘I feared that the night prayer might be made obligatory for you.’”"
     }
+  },
+  "730": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥١، https://hadith.dev/service-content/346037، وابن رجب، فتح الباري ٤/٢٨٠، https://hadith.dev/service-content/391252",
+    "sharh": "كان النبي ﷺ يبسط الحصير نهارًا ويقيمه حاجزًا ليلًا، فاجتمع إليه ناس وصلّوا وراءه. وفسّر ابن رجب الحجرة المذكورة في الحديث السابق بالحائل المصنوع من الحصير، مستدلًا بهذا الخبر. وذكر ابن حجر احتمال أن تكون الترجمة في صلاة الليل جماعة.",
+    "fawaid": [
+      "ذكر ابن حجر أن عنوان «باب صلاة الليل» ورد هنا في رواية المستملي، واحتمل أن المراد صلاة الليل جماعة. فتح الباري ٢/٢٥١.",
+      "فسّر ابن رجب «فثاب» برجوع الناس إلى الصلاة خلف النبي ﷺ. فتح الباري ٤/٢٨٠.",
+      "في شاهد السلطانية «فصلّوا وراءه»، وأورد ابن رجب في نقله «فصفّوا وراءه». فتح الباري ٤/٢٨٠."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 730, Sultanate edition 1/147.",
+      "text": "Aisha reported that the Prophet ﷺ had a mat that he spread out during the day and used as a screen at night. Some people came and prayed behind him."
+    }
   }
 }
