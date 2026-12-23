@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 726,
+      "last": 727,
       "hadith": [
         {
           "n": 603,
@@ -31081,6 +31081,46 @@
           "en": {
             "narrator": "Ibn `Abbas",
             "text": "I prayed with the Prophet (ﷺ) one night and stood on his left side. Allah's Messenger (ﷺ) caught hold of my head from behind and drew me to his right and then offered the prayer and slept. Later the Mu'adh-dhin came and the Prophet (ﷺ) stood up for prayer without performing ablution",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 727,
+          "bab": {
+            "ar": "باب المرأة وحدها تكون صفا",
+            "en": "A woman may form a row by herself"
+          },
+          "isnad": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ قَالَ: حَدَّثَنَا سُفْيَانُ ، عَنْ إِسْحَاقَ ، عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ:",
+          "matn": "صَلَّيْتُ أَنَا وَيَتِيمٌ فِي بَيْتِنَا ، خَلْفَ النَّبِيِّ ﷺ ، وَأُمِّي أُمُّ سُلَيْمٍ خَلْفَنَا.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "خَلْفَنَا",
+              "meaning": "وراء.",
+              "source": "ابن رجب، فتح الباري ٤/٢٦٧، https://hadith.dev/service-content/391246"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٢٧، السلطانية ١/١٤٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 727, Sultanate edition 1/146"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "One night an orphan and I offered the prayers behind the Prophet (ﷺ) in my house and my mother (Um Sulaim) was standing behind us (by herself forming a row)",
             "source": "Sunnah.com"
           },
           "audio": {

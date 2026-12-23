@@ -7997,5 +7997,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 726, Sultanate edition 1/146.",
       "text": "Ibn ‘Abbas said, “One night I prayed with the Prophet ﷺ and stood to his left. The Messenger of Allah ﷺ took hold of my head from behind and moved me to his right. He prayed and slept. Then the caller to prayer came to him, and he rose and prayed without performing ablution.”"
     }
+  },
+  "727": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٨، https://hadith.dev/service-content/346031، وابن رجب، فتح الباري ٤/٢٦٧، https://hadith.dev/service-content/391246، والعيني، عمدة القاري ٥/٢٦٠، https://hadith.dev/service-content/393034",
+    "sharh": "صلّى أنس ويتيم في صف واحد خلف النبي ﷺ في بيتهم، وقامت أمُّ سليم وراءهما وحدها. وفسّر ابن حجر ترجمة البخاري بأن المرأة في حكم الصف في هذا الموضع.",
+    "fawaid": [
+      "استدل ابن رجب بالحديث على أن المرأة إذا صلّت مع الرجال ولم تجد امرأة تصفّ معها قامت خلفهم وحدها. فتح الباري ٤/٢٦٧.",
+      "عيّن العيني سفيان في هذا الإسناد بابن عيينة، وإسحاق بابن عبد الله بن أبي طلحة. عمدة القاري ٥/٢٦٠."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 727, Sultanate edition 1/146.",
+      "text": "Anas ibn Malik said, “An orphan and I prayed in our home behind the Prophet ﷺ, and my mother, Umm Sulaym, stood behind us.”"
+    }
   }
 }
