@@ -8011,5 +8011,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 727, Sultanate edition 1/146.",
       "text": "Anas ibn Malik said, “An orphan and I prayed in our home behind the Prophet ﷺ, and my mother, Umm Sulaym, stood behind us.”"
     }
+  },
+  "728": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٩، https://hadith.dev/service-content/346033، وابن رجب، فتح الباري ٤/٢٧٢، https://hadith.dev/service-content/391248، والعيني، عمدة القاري ٥/٢٦٢، https://hadith.dev/service-content/393036",
+    "sharh": "أقام النبي ﷺ ابن عباس عن يمينه بعد أن قام عن يساره. وذكر ابن حجر أن البخاري أورد الخبر مختصرًا، وأن لفظه يدلّ مباشرةً على موقف المأموم الواحد عن يمين الإمام.",
+    "fawaid": [
+      "استدل ابن رجب بتحويل ابن عباس على أن موقف المأموم الواحد عن يمين إمامه. فتح الباري ٤/٢٧٢.",
+      "فرّق العيني بين دلالة هذا الخبر على موقف المأموم الواحد وبين الاستدلال بخبر البراء على تفضيل يمين الصف عند تعدّد المأمومين. عمدة القاري ٥/٢٦٢."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 728, Sultanate edition 1/146.",
+      "text": "Ibn ‘Abbas said, “One night I stood praying to the left of the Prophet ﷺ. He took me by the hand or by the upper arm and made me stand on his right, gesturing with his hand for me to pass behind him.”"
+    }
   }
 }

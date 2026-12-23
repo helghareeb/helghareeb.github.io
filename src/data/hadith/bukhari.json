@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 727,
+      "last": 728,
       "hadith": [
         {
           "n": 603,
@@ -31122,6 +31122,46 @@
             "narrator": "Anas bin Malik",
             "text": "One night an orphan and I offered the prayers behind the Prophet (ﷺ) in my house and my mother (Um Sulaim) was standing behind us (by herself forming a row)",
             "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 728,
+          "bab": {
+            "ar": "باب ميمنة المسجد والإمام",
+            "en": "The right side of the mosque and of the imam"
+          },
+          "isnad": "حَدَّثَنَا مُوسَى: حَدَّثَنَا ثَابِتُ بْنُ يَزِيدَ: حَدَّثَنَا عَاصِمٌ ، عَنِ الشَّعْبِيِّ ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا قَالَ:",
+          "matn": "قُمْتُ لَيْلَةً أُصَلِّي عَنْ يَسَارِ النَّبِيِّ ﷺ ، فَأَخَذَ بِيَدِي أَوْ بِعَضُدِي ، حَتَّى أَقَامَنِي عَنْ يَمِينِهِ ، وَقَالَ بِيَدِهِ مِنْ وَرَائِي.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "بِعَضُدِي",
+              "meaning": "بما بين كتفي ومِرفقي.",
+              "source": "ابن منظور، لسان العرب ١٠/١٨١، https://hadith.dev/service-content/779233"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٢٨، السلطانية ١/١٤٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 728, Sultanate edition 1/146"
+          },
+          "en": {
+            "narrator": "Ibn `Abbas",
+            "text": "One night I stood to the left of the Prophet (ﷺ) in the prayer but he caught hold of me by the hand or by the shoulder (arm) till he made me stand on his right and beckoned with his hand (for me) to go from behind (him).",
+            "source": "Sunnah.com (excerpt)"
           },
           "audio": {
             "reader": {
