@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 722,
+      "last": 723,
       "hadith": [
         {
           "n": 603,
@@ -30912,6 +30912,46 @@
             "narrator": "Narrated Abu Hurayrah",
             "text": "The Prophet ﷺ said, “The imam is appointed to be followed, so do not differ from him. When he bows, bow. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.” When he prostrates, prostrate. If he prays sitting, pray sitting, all of you. Straighten the row in prayer, for straightening the row is part of praying well.”",
             "source": "Project translation based on the Sultanate edition 1/145"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 723,
+          "bab": {
+            "ar": "باب إقامة الصف من تمام الصلاة",
+            "en": "Straightening the row as part of completing the prayer"
+          },
+          "isnad": "حَدَّثَنَا أَبُو الْوَلِيدِ قَالَ: حَدَّثَنَا شُعْبَةُ ، عَنْ قَتَادَةَ ، عَنْ أَنَسٍ ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ:",
+          "matn": "سَوُّوا صُفُوفَكُمْ ، فَإِنَّ تَسْوِيَةَ الصُّفُوفِ مِنْ إِقَامَةِ الصَّلَاةِ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "سَوُّوا صُفُوفَكُمْ",
+              "meaning": "أقيموا الصفوف وعدّلوها.",
+              "source": "العيني، عمدة القاري ٥/٢٥٦–٢٥٧، https://hadith.dev/service-content/393026"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٢٣، السلطانية ١/١٤٥–١٤٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 723, Sultanate edition 1/145–146"
+          },
+          "en": {
+            "narrator": "Narrated Anas ibn Malik",
+            "text": "The Prophet ﷺ said, “Straighten your rows, for straightening the rows is part of properly performing the prayer.”",
+            "source": "Project translation based on the Sultanate edition 1/145–146"
           },
           "audio": {
             "reader": {

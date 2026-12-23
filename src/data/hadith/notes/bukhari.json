@@ -7941,5 +7941,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 722, Sultanate edition 1/145.",
       "text": "Abu Hurayrah reported that the Prophet ﷺ said, “The imam is appointed to be followed, so do not differ from him. When he bows, bow. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.” When he prostrates, prostrate. If he prays sitting, pray sitting, all of you. Straighten the row in prayer, for straightening the row is part of praying well.”"
     }
+  },
+  "723": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٥، https://hadith.dev/service-content/346023، والعيني، عمدة القاري ٥/٢٥٧، https://hadith.dev/service-content/393026",
+    "sharh": "يروي أنس بن مالك أمر النبي ﷺ بتسوية الصفوف وبيانه أنها من إقامة الصلاة. وهذا خبر بإسناد أبي الوليد عن شعبة، يلي خبر أبي هريرة في الباب نفسه.",
+    "fawaid": [
+      "بيّن ابن حجر أن لفظ رواية البخاري عن أبي الوليد «من إقامة الصلاة»، ونقل «من تمام الصلاة» في طرق أخرى عنه. فتح الباري ٢/٢٤٥.",
+      "ذكر العيني أن أبا الوليد في هذا الإسناد هو هشام بن عبد الملك. عمدة القاري ٥/٢٥٧."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 723, Sultanate edition 1/145–146.",
+      "text": "Anas ibn Malik reported that the Prophet ﷺ said, “Straighten your rows, for straightening the rows is part of properly performing the prayer.”"
+    }
   }
 }
