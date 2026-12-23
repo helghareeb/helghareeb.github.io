@@ -7969,5 +7969,19 @@
       "source": "Sahih al-Bukhari, Call to Prayers, report of Anas 724, Sultanate edition 1/146.",
       "text": "When Anas ibn Malik arrived in Medina, he was asked, “What have you found amiss among us since the time you knew the Messenger of Allah ﷺ?” He replied, “I have found nothing amiss except that you do not straighten the rows.” Al-Bukhari adds: ‘Uqbah ibn ‘Ubayd reported from Bushayr ibn Yasar that Anas ibn Malik came to them in Medina and related this account."
     }
+  },
+  "725": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٤٦، https://hadith.dev/service-content/346027، وابن رجب، فتح الباري ٤/٢٦٢، https://hadith.dev/service-content/391242، والعيني، عمدة القاري ٥/٢٥٩، https://hadith.dev/service-content/393030",
+    "sharh": "أمر النبي ﷺ بتسوية الصفوف، وذكر أنه يرى المصلين من وراء ظهره. وجملة «وكان أحدنا» من كلام أنس في وصف فعلهم. وأورد البخاري في ترجمة الباب أثر النعمان بن بشير: «رأيت الرجل منا يلزق كعبه بكعب صاحبه».",
+    "fawaid": [
+      "فسّر ابن حجر والعيني ترجمة الباب بالمبالغة في تعديل الصف وسدّ خلله. فتح الباري ٢/٢٤٦، وعمدة القاري ٥/٢٥٩.",
+      "استدل ابن رجب بحديث أنس على محاذاة المناكب والأقدام، وذكر طرق تخريج أثر النعمان. فتح الباري ٤/٢٦٢."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 725, Sultanate edition 1/146.",
+      "text": "Anas ibn Malik reported that the Prophet ﷺ said, “Straighten your rows, for I can see you from behind my back.” Anas added, “One of us would place his shoulder against his companion’s shoulder and his foot against his companion’s foot.”"
+    }
   }
 }

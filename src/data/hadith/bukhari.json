@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 724,
+      "last": 725,
       "hadith": [
         {
           "n": 603,
@@ -30992,6 +30992,51 @@
             "narrator": "",
             "text": "When Anas ibn Malik arrived in Medina, he was asked, “What have you found amiss among us since the time you knew the Messenger of Allah ﷺ?” He replied, “I have found nothing amiss except that you do not straighten the rows.” Al-Bukhari adds: ‘Uqbah ibn ‘Ubayd reported from Bushayr ibn Yasar that Anas ibn Malik came to them in Medina and related this account.",
             "source": "Project translation based on the Sultanate edition 1/146"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 725,
+          "bab": {
+            "ar": "باب إلزاق المنكب بالمنكب والقدم بالقدم في الصف",
+            "en": "Placing shoulder to shoulder and foot to foot in the row"
+          },
+          "isnad": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ قَالَ: حَدَّثَنَا زُهَيْرٌ ، عَنْ حُمَيْدٍ ، عَنْ أَنَسٍ ، عَنِ النَّبِيِّ ﷺ قَالَ:",
+          "matn": "«أَقِيمُوا صُفُوفَكُمْ ، فَإِنِّي أَرَاكُمْ مِنْ وَرَاءِ ظَهْرِي». وَكَانَ أَحَدُنَا يُلْزِقُ مَنْكِبَهُ بِمَنْكِبِ صَاحِبِهِ ، وَقَدَمَهُ بِقَدَمِهِ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "أَقِيمُوا صُفُوفَكُمْ",
+              "meaning": "سوّوا صفوفكم وعدّلوها.",
+              "source": "ابن حجر، فتح الباري ٢/٢٤٣، https://hadith.dev/service-content/346016"
+            },
+            {
+              "word": "يُلْزِقُ",
+              "meaning": "يُلصِق ويُحاذي.",
+              "source": "ابن رجب، فتح الباري ٤/٢٦٢، https://hadith.dev/service-content/391242"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٢٥، السلطانية ١/١٤٦",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 725, Sultanate edition 1/146"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "The Prophet (ﷺ) said, \"Straighten your rows for I see you from behind my back.\" Anas added, \"Everyone of us used to put his shoulder with the shoulder of his companion and his foot with the foot of his companion.\"",
+            "source": "Sunnah.com, https://sunnah.com/bukhari:725"
           },
           "audio": {
             "reader": {
