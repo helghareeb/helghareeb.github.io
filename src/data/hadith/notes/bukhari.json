@@ -8070,5 +8070,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 731, Sultanate edition 1/147.",
       "text": "Zayd ibn Thabit reported that the Messenger of Allah ﷺ set up an enclosure in Ramadan. The narrator added, ‘I think he said it was made of a mat.’ He prayed there for several nights, and some of his companions followed him in prayer. When he became aware of them, he began to remain seated. Then he came out to them and said, ‘I know what I saw you doing. People, pray in your homes, for a person’s best prayer is at home, except for the obligatory prayer.’"
     }
+  },
+  "732": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٣، https://hadith.dev/service-content/346041، وابن رجب، فتح الباري ٤/٢٨٣، https://hadith.dev/service-content/391255",
+    "sharh": "أصيب شقّ النبي ﷺ الأيمن حين ركب فرسًا، فصلّى قاعدًا وصلّى أصحابه خلفه قعودًا. ثم بيّن لهم كيف يتابعون الإمام في القيام والركوع والرفع والسجود، وماذا يقولون عند التسميع. ونبّه ابن رجب إلى أن لفظ التكبير جاء في الطريق الذي يليه عن الليث.",
+    "fawaid": [
+      "نبّه ابن رجب إلى تصريح الزهري بسماع هذا الحديث من أنس في طريق شعيب. فتح الباري ٤/٢٨٣.",
+      "ختم البخاري طريق شعيب هنا بقول المأموم «ربنا ولك الحمد». وذكر الأمر بالتكبير في طريق الليث التالي. السلطانية ١/١٤٧، وفتح الباري لابن رجب ٤/٢٨٣.",
+      "فسّر ابن رجب الاقتداء هنا بمتابعة الإمام في أقوال الصلاة وأفعالها. فتح الباري ٤/٢٨٣."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 732, Sultanate edition 1/147.",
+      "text": "Anas ibn Malik reported that the Messenger of Allah ﷺ rode a horse and the skin on his right side was scraped. Anas said that the Prophet led them in one of the prayers that day while seated, and they prayed behind him seated. When he finished the prayer, he said, ‘The imam is appointed to be followed. When he prays standing, pray standing. When he bows, bow. When he rises, rise. When he prostrates, prostrate. When he says, “Allah hears whoever praises Him,” say, “Our Lord, to You belongs all praise.”’"
+    }
   }
 }
