@@ -8155,5 +8155,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 737, Sultanate edition 1/148.",
       "text": "Abu Qilaba saw Malik ibn al-Huwayrith say the takbir and raise his hands when he began his prayer. Malik raised his hands when he was about to bow and again when he raised his head from bowing. Malik related that the Messenger of Allah ﷺ had done the same."
     }
+  },
+  "738": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٨، https://hadith.dev/service-content/346048، وابن رجب، فتح الباري ٤/٣١٠، https://hadith.dev/service-content/391261",
+    "sharh": "ذكر ابن عمر أن النبي ﷺ رفع يديه إلى محاذاة منكبيه عند تكبيرة الافتتاح، وفعل مثله عند التكبير للركوع وعند التسميع. وذكر التحميد، ونفى رفع اليدين كذلك عند السجود وعند رفع الرأس منه.",
+    "fawaid": [
+      "تعليق البخاري في ترجمة الباب: «وَقَالَ أَبُو حُمَيْدٍ فِي أَصْحَابِهِ: رَفَعَ النَّبِيُّ ﷺ حَذْوَ مَنْكِبَيْهِ.» السلطانية ١/١٤٨؛ فتح الباري لابن حجر ٢/٢٥٨.",
+      "ذكر ابن حجر أن مدلول حذو المنكبين مقابلتهما. فتح الباري ٢/٢٥٨.",
+      "بيّن ابن حجر أن قول أبي حميد في الترجمة طرف من حديثه الذي أورده البخاري في باب سنة الجلوس في التشهد. فتح الباري ٢/٢٥٨."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 738, Sultanate edition 1/148.",
+      "text": "Ibn Umar said, “I saw the Prophet ﷺ begin the prayer with the takbir, raising his hands to the level of his shoulders as he said it. He did the same when he said the takbir for bowing, and when he said, ‘Allah hears whoever praises Him.’ He also said, ‘Our Lord, to You belongs all praise.’ He did not raise his hands like that when he prostrated or when he raised his head from prostration.”"
+    }
   }
 }
