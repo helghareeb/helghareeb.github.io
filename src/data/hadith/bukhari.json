@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 738,
+      "last": 739,
       "hadith": [
         {
           "n": 603,
@@ -31601,6 +31601,46 @@
           "en": {
             "narrator": "`Abdullah bin `Umar",
             "text": "I saw Allah's Messenger (ﷺ) opening the prayer with the Takbir and raising his hands to the level of his shoulders at the time of saying the Takbir, and on saying the Takbir for bowing he did the same; and when he said, \"Sami`a l-lahu liman hamidah \", he did the same and then said, \"Rabbana wa laka lhamd.\" But he did not do the same on prostrating and on lifting the head from it",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 739,
+          "bab": {
+            "ar": "باب رفع اليدين إذا قام من الركعتين",
+            "en": "Raising the hands when standing after two rakahs"
+          },
+          "isnad": "حَدَّثَنَا عَيَّاشٌ قَالَ: حَدَّثَنَا عَبْدُ الْأَعْلَى قَالَ: حَدَّثَنَا عُبَيْدُ اللهِ ، عَنْ نَافِعٍ :",
+          "matn": "أَنَّ ابْنَ عُمَرَ كَانَ إِذَا دَخَلَ فِي الصَّلَاةِ كَبَّرَ وَرَفَعَ يَدَيْهِ ، وَإِذَا رَكَعَ رَفَعَ يَدَيْهِ ، وَإِذَا قَالَ: سَمِعَ اللهُ لِمَنْ حَمِدَهُ. رَفَعَ يَدَيْهِ ، وَإِذَا قَامَ مِنَ الرَّكْعَتَيْنِ رَفَعَ يَدَيْهِ ، وَرَفَعَ ذَلِكَ ابْنُ عُمَرَ إِلَى نَبِيِّ اللهِ ﷺ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "وَرَفَعَ ذَلِكَ ابْنُ عُمَرَ",
+              "meaning": "نسب ابن عمر هذا الفعل إلى النبي ﷺ.",
+              "source": "ابن حجر، فتح الباري ٢/٢٥٩، https://hadith.dev/service-content/346050"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٣٩، السلطانية ١/١٤٨",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 739, Sultanate edition 1/148"
+          },
+          "en": {
+            "narrator": "Nafi`",
+            "text": "Whenever Ibn `Umar started the prayer with Takbir, he used to raise his hands: whenever he bowed, he used to raise his hands (before bowing) and also used to raise his hands on saying, \"Sami`a l-lahu liman hamidah\", and he used to do the same on rising from the second rak`a (for the 3rd rak`a). Ibn `Umar said: \"The Prophet (ﷺ) used to do the same",
             "source": "Sunnah.com"
           },
           "audio": {

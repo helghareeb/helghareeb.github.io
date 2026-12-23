@@ -8170,5 +8170,21 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 738, Sultanate edition 1/148.",
       "text": "Ibn Umar said, “I saw the Prophet ﷺ begin the prayer with the takbir, raising his hands to the level of his shoulders as he said it. He did the same when he said the takbir for bowing, and when he said, ‘Allah hears whoever praises Him.’ He also said, ‘Our Lord, to You belongs all praise.’ He did not raise his hands like that when he prostrated or when he raised his head from prostration.”"
     }
+  },
+  "739": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٥٩، https://hadith.dev/service-content/346050، وابن رجب، فتح الباري ٤/٣١٥، https://hadith.dev/service-content/391263",
+    "sharh": "روى نافع أن ابن عمر رفع يديه عند افتتاح الصلاة، وعند الركوع، وعند التسميع، وعند القيام من الركعتين، ونسب ذلك إلى النبي ﷺ.",
+    "fawaid": [
+      "متابعة حمّاد بن سلمة عند البخاري: «رَوَاهُ حَمَّادُ بْنُ سَلَمَةَ ، عَنْ أَيُّوبَ ، عَنْ نَافِعٍ ، عَنِ ابْنِ عُمَرَ ، عَنِ النَّبِيِّ ﷺ». السلطانية ١/١٤٨.",
+      "متابعة ابن طهمان عند البخاري: «وَرَوَاهُ ابْنُ طَهْمَانَ ، عَنْ أَيُّوبَ وَمُوسَى بْنِ عُقْبَةَ ، مُخْتَصَرًا». السلطانية ١/١٤٨.",
+      "فسّر ابن حجر القيام من الركعتين بالقيام بعد التشهد. فتح الباري ٢/٢٥٩.",
+      "بيّن ابن رجب أن البخاري ذكر المتابعات في سياق اختلاف الروايات في الرفع والوقف. فتح الباري ٤/٣١٥."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 739, Sultanate edition 1/148.",
+      "text": "Nafi reported that Ibn Umar raised his hands when he began the prayer with the takbir, when he bowed, when he said “Allah hears whoever praises Him,” and when he rose after two rakahs. Ibn Umar attributed this practice to the Prophet ﷺ."
+    }
   }
 }
