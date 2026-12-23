@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 742,
+      "last": 743,
       "hadith": [
         {
           "n": 603,
@@ -31761,6 +31761,46 @@
           "en": {
             "narrator": "Anas bin Malik",
             "text": "The Prophet (ﷺ) said, \"Perform the bowing and the prostrations properly. By Allah, I see you from behind me (or from behind my back) when you bow or prostrate",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 743,
+          "bab": {
+            "ar": "باب ما يقول بعد التكبير",
+            "en": "What to say after the takbir"
+          },
+          "isnad": "حَدَّثَنَا حَفْصُ بْنُ عُمَرَ قَالَ: حَدَّثَنَا شُعْبَةُ ، عَنْ قَتَادَةَ ، عَنْ أَنَسٍ :",
+          "matn": "أَنَّ النَّبِيَّ ﷺ ، وَأَبَا بَكْرٍ ، وَعُمَرَ رَضِيَ اللهُ عَنْهُمَا ، كَانُوا يَفْتَتِحُونَ الصَّلَاةَ بِ الْحَمْدُ لِلهِ رَبِّ الْعَالَمِينَ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "يَفْتَتِحُونَ الصَّلَاةَ",
+              "meaning": "يبدؤون القراءة في الصلاة، على تفسير ابن حجر.",
+              "source": "ابن حجر، فتح الباري ٢/٢٦٥، https://hadith.dev/service-content/346057"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٤٣، السلطانية ١/١٤٩",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 743, Sultanate edition 1/149"
+          },
+          "en": {
+            "narrator": "Anas bin Malik",
+            "text": "The Prophet, Abu Bakr and `Umar used to start the prayer with \"Al hamdu li l-lahi Rabbi l-`alamin (All praise is but to Allah, Lord of the Worlds)",
             "source": "Sunnah.com"
           },
           "audio": {

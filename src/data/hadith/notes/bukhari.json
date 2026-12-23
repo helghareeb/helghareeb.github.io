@@ -8230,5 +8230,27 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 742, Sultanate edition 1/149.",
       "text": "Anas ibn Malik reported that the Prophet ﷺ said, “Perform the bowing and prostration fully. By Allah, I see you from behind me,” or, as he may have said, “from behind my back,” “when you bow and prostrate.”"
     }
+  },
+  "743": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٦٥، https://hadith.dev/service-content/346057، والعيني، عمدة القاري ٥/٢٨١، https://hadith.dev/service-content/393062",
+    "sharh": "يصف أنسٌ افتتاحَ النبي ﷺ وأبي بكرٍ وعمرَ رضي الله عنهما القراءةَ في الصلاة. وحمل ابن حجر افتتاحَ الصلاة هنا على افتتاح القراءة، مستدلًّا بطرقٍ صرّحت بها.",
+    "fawaid": [
+      "أورد ابن حجر طريق عمرو بن مرزوق عن شعبة، وذكر أن البخاري عدّها أبين من رواية حفص بن عمر في تعيين افتتاح القراءة. فتح الباري ٢/٢٦٥.",
+      "نقل ابن حجر الخلاف في المراد بلفظ الحمد في هذا الخبر، ونبّه إلى أن افتتاح القراءة بالحمد لا يلزم منه نفي قراءة البسملة سرًّا. فتح الباري ٢/٢٦٥."
+    ],
+    "quran": [
+      {
+        "original": "الْحَمْدُ لِلهِ رَبِّ الْعَالَمِينَ",
+        "uthmani": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+        "reference": "الفاتحة، ٢ (برواية حفص)",
+        "sourceUrl": "https://qurancomplex.gov.sa/quran-dev/"
+      }
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 743, Sultanate edition 1/149.",
+      "text": "Anas reported that the Prophet ﷺ, Abu Bakr, and Umar used to begin the prayer with “Praise be to Allah, Lord of all worlds.”"
+    }
   }
 }
