@@ -8252,5 +8252,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 743, Sultanate edition 1/149.",
       "text": "Anas reported that the Prophet ﷺ, Abu Bakr, and Umar used to begin the prayer with “Praise be to Allah, Lord of all worlds.”"
     }
+  },
+  "744": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٦٧، https://hadith.dev/service-content/346058، وابن رجب، فتح الباري ٤/٣٤٢، https://hadith.dev/service-content/391269",
+    "sharh": "سأل أبو هريرة رضي الله عنه عمّا يقوله النبي ﷺ بين تكبيرة الإحرام والقراءة، فذكر دعاء الاستفتاح، وفيه سؤال الله المباعدة عن الخطايا والتنقية منها وغسلها.",
+    "fawaid": [
+      "ذكر ابن حجر أن سياق الخبر يدلّ على أن الإسكات هنا عن الجهر، أو عن القراءة مع بقاء الذكر. فتح الباري ٢/٢٦٧.",
+      "أثبت البخاري التردّد في وصف زمن الإسكات في طريق عبد الواحد بن زياد، وذكر ابن حجر أن جريرًا رواه عند مسلم بلفظ «سكت هنيّة» دون التردّد. فتح الباري ٢/٢٦٧.",
+      "بيّن ابن رجب مناسبة تشبيه التنقية بتنقية الثوب الأبيض من الدنس في بيان أثر الخطايا. فتح الباري ٤/٣٤٢."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 744, Sultanate edition 1/149.",
+      "text": "Abu Hurayrah reported that the Messenger of Allah ﷺ would pause between the opening takbir and the recitation. The narrator said, “I think he said: for a short while.” I asked, “May my father and mother be your ransom, Messenger of Allah. What do you say during your pause between the takbir and the recitation?” He said, “I say: O Allah, put distance between me and my sins as You have put distance between the east and the west. O Allah, cleanse me of sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow, and hail.”"
+    }
   }
 }
