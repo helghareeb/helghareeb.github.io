@@ -56,6 +56,37 @@ LATEX_SYMBOLS = {
     r"\,": "\u2009",
 }
 
+# Each week's questions share a tree or graph that the question bank defines once, in its
+# preamble. The quiz shows questions one by one, so the definition is added to every question
+# that uses it, written with arrows.
+TREE_Q = """Tree Q (parent → children):
+30 → left 15, right 45
+15 → left 8,  right 20
+45 → left 40, right 60
+20 → left 17, right 25
+60 → left 50"""
+GRAPH_H = """Graph H (undirected, edges added in this order):
+A ↔ B
+A ↔ D
+B ↔ C
+B ↔ E
+D ↔ E
+C ↔ F
+E ↔ F
+F ↔ G"""
+GRAPH_P = """Graph P (directed, edges added in this order):
+A → C
+B → C
+B → D
+C → E
+D → E
+E → F"""
+SHARED_FIGURES = {
+    **dict.fromkeys(["W11-M06", "W11-M07", "W11-M10", "W11-M11", "W11-M16", "W11-M18", "W11-E1"], TREE_Q),
+    **dict.fromkeys(["W14-M05", "W14-M06", "W14-M07"], GRAPH_H),
+    "W14-M20": GRAPH_P,
+}
+
 
 def part_a(text: str) -> list[str]:
     start = text.index("# Part A")
@@ -284,6 +315,7 @@ def main() -> int:
     bank = Path(args.dsa27) / "docs" / "question-bank"
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     total = 0
+    figures_used: set[str] = set()
     for questions_path in sorted(bank.glob("week[0-9][0-9]-questions.md")):
         week = int(questions_path.name[4:6])
         questions_text = questions_path.read_text(encoding="utf-8")
@@ -311,6 +343,12 @@ def main() -> int:
                 raise ValueError(f"{essay['id']}: {essay['marks']} marks in the question, {marks} in the answer")
             essay["answer"] = answer
 
+        for item in questions + essays:
+            figure = SHARED_FIGURES.get(item["id"])
+            if figure:
+                item["stem"] += f"<pre><code>{html.escape(figure, quote=False)}</code></pre>"
+                figures_used.add(item["id"])
+
         out = OUT_DIR / f"week{week:02d}.json"
         out.write_text(
             json.dumps({"week": week, "title": title, "questions": questions, "essays": essays}, ensure_ascii=False, indent=2) + "\n",
@@ -319,6 +357,8 @@ def main() -> int:
         total += len(questions)
         print(f"week {week:02d}: {len(questions)} questions, {len(essays)} essays -> {out.relative_to(ROOT)}")
 
+    if figures_used != set(SHARED_FIGURES):
+        raise ValueError(f"figures for unknown questions: {sorted(set(SHARED_FIGURES) - figures_used)}")
     print(f"{total} questions")
     return 0
 

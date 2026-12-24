@@ -70,7 +70,7 @@
     {
       "id": "W11-M06",
       "level": "how",
-      "stem": "<p>In the tree Q, the <strong>right child of the root's left child</strong> is:</p>",
+      "stem": "<p>In the tree Q, the <strong>right child of the root's left child</strong> is:</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
       "options": [
         "20",
         "25",
@@ -83,7 +83,7 @@
     {
       "id": "W11-M07",
       "level": "how",
-      "stem": "<p><code>contains(25)</code> on Q compares 25 with how many nodes?</p>",
+      "stem": "<p><code>contains(25)</code> on Q compares 25 with how many nodes?</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
       "options": [
         "3",
         "5",
@@ -122,7 +122,7 @@
     {
       "id": "W11-M10",
       "level": "how",
-      "stem": "<p>The <strong>pre-order</strong> walk of Q is:</p>",
+      "stem": "<p>The <strong>pre-order</strong> walk of Q is:</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
       "options": [
         "8, 15, 17, 20, 25, 30, 40, 45, 50, 60",
         "30, 15, 8, 20, 17, 25, 45, 40, 60, 50",
@@ -135,7 +135,7 @@
     {
       "id": "W11-M11",
       "level": "how",
-      "stem": "<p>The <strong>post-order</strong> walk of Q is:</p>",
+      "stem": "<p>The <strong>post-order</strong> walk of Q is:</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
       "options": [
         "8, 17, 25, 20, 15, 40, 50, 60, 45, 30",
         "8, 15, 17, 20, 25, 30, 40, 45, 50, 60",
@@ -200,7 +200,7 @@
     {
       "id": "W11-M16",
       "level": "how",
-      "stem": "<p>During <code>level_order</code> on Q, the largest number of nodes waiting in the queue at one time is:</p>",
+      "stem": "<p>During <code>level_order</code> on Q, the largest number of nodes waiting in the queue at one time is:</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
       "options": [
         "2",
         "3",
@@ -226,7 +226,7 @@
     {
       "id": "W11-M18",
       "level": "how",
-      "stem": "<p><code>delete(30)</code> on Q. Which value ends up at the root?</p>",
+      "stem": "<p><code>delete(30)</code> on Q. Which value ends up at the root?</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
       "options": [
         "40",
         "25",
@@ -294,7 +294,7 @@
       "id": "W11-E1",
       "level": "what",
       "marks": 3,
-      "stem": "<p>Define root, leaf, parent, subtree, depth and height, using the tree Q as the example for each. Why does a tree of n nodes always have exactly <span class=\"quiz-math\">n - 1</span> edges?</p>",
+      "stem": "<p>Define root, leaf, parent, subtree, depth and height, using the tree Q as the example for each. Why does a tree of n nodes always have exactly <span class=\"quiz-math\">n - 1</span> edges?</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
       "answer": "<ul><li><strong>Root:</strong> the one node with no parent — 30. <strong>Leaf:</strong> a node with no children — 8, 17, 25, 40, 50. <strong>Parent:</strong> 20 is the parent of 17 and 25.</li><li><strong>Subtree:</strong> a node and everything below it — the subtree of 45 is {45, 40, 60, 50}.</li><li><strong>Depth:</strong> edges from the root down to the node — 17 has depth 3. <strong>Height:</strong> edges on the longest path down to a leaf — 15 has height 2 (15, 20, 17), and the tree's height is 3.</li><li><strong><span class=\"quiz-math\">n - 1</span> edges:</strong> every node except the root has exactly one parent, so exactly one edge comes into it from above; the root has none. Counting edges by the node they lead into gives <span class=\"quiz-math\">n - 1</span>.</li></ul>"
     },
     {

@@ -57,7 +57,7 @@
     {
       "id": "W14-M05",
       "level": "how",
-      "stem": "<p><code>bfs(H, \"A\")</code> returns:</p>",
+      "stem": "<p><code>bfs(H, \"A\")</code> returns:</p><pre><code>Graph H (undirected, edges added in this order):\nA ↔ B\nA ↔ D\nB ↔ C\nB ↔ E\nD ↔ E\nC ↔ F\nE ↔ F\nF ↔ G</code></pre>",
       "options": [
         "A B C D E F G",
         "A B D C E F G",
@@ -70,7 +70,7 @@
     {
       "id": "W14-M06",
       "level": "how",
-      "stem": "<p><code>dfs(H, \"A\")</code> returns:</p>",
+      "stem": "<p><code>dfs(H, \"A\")</code> returns:</p><pre><code>Graph H (undirected, edges added in this order):\nA ↔ B\nA ↔ D\nB ↔ C\nB ↔ E\nD ↔ E\nC ↔ F\nE ↔ F\nF ↔ G</code></pre>",
       "options": [
         "A B D C E F G",
         "A B C E F D G",
@@ -83,7 +83,7 @@
     {
       "id": "W14-M07",
       "level": "how",
-      "stem": "<p><code>shortest_path_unweighted(H, \"D\", \"C\")</code> returns:</p>",
+      "stem": "<p><code>shortest_path_unweighted(H, \"D\", \"C\")</code> returns:</p><pre><code>Graph H (undirected, edges added in this order):\nA ↔ B\nA ↔ D\nB ↔ C\nB ↔ E\nD ↔ E\nC ↔ F\nE ↔ F\nF ↔ G</code></pre>",
       "options": [
         "<code>[\"D\", \"E\", \"F\", \"C\"]</code>",
         "<code>[\"D\", \"A\", \"B\", \"C\"]</code>",
@@ -252,7 +252,7 @@
     {
       "id": "W14-M20",
       "level": "how",
-      "stem": "<p><code>topological_sort(P)</code> returns:</p>",
+      "stem": "<p><code>topological_sort(P)</code> returns:</p><pre><code>Graph P (directed, edges added in this order):\nA → C\nB → C\nB → D\nC → E\nD → E\nE → F</code></pre>",
       "options": [
         "A B C D E F",
         "B D A C E F",
