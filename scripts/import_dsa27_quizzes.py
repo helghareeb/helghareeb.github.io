@@ -65,7 +65,8 @@ TREE_Q = """Tree Q (parent → children):
 45 → left 40, right 60
 20 → left 17, right 25
 60 → left 50"""
-GRAPH_H = """Graph H (undirected, edges added in this order):
+GRAPH_H = """Graph H (undirected),
+edges added in this order:
 A ↔ B
 A ↔ D
 B ↔ C
@@ -74,7 +75,8 @@ D ↔ E
 C ↔ F
 E ↔ F
 F ↔ G"""
-GRAPH_P = """Graph P (directed, edges added in this order):
+GRAPH_P = """Graph P (directed),
+edges added in this order:
 A → C
 B → C
 B → D

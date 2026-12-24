@@ -1356,6 +1356,7 @@ aside.entity-panel {
 
 .quiz__list {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   max-width: 58rem;
   margin: 1.25rem auto 0;
@@ -1366,6 +1367,7 @@ aside.entity-panel {
 
 .quiz-question {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.8rem;
   padding: 1.3rem;
 }
