@@ -109,7 +109,7 @@
     {
       "id": "W10-M09",
       "level": "how",
-      "stem": "<p><code>_partition(a, 0, 7)</code> on <code>a = [6, 3, 9, 1, 8, 2, 7, 4]</code> returns:</p>",
+      "stem": "<p><code>_partition(a, 0, 7)</code> on <code>a = [6, 3, 9, 1, 8, 2, 7, 4]</code> returns:</p><p><code>_partition(a, lo, hi)</code> is Lomuto's partition of <code>a[lo..hi]</code> (inclusive) around the pivot <code>a[hi]</code>.</p>",
       "options": [
         "4",
         "3",
@@ -200,7 +200,7 @@
     {
       "id": "W10-M16",
       "level": "how",
-      "stem": "<p>Build-heap on <code>[4, 10, 3, 5, 1, 8, 2, 7]</code> gives:</p>",
+      "stem": "<p>Build-heap on <code>[4, 10, 3, 5, 1, 8, 2, 7]</code> gives:</p><p>Build a <strong>max-heap</strong>, sifting down from the last parent back to the root.</p>",
       "options": [
         "<code>[10, 8, 7, 5, 4, 3, 2, 1]</code>",
         "<code>[1, 2, 3, 4, 5, 7, 8, 10]</code>",

@@ -57,7 +57,7 @@
     {
       "id": "W15-M05",
       "level": "why",
-      "stem": "<p>In the grammar, <code>*</code> binds more tightly than <code>+</code> because:</p>",
+      "stem": "<p>In the grammar, <code>*</code> binds more tightly than <code>+</code> because:</p><pre><code>expr   := term (('+' | '-') term)*\nterm   := factor (('*' | '/') factor)*\nfactor := NUMBER | '(' expr ')' | '-' factor</code></pre>",
       "options": [
         "the parser keeps a table in which <code>*</code> has the higher number",
         "<code>*</code> comes before <code>+</code> in ASCII",
@@ -161,7 +161,7 @@
     {
       "id": "W15-M13",
       "level": "how",
-      "stem": "<p>Parsing <code>1 + 2 * 3</code>, how many times is <code>factor</code> called?</p>",
+      "stem": "<p>Parsing <code>1 + 2 * 3</code>, how many times is <code>factor</code> called?</p><pre><code>expr   := term (('+' | '-') term)*\nterm   := factor (('*' | '/') factor)*\nfactor := NUMBER | '(' expr ')' | '-' factor</code></pre>",
       "options": [
         "1",
         "2",
@@ -174,7 +174,7 @@
     {
       "id": "W15-M14",
       "level": "how",
-      "stem": "<p>The tree our parser builds for <code>-5 + 2</code> is:</p>",
+      "stem": "<p>The tree our parser builds for <code>-5 + 2</code> is:</p><pre><code>expr   := term (('+' | '-') term)*\nterm   := factor (('*' | '/') factor)*\nfactor := NUMBER | '(' expr ')' | '-' factor</code></pre><p>Unary minus <code>-x</code> is parsed as <code>BinOp(\"-\", Num(0.0), x)</code>.</p>",
       "options": [
         "<code>BinOp(\"-\", Num(0.0), BinOp(\"+\", Num(5.0), Num(2.0)))</code>",
         "<code>BinOp(\"+\", BinOp(\"-\", Num(0.0), Num(5.0)), Num(2.0))</code>",
@@ -301,14 +301,14 @@
       "id": "W15-E2",
       "level": "why",
       "marks": 4,
-      "stem": "<p>\"Precedence is the shape of the grammar.\" Explain this sentence using the three rules of our grammar and the tree of <code>3 + 4 * 2</code>. How do parentheses override precedence? Where would you add a rule for a tighter operator such as <code>^</code>?</p>",
+      "stem": "<p>\"Precedence is the shape of the grammar.\" Explain this sentence using the three rules of our grammar and the tree of <code>3 + 4 * 2</code>. How do parentheses override precedence? Where would you add a rule for a tighter operator such as <code>^</code>?</p><pre><code>expr   := term (('+' | '-') term)*\nterm   := factor (('*' | '/') factor)*\nfactor := NUMBER | '(' expr ')' | '-' factor</code></pre>",
       "answer": "<ul><li><code>expr := term (('+' | '-') term)*</code> — an expression is a sum of terms; <code>term := factor (('*' | '/') factor)*</code> — a term is a product of factors.</li><li>To parse <code>3 + 4 * 2</code>, <code>expr</code> splits at <code>+</code> into the terms <code>3</code> and <code>4 * 2</code>; the <code>*</code> is consumed <strong>inside</strong> the second term. In the tree, <code>*</code> is below <code>+</code>: <code>+</code> over <code>3</code> and <code>*</code>(4, 2). Deeper nodes are evaluated first, so <code>*</code> \"wins\" — value 11.</li><li>The lower the rule an operator lives in, the tighter it binds: precedence is <strong>which rule</strong> handles the operator, not a number.</li><li>Parentheses: <code>factor := '(' expr ')'</code> makes a whole parenthesised expression a <strong>factor</strong>, the tightest level, so <code>(3 + 4) * 2</code> puts <code>+</code> below <code>*</code>.</li><li>A tighter operator such as <code>^</code> gets a <strong>new rule between <code>term</code> and <code>factor</code></strong>, so that <code>term</code> is built from it and it is built from factors (W15-C5).</li></ul>"
     },
     {
       "id": "W15-E3",
       "level": "why",
       "marks": 4,
-      "stem": "<p>What is associativity? Explain why <code>expr</code> must use a <strong>loop</strong> that makes the tree so far the <strong>left</strong> child. Describe what goes wrong with a right-recursive <code>expr</code> and with a left-recursive one, with an input for each.</p>",
+      "stem": "<p>What is associativity? Explain why <code>expr</code> must use a <strong>loop</strong> that makes the tree so far the <strong>left</strong> child. Describe what goes wrong with a right-recursive <code>expr</code> and with a left-recursive one, with an input for each.</p><pre><code>expr   := term (('+' | '-') term)*\nterm   := factor (('*' | '/') factor)*\nfactor := NUMBER | '(' expr ')' | '-' factor</code></pre>",
       "answer": "<ul><li><strong>Associativity</strong> decides how operators of the <strong>same</strong> precedence group: left-associative <code>1 - 2 - 3 = (1 - 2) - 3 = -4</code>.</li><li>The loop in <code>expr</code> does <code>node = BinOp(op, node, self.term())</code>: the tree built so far becomes the <strong>left</strong> child of each new operator, so the first operation ends up deepest and is evaluated first — left associativity.</li><li><strong>Right recursion</strong> (<code>expr := term ('+' expr)?</code>) puts the recursive result — the whole rest of the line — on the right: <code>1 - 2 - 3</code> becomes <code>1 - (2 - 3) = 2</code>. No error; just a wrong answer, and only for chains of <code>-</code> or <code>/</code> (W15-B1).</li><li><strong>Left recursion</strong> (<code>expr := expr '+' term</code>) calls <code>expr</code> first, with nothing consumed: the recursion makes no progress, and <strong>every</strong> input, even <code>3</code>, ends in <code>RecursionError</code>.</li><li>The <code>( … )*</code> form with a loop gives left associativity <strong>and</strong> terminates.</li></ul>"
     },
     {

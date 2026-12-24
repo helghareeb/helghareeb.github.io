@@ -70,7 +70,7 @@
     {
       "id": "W9-M06",
       "level": "how",
-      "stem": "<p>The array after the <strong>first pass</strong> of bubble sort on A is:</p>",
+      "stem": "<p>The array after the <strong>first pass</strong> of bubble sort on A is:</p><p><code>A = [5, 2, 9, 1, 7, 3]</code></p>",
       "options": [
         "<code>[1, 2, 9, 5, 7, 3]</code>",
         "<code>[2, 5, 9, 1, 7, 3]</code>",
@@ -83,7 +83,7 @@
     {
       "id": "W9-M07",
       "level": "how",
-      "stem": "<p>The array after the <strong>first round</strong> of selection sort on A is:</p>",
+      "stem": "<p>The array after the <strong>first round</strong> of selection sort on A is:</p><p><code>A = [5, 2, 9, 1, 7, 3]</code></p>",
       "options": [
         "<code>[2, 5, 1, 7, 3, 9]</code>",
         "<code>[1, 2, 9, 5, 7, 3]</code>",
@@ -96,7 +96,7 @@
     {
       "id": "W9-M08",
       "level": "how",
-      "stem": "<p>Insertion sort on A. The array after the round that inserts <code>a[3]</code> (the value 1) is:</p>",
+      "stem": "<p>Insertion sort on A. The array after the round that inserts <code>a[3]</code> (the value 1) is:</p><p><code>A = [5, 2, 9, 1, 7, 3]</code></p>",
       "options": [
         "<code>[2, 5, 9, 1, 7, 3]</code>",
         "<code>[1, 2, 9, 5, 7, 3]</code>",
@@ -273,7 +273,7 @@
         "<span class=\"quiz-math\">O(n)</span>"
       ],
       "answer": 1,
-      "explanation": "<p><span class=\"quiz-math\">n<sup>2</sup>/2</span> copies of n values each: <span class=\"quiz-math\">Θ(n<sup>3</sup>)</span>. The reference fixes it with <code>snapshot=_live</code> in the plain sort (Lecture 09, \"The price of watching\").</p>"
+      "explanation": "<p><span class=\"quiz-math\">n<sup>2</sup>/2</span> copies of n values each: <span class=\"quiz-math\">Θ(n<sup>3</sup>)</span>. The reference fixes it with <code>snapshot=_live</code> in the plain sort (Lecture 09, \"Watching your own code\", the box \"Deeper — the price of watching\").</p>"
     },
     {
       "id": "W9-M22",

@@ -226,7 +226,7 @@
     {
       "id": "W11-M18",
       "level": "how",
-      "stem": "<p><code>delete(30)</code> on Q. Which value ends up at the root?</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
+      "stem": "<p><code>delete(30)</code> on Q. Which value ends up at the root?</p><p><code>delete</code> of a node with two children uses its <strong>in-order successor</strong>.</p><pre><code>Tree Q (parent → children):\n30 → left 15, right 45\n15 → left 8,  right 20\n45 → left 40, right 60\n20 → left 17, right 25\n60 → left 50</code></pre>",
       "options": [
         "40",
         "25",

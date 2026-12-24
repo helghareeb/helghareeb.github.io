@@ -330,7 +330,7 @@
     {
       "id": "W6-M26",
       "level": "why",
-      "stem": "<p>With the same <code>&gt;</code> bug, which of these inputs is <strong>still</strong> converted correctly?</p>",
+      "stem": "<p>A student's <code>infix_to_postfix</code> pops an operator only when the stacked one has <strong>strictly higher</strong> precedence (<code>&gt;</code> instead of <code>&gt;=</code>). With this bug, which of these inputs is <strong>still</strong> converted correctly?</p>",
       "options": [
         "<code>3 + 4 * 2</code>",
         "<code>8 - 3 - 2</code>",

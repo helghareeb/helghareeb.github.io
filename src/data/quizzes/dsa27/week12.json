@@ -31,7 +31,7 @@
     {
       "id": "W12-M03",
       "level": "how",
-      "stem": "<p>The parent of index 10 is at index:</p>",
+      "stem": "<p>The parent of index 10 is at index:</p><p>The heap is stored in an array indexed from <strong>0</strong>.</p>",
       "options": [
         "4",
         "5",
@@ -70,7 +70,7 @@
     {
       "id": "W12-M06",
       "level": "how",
-      "stem": "<p><code>Q.push(2)</code>: how many swaps does the sift-up make?</p>",
+      "stem": "<p><code>Q.push(2)</code>: how many swaps does the sift-up make?</p><p>Q is the min-heap <code>Q = [1, 5, 3, 8, 6, 4, 9, 11, 10]</code> (9 values, at indices 0 to 8).</p>",
       "options": [
         "0",
         "1",
@@ -83,7 +83,7 @@
     {
       "id": "W12-M07",
       "level": "how",
-      "stem": "<p><code>Q.pop()</code> returns 1. Which value is at the root afterwards?</p>",
+      "stem": "<p><code>Q.pop()</code> returns 1. Which value is at the root afterwards?</p><p>Q is the min-heap <code>Q = [1, 5, 3, 8, 6, 4, 9, 11, 10]</code> (9 values, at indices 0 to 8).</p>",
       "options": [
         "5",
         "3",
@@ -200,7 +200,7 @@
     {
       "id": "W12-M16",
       "level": "how",
-      "stem": "<p><code>enqueue(\"a\", 2)</code>, <code>enqueue(\"b\", 1)</code>, <code>enqueue(\"c\", 1)</code>, then three <code>dequeue()</code>s return:</p>",
+      "stem": "<p><code>enqueue(\"a\", 2)</code>, <code>enqueue(\"b\", 1)</code>, <code>enqueue(\"c\", 1)</code>, then three <code>dequeue()</code>s return:</p><p><code>enqueue(item, priority)</code>: a <strong>lower</strong> number is served first.</p>",
       "options": [
         "a, b, c",
         "b, c, a",

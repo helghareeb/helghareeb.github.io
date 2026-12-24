@@ -109,7 +109,7 @@
     {
       "id": "W13-M09",
       "level": "how",
-      "stem": "<p>A <code>ChainingHashMap()</code> receives <code>put</code> for 5, 13 and 21. Bucket 5 is:</p>",
+      "stem": "<p>A <code>ChainingHashMap()</code> receives <code>put</code> for 5, 13 and 21. Bucket 5 is:</p><p>The table starts at <strong>capacity 8</strong>, and <code>hash(k)</code> is <code>k</code> for an integer. A new key goes on the <strong>front</strong> of its chain; after the insert, if <code>size / capacity &gt; 0.75</code>, the capacity doubles.</p>",
       "options": [
         "5 <span class=\"quiz-math\">→</span> 13 <span class=\"quiz-math\">→</span> 21",
         "21 <span class=\"quiz-math\">→</span> 13 <span class=\"quiz-math\">→</span> 5",
@@ -122,7 +122,7 @@
     {
       "id": "W13-M10",
       "level": "how",
-      "stem": "<p>In the table of W13-M09, <code>get(29)</code> compares 29 with how many entries before raising <code>KeyError</code>?</p>",
+      "stem": "<p>A <code>ChainingHashMap()</code> has received <code>put</code> for 5, 13 and 21. Then <code>get(29)</code> compares 29 with how many entries before raising <code>KeyError</code>?</p><p>The table starts at <strong>capacity 8</strong>, and <code>hash(k)</code> is <code>k</code> for an integer. A new key goes on the <strong>front</strong> of its chain; after the insert, if <code>size / capacity &gt; 0.75</code>, the capacity doubles.</p>",
       "options": [
         "1",
         "0",
@@ -135,7 +135,7 @@
     {
       "id": "W13-M11",
       "level": "how",
-      "stem": "<p>A <code>ChainingHashMap()</code> receives distinct keys one at a time. The first resize happens during the put of the:</p>",
+      "stem": "<p>A <code>ChainingHashMap()</code> receives distinct keys one at a time. The first resize happens during the put of the:</p><p>The table starts at <strong>capacity 8</strong>, and <code>hash(k)</code> is <code>k</code> for an integer. A new key goes on the <strong>front</strong> of its chain; after the insert, if <code>size / capacity &gt; 0.75</code>, the capacity doubles.</p>",
       "options": [
         "6th key",
         "8th key",
@@ -161,7 +161,7 @@
     {
       "id": "W13-M13",
       "level": "how",
-      "stem": "<p>An <code>OpenAddressingHashMap()</code> receives <code>put</code> for 6, 14 and 22. Key 22 is in slot:</p>",
+      "stem": "<p>An <code>OpenAddressingHashMap()</code> receives <code>put</code> for 6, 14 and 22. Key 22 is in slot:</p><p>The table starts at <strong>capacity 8</strong>, <code>hash(k)</code> is <code>k</code> for an integer, and collisions use <strong>linear probing</strong>.</p>",
       "options": [
         "0",
         "6",
@@ -174,7 +174,7 @@
     {
       "id": "W13-M14",
       "level": "how",
-      "stem": "<p>In the table of W13-M13, <code>get(30, None)</code> makes how many probes?</p>",
+      "stem": "<p>An <code>OpenAddressingHashMap()</code> has received <code>put</code> for 6, 14 and 22. Then <code>get(30, None)</code> makes how many probes?</p><p>The table starts at <strong>capacity 8</strong>, <code>hash(k)</code> is <code>k</code> for an integer, and collisions use <strong>linear probing</strong>.</p>",
       "options": [
         "1",
         "3",

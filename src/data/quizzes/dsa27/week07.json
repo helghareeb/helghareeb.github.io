@@ -161,7 +161,7 @@
     {
       "id": "W7-M13",
       "level": "why",
-      "stem": "<p>The cost of <code>dequeue</code> on that two-stack queue is:</p>",
+      "stem": "<p>The cost of <code>dequeue</code> on a queue built from two stacks (inbox and outbox, pouring only when outbox is empty) is:</p>",
       "options": [
         "<span class=\"quiz-math\">O(n)</span> on average",
         "<span class=\"quiz-math\">O(log n)</span>",
@@ -330,7 +330,7 @@
     {
       "id": "W7-M26",
       "level": "why",
-      "stem": "<p>A student's <code>_grow</code> copies in queue order into an <code>Array(8)</code> and sets <code>head = 0</code>, but forgets to set <code>self._capacity = 8</code>. On the full ring of W7-M25, <code>enqueue(G)</code> then:</p>",
+      "stem": "<p>A student's <code>_grow</code> copies in queue order into an <code>Array(8)</code> and sets <code>head = 0</code>, but forgets to set <code>self._capacity = 8</code>. On a full ring of capacity 4 that holds C D E F (front to back), with head = 2, <code>enqueue(G)</code> then:</p>",
       "options": [
         "works, because the new block really has 8 slots",
         "writes G to slot <code>(0 + 4) % 4 = 0</code>, over the front item C",

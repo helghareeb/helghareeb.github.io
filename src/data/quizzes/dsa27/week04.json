@@ -18,7 +18,7 @@
     {
       "id": "W4-M02",
       "level": "how",
-      "stem": "<p>With doubling, what is the capacity after 5 appends?</p>",
+      "stem": "<p>With doubling, what is the capacity after 5 appends?</p><p>The dynamic array starts <strong>empty with capacity 1</strong> and doubles when an append finds it full.</p>",
       "options": [
         "5",
         "6",
@@ -31,7 +31,7 @@
     {
       "id": "W4-M03",
       "level": "how",
-      "stem": "<p>With doubling, how many resizes do 1,000 appends cause?</p>",
+      "stem": "<p>With doubling, how many resizes do 1,000 appends cause?</p><p>The dynamic array starts <strong>empty with capacity 1</strong> and doubles when an append finds it full.</p>",
       "options": [
         "9",
         "10",
@@ -122,7 +122,7 @@
     {
       "id": "W4-M10",
       "level": "how",
-      "stem": "<p>With doubling, which of these appends triggers a resize?</p>",
+      "stem": "<p>With doubling, which of these appends triggers a resize?</p><p>The dynamic array starts <strong>empty with capacity 1</strong> and doubles when an append finds it full.</p>",
       "options": [
         "the 16th",
         "the 17th",
@@ -317,7 +317,7 @@
     {
       "id": "W4-M25",
       "level": "how",
-      "stem": "<p>What does this print?</p><pre><code>a = DynamicArray()\nfor i in range(9):\n    a.append(i)\nprint(a.resize_count, a._capacity)</code></pre>",
+      "stem": "<p>What does this print?</p><pre><code>a = DynamicArray()\nfor i in range(9):\n    a.append(i)\nprint(a.resize_count, a._capacity)</code></pre><p>The dynamic array starts <strong>empty with capacity 1</strong> and doubles when an append finds it full.</p>",
       "options": [
         "<code>3 8</code>",
         "<code>9 16</code>",
@@ -447,7 +447,7 @@
     {
       "id": "W4-M35",
       "level": "why",
-      "stem": "<p>What does <code>DynamicArray([1, 2], growth=1)</code> do?</p>",
+      "stem": "<p>What does <code>DynamicArray([1, 2], growth=1)</code> do?</p><p>The dynamic array starts <strong>empty with capacity 1</strong>.</p>",
       "options": [
         "It works; the capacity grows by one slot at each resize",
         "It loops for ever",

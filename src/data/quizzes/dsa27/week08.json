@@ -31,7 +31,7 @@
     {
       "id": "W8-M03",
       "level": "how",
-      "stem": "<p>…and on 1,000,000 elements:</p>",
+      "stem": "<p>The largest number of comparisons binary search makes on a sorted list of 1,000,000 elements is:</p>",
       "options": [
         "1,000",
         "20",
@@ -57,7 +57,7 @@
     {
       "id": "W8-M05",
       "level": "how",
-      "stem": "<p><code>binary_search(V, 20)</code>: the index of the <strong>first</strong> element compared is:</p>",
+      "stem": "<p><code>binary_search(V, 20)</code>: the index of the <strong>first</strong> element compared is:</p><p><code>V = [3, 6, 8, 12, 15, 19, 21, 24, 27, 31, 34, 38, 41, 45, 48, 52]</code> (16 values, at indices 0 to 15)</p><p>The range <code>values[lo..hi]</code> is inclusive, and <code>mid = (lo + hi) // 2</code>.</p>",
       "options": [
         "7",
         "8",
@@ -70,7 +70,7 @@
     {
       "id": "W8-M06",
       "level": "how",
-      "stem": "<p>…and the index of the <strong>second</strong>:</p>",
+      "stem": "<p><code>binary_search(V, 20)</code>: the index of the <strong>second</strong> element compared is:</p><p><code>V = [3, 6, 8, 12, 15, 19, 21, 24, 27, 31, 34, 38, 41, 45, 48, 52]</code> (16 values, at indices 0 to 15)</p><p>The range <code>values[lo..hi]</code> is inclusive, and <code>mid = (lo + hi) // 2</code>.</p>",
       "options": [
         "11",
         "5",

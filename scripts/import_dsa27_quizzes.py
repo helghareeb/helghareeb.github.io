@@ -87,6 +87,86 @@ SHARED_FIGURES = {
     "W14-M20": GRAPH_P,
 }
 
+# Conventions from the same preambles, in the question bank's own Markdown, added to the
+# questions whose answer depends on them.
+CAPACITY_1 = "The dynamic array starts **empty with capacity 1** and doubles when an append finds it full."
+LIST_V = """`V = [3, 6, 8, 12, 15, 19, 21, 24, 27, 31, 34, 38, 41, 45, 48, 52]` (16 values, at indices 0 to 15)
+
+The range `values[lo..hi]` is inclusive, and `mid = (lo + hi) // 2`."""
+LIST_A = "`A = [5, 2, 9, 1, 7, 3]`"
+HEAP_Q = "Q is the min-heap `Q = [1, 5, 3, 8, 6, 4, 9, 11, 10]` (9 values, at indices 0 to 8)."
+CHAINING = """The table starts at **capacity 8**, and `hash(k)` is `k` for an integer. A new key goes on the
+**front** of its chain; after the insert, if `size / capacity > 0.75`, the capacity doubles."""
+PROBING = "The table starts at **capacity 8**, `hash(k)` is `k` for an integer, and collisions use **linear probing**."
+GRAMMAR = """```text
+expr   := term (('+' | '-') term)*
+term   := factor (('*' | '/') factor)*
+factor := NUMBER | '(' expr ')' | '-' factor
+```"""
+SHARED_NOTES = {
+    **dict.fromkeys(["W4-M02", "W4-M03", "W4-M10", "W4-M25"], CAPACITY_1),
+    "W4-M35": "The dynamic array starts **empty with capacity 1**.",
+    **dict.fromkeys(["W8-M05", "W8-M06"], LIST_V),
+    **dict.fromkeys(["W9-M06", "W9-M07", "W9-M08"], LIST_A),
+    "W10-M09": "`_partition(a, lo, hi)` is Lomuto's partition of `a[lo..hi]` (inclusive) around the pivot `a[hi]`.",
+    "W10-M16": "Build a **max-heap**, sifting down from the last parent back to the root.",
+    "W11-M18": "`delete` of a node with two children uses its **in-order successor**.",
+    "W12-M03": "The heap is stored in an array indexed from **0**.",
+    **dict.fromkeys(["W12-M06", "W12-M07"], HEAP_Q),
+    "W12-M16": "`enqueue(item, priority)`: a **lower** number is served first.",
+    **dict.fromkeys(["W13-M09", "W13-M10", "W13-M11"], CHAINING),
+    **dict.fromkeys(["W13-M13", "W13-M14"], PROBING),
+    **dict.fromkeys(["W15-M05", "W15-M13", "W15-E2", "W15-E3"], GRAMMAR),
+    "W15-M14": GRAMMAR + "\n\nUnary minus `-x` is parsed as `BinOp(\"-\", Num(0.0), x)`.",
+}
+
+# Questions that lean on the one before them, reworded to stand alone: the quiz can shuffle them
+# and the exam simulator draws them singly. Each pair is (wording in the bank, wording here).
+STANDALONE = {
+    "W6-M26": (
+        "With the same `>` bug,",
+        "A student's `infix_to_postfix` pops an operator only when the stacked one has **strictly higher** "
+        "precedence (`>` instead of `>=`). With this bug,",
+    ),
+    "W7-M13": (
+        "that two-stack queue",
+        "a queue built from two stacks (inbox and outbox, pouring only when outbox is empty)",
+    ),
+    "W7-M26": (
+        "On the full ring of W7-M25,",
+        "On a full ring of capacity 4 that holds C D E F (front to back), with head = 2,",
+    ),
+    "W8-M03": (
+        "…and on 1,000,000 elements:",
+        "The largest number of comparisons binary search makes on a sorted list of 1,000,000 elements is:",
+    ),
+    "W8-M06": ("…and the index of the **second**:", "`binary_search(V, 20)`: the index of the **second** element compared is:"),
+    "W13-M10": ("In the table of W13-M09,", "A `ChainingHashMap()` has received `put` for 5, 13 and 21. Then"),
+    "W13-M14": ("In the table of W13-M13,", "An `OpenAddressingHashMap()` has received `put` for 6, 14 and 22. Then"),
+}
+
+
+def stand_alone(item: dict) -> set[str]:
+    """Make one rendered question readable without the preamble or its neighbours."""
+    key = item["id"]
+    changed = set()
+    if key in STANDALONE:
+        old, new = (render_inline(text) for text in STANDALONE[key])
+        if old not in item["stem"]:
+            raise ValueError(f"{key}: the wording to replace has changed in the question bank")
+        item["stem"] = item["stem"].replace(old, new)
+        changed.add(key)
+    if key in SHARED_NOTES:
+        item["stem"] += render_rich(SHARED_NOTES[key].splitlines())
+        changed.add(key)
+    if key in SHARED_FIGURES:
+        item["stem"] += f"<pre><code>{html.escape(SHARED_FIGURES[key], quote=False)}</code></pre>"
+        changed.add(key)
+    text = re.sub(r"<[^>]+>", "", item["stem"])
+    if text.startswith("…") or re.search(r"\bW\d+-[A-Z]\d+", text):
+        raise ValueError(f"{key}: the question refers to another question; add it to STANDALONE")
+    return changed
+
 
 def part_a(text: str) -> list[str]:
     start = text.index("# Part A")
@@ -315,7 +395,7 @@ def main() -> int:
     bank = Path(args.dsa27) / "docs" / "question-bank"
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     total = 0
-    figures_used: set[str] = set()
+    changed: set[str] = set()
     for questions_path in sorted(bank.glob("week[0-9][0-9]-questions.md")):
         week = int(questions_path.name[4:6])
         questions_text = questions_path.read_text(encoding="utf-8")
@@ -344,10 +424,7 @@ def main() -> int:
             essay["answer"] = answer
 
         for item in questions + essays:
-            figure = SHARED_FIGURES.get(item["id"])
-            if figure:
-                item["stem"] += f"<pre><code>{html.escape(figure, quote=False)}</code></pre>"
-                figures_used.add(item["id"])
+            changed |= stand_alone(item)
 
         out = OUT_DIR / f"week{week:02d}.json"
         out.write_text(
@@ -357,8 +434,9 @@ def main() -> int:
         total += len(questions)
         print(f"week {week:02d}: {len(questions)} questions, {len(essays)} essays -> {out.relative_to(ROOT)}")
 
-    if figures_used != set(SHARED_FIGURES):
-        raise ValueError(f"figures for unknown questions: {sorted(set(SHARED_FIGURES) - figures_used)}")
+    unknown = (set(SHARED_FIGURES) | set(SHARED_NOTES) | set(STANDALONE)) - changed
+    if unknown:
+        raise ValueError(f"additions for unknown questions: {sorted(unknown)}")
     print(f"{total} questions")
     return 0
 
