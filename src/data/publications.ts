@@ -17,6 +17,24 @@ export const scholarMetrics = { citations: '1,314', hIndex: 14, i10Index: 23, as
 export const publications: Publication[] = [
   {
     "type": "journal",
+    "title": "Do counterfactual explanations of network intrusion detectors respect flow-feature consistency? A constraint-based audit",
+    "authors": "H. M. Hammood, S. M. Elkholy, H. A. El-Ghareeb",
+    "venue": "International Journal of Intelligent Engineering and Systems, vol. 20, no. 1, pp. 1799–1827",
+    "year": "2027",
+    "doi": "10.22266/ijies2027.0131.79",
+    "highlight": true
+  },
+  {
+    "type": "journal",
+    "title": "Pretraining pipelines and explanations of event-stream churn models",
+    "authors": "A. M. Allawy, I. M. El-Hasnony, H. A. El-Ghareeb",
+    "venue": "IEEE Access, early access",
+    "year": "2026",
+    "doi": "10.1109/ACCESS.2026.3766970",
+    "highlight": true
+  },
+  {
+    "type": "journal",
     "title": "No representation consistently beats the simple baseline: a pre-registered audit of uncertainty representations and threshold tuning for edge data-quality governance",
     "authors": "H. A. El-Ghareeb, M. Abouhawwash",
     "venue": "IEEE Access, vol. 14, pp. 156818–156845",
