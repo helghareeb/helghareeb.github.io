@@ -8267,5 +8267,20 @@
       "source": "Sahih al-Bukhari, Call to Prayers, hadith 744, Sultanate edition 1/149.",
       "text": "Abu Hurayrah reported that the Messenger of Allah ﷺ would pause between the opening takbir and the recitation. The narrator said, “I think he said: for a short while.” I asked, “May my father and mother be your ransom, Messenger of Allah. What do you say during your pause between the takbir and the recitation?” He said, “I say: O Allah, put distance between me and my sins as You have put distance between the east and the west. O Allah, cleanse me of sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow, and hail.”"
     }
+  },
+  "745": {
+    "status": "review",
+    "source": "ابن حجر، فتح الباري ٢/٢٦٩، https://hadith.dev/service-content/346059، وابن رجب، فتح الباري ٤/٣٨٨، https://hadith.dev/service-content/391271، والعيني، عمدة القاري ٥/٢٩٧، https://hadith.dev/service-content/393064",
+    "sharh": "وصفت أسماء بنت أبي بكر رضي الله عنهما صلاة الكسوف، فذكرت تكرار القيام والركوع قبل السجود في كل ركعة. ثم ذكرت ما أخبر به النبي ﷺ بعد الصلاة من دنوّ الجنة والنار، وفيه خبر المرأة التي حبست الهرة حتى ماتت جوعًا.",
+    "fawaid": [
+      "أثبتت السلطانية كلمة «باب» بلا عنوان قبل الإسناد. وذكر ابن حجر ثبوتها بلا ترجمة في رواية الأصيلي وكريمة، وسقوطها من روايات أخرى. فتح الباري ٢/٢٦٩.",
+      "عيّن ابن حجر نافع بن عمر قائل «حسبت أنه قال تخدشها»، ناقلًا بيان ذلك عن الإسماعيلي. ويصرّح المتن في آخره بنسبة التردّد في «خشيش أو خشاش» إلى نافع. فتح الباري ٢/٢٦٩.",
+      "أُثبت لفظ «الأرض» على وفق متن الجامع والنص الرقمي ونقل ابن حجر، مع حفظ ملاحظة المقابلة عن موضع اللفظ في شاهد السلطانية ١/١٥٠."
+    ],
+    "projectTranslation": {
+      "status": "review",
+      "source": "Sahih al-Bukhari, Call to Prayers, hadith 745, Sultanate edition 1/149–150.",
+      "text": "Asma bint Abi Bakr reported that the Prophet ﷺ prayed the eclipse prayer. He stood for a long time, then bowed for a long time. He stood again for a long time, then bowed again for a long time. He rose, then prostrated for a long time. He rose, then prostrated again for a long time. Then he stood for a long time, bowed for a long time, rose and stood for a long time, then bowed for a long time. He rose and prostrated for a long time, then rose and prostrated again for a long time. After finishing the prayer, he said, “Paradise came so close to me that, had I ventured to reach for it, I would have brought you some of its fruit. The Fire came close to me until I said, ‘My Lord, am I with them?’ There was a woman, and I think he said a cat was scratching her. I asked, ‘What happened to this woman?’ They said, ‘She kept it confined until it died of hunger. She neither fed it nor let it go to eat.’” Nafi said, “I think he said: from the small creatures of the earth,” using one of two forms of the word."
+    }
   }
 }

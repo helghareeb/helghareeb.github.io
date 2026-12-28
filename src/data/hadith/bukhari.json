@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 744,
+      "last": 745,
       "hadith": [
         {
           "n": 603,
@@ -31851,6 +31851,56 @@
           "en": {
             "narrator": "Abu Huraira",
             "text": "Allah's Messenger (ﷺ) used to keep silent between the Takbir and the recitation of Qur'an and that interval of silence used to be a short one. I said to the Prophet (ﷺ) \"May my parents be sacrificed for you! What do you say in the pause between Takbir and recitation?\" The Prophet (ﷺ) said, \"I say, 'Allahumma, baa`id baini wa baina khatayaya kama baa`adta baina l-mashriqi wa l-maghrib. Allahumma, naqqini min khatayaya kama yunaqqa th-thawbu l-abyadu mina d-danas. Allahumma, ighsil khatayaya bi l-maa'i wa th-thalji wa l-barad (O Allah! Set me apart from my sins (faults) as the East and West are set apart from each other and clean me from sins as a white garment is cleaned of dirt (after thorough washing). O Allah! Wash off my sins with water, snow and hail",
+            "source": "Sunnah.com"
+          },
+          "audio": {
+            "reader": {
+              "ar": "د. يوسف بن نوح أحمد",
+              "en": "Dr. Yusuf bin Nuh Ahmad"
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 745,
+          "bab": {
+            "ar": "باب",
+            "en": "Chapter"
+          },
+          "isnad": "حَدَّثَنَا ابْنُ أَبِي مَرْيَمَ قَالَ: أَخْبَرَنَا نَافِعُ بْنُ عُمَرَ قَالَ: حَدَّثَنِي ابْنُ أَبِي مُلَيْكَةَ ، عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ رَضِيَ اللهُ عَنْهُمَا:",
+          "matn": "أَنَّ النَّبِيَّ ﷺ صَلَّى صَلَاةَ الْكُسُوفِ ، فَقَامَ فَأَطَالَ الْقِيَامَ ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ ، ثُمَّ قَامَ فَأَطَالَ الْقِيَامَ ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ ، ثُمَّ رَفَعَ ، ثُمَّ سَجَدَ فَأَطَالَ السُّجُودَ ، ثُمَّ رَفَعَ ، ثُمَّ سَجَدَ فَأَطَالَ السُّجُودَ ، ثُمَّ قَامَ فَأَطَالَ الْقِيَامَ ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ ، ثُمَّ رَفَعَ فَأَطَالَ الْقِيَامَ ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ ، ثُمَّ رَفَعَ فَسَجَدَ فَأَطَالَ السُّجُودَ ، ثُمَّ رَفَعَ ، ثُمَّ سَجَدَ فَأَطَالَ السُّجُودَ ، ثُمَّ انْصَرَفَ فَقَالَ: قَدْ دَنَتْ مِنِّي الْجَنَّةُ حَتَّى لَوِ اجْتَرَأْتُ عَلَيْهَا لَجِئْتُكُمْ بِقِطَافٍ مِنْ قِطَافِهَا ، وَدَنَتْ مِنِّي النَّارُ حَتَّى قُلْتُ: أَيْ رَبِّ ، وَأَنَا مَعَهُمْ؟ فَإِذَا امْرَأَةٌ حَسِبْتُ أَنَّهُ قَالَ تَخْدِشُهَا هِرَّةٌ ، قُلْتُ: مَا شَأْنُ هَذِهِ؟ قَالُوا: حَبَسَتْهَا حَتَّى مَاتَتْ جُوعًا ، لَا أَطْعَمَتْهَا ، وَلَا أَرْسَلَتْهَا تَأْكُلُ قَالَ نَافِعٌ: حَسِبْتُ أَنَّهُ قَالَ مِنْ خَشِيشِ أَوْ خِشَاشِ الْأَرْضِ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [
+            {
+              "word": "بِقِطَافٍ",
+              "meaning": "بما يُقطف من ثمرها.",
+              "source": "ابن حجر، فتح الباري ٢/٢٦٩، https://hadith.dev/service-content/346059"
+            },
+            {
+              "word": "هِرَّةٌ",
+              "meaning": "قِطّة.",
+              "source": "ابن حجر، فتح الباري ٢/٢٦٩، https://hadith.dev/service-content/346059"
+            },
+            {
+              "word": "خِشَاشِ الْأَرْضِ",
+              "meaning": "حشرات الأرض، وقد تردّد الراوي بين خشيش وخشاش.",
+              "source": "ابن حجر، فتح الباري ٢/٢٦٩، https://hadith.dev/service-content/346059"
+            }
+          ],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث ٧٤٥، السلطانية ١/١٤٩–١٥٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 745, Sultanate edition 1/149–150"
+          },
+          "en": {
+            "narrator": "Asma' bint Abi Bakr",
+            "text": "The Prophet (ﷺ) once offered the eclipse prayer. He stood for a long time and then did a prolonged bowing. He stood up straight again and kept on standing for a long time, then bowed a long bowing and then stood up straight and then prostrated a prolonged prostration and then lifted his head and prostrated a prolonged prostration. And then he stood up for a long time and then did a prolonged bowing and then stood up straight again and kept on standing for a long time. Then he bowed a long bowing and then stood up straight and then prostrated a prolonged prostration and then lifted his head and went for a prolonged prostration. On completion of the prayer, he said, \"Paradise became so near to me that if I had dared, I would have plucked one of its bunches for you and Hell became so near to me that I said, 'O my Lord will I be among those people?' Then suddenly I saw a woman and a cat was lacerating her with its claws. On inquiring, it was said that the woman had imprisoned the cat till it died of starvation and she neither fed it nor freed it so that it could feed itself",
             "source": "Sunnah.com"
           },
           "audio": {
