@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 750,
+      "last": 751,
       "hadith": [
         {
           "n": 603,
@@ -32071,6 +32071,40 @@
           "en": {
             "narrator": "",
             "text": "ʿAli ibn ʿAbd Allah narrated to us: Yahya ibn Saʿid informed us: Ibn Abi ʿArubah narrated to us: Qatadah narrated to us that Anas ibn Malik told them: The Prophet ﷺ said, ‘What is the matter with people who raise their eyes toward the sky during their prayers?’ He spoke more sternly about it until he said, ‘They must stop doing that, or their sight will surely be snatched away.’",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 751,
+          "bab": {
+            "ar": "باب الالتفات في الصلاة",
+            "en": "Looking aside during prayer"
+          },
+          "isnad": "حَدَّثَنَا مُسَدَّدٌ قَالَ: حَدَّثَنَا أَبُو الْأَحْوَصِ قَالَ: حَدَّثَنَا أَشْعَثُ بْنُ سُلَيْمٍ، عَنْ أَبِيهِ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ قَالَتْ",
+          "matn": "سَأَلْتُ رَسُولَ اللهِ ﷺ عَنِ الِالْتِفَاتِ فِي الصَّلَاةِ فَقَالَ: هُوَ اخْتِلَاسٌ، يَخْتَلِسُهُ الشَّيْطَانُ مِنْ صَلَاةِ الْعَبْدِ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٥١، السلطانية ١/١٥٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 751, Sultanate edition 1/150"
+          },
+          "en": {
+            "narrator": "",
+            "text": "Musaddad narrated to us: Abu al-Ahwas narrated to us: Ashʿath ibn Sulaym narrated to us, from his father, from Masruq, from ʿAʾishah, who said: I asked Allah’s Messenger ﷺ about looking aside during prayer. He said, ‘It is a theft by which Satan steals a portion of the servant’s prayer.’",
             "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
           },
           "audio": {
