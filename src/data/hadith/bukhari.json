@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 756,
+      "last": 757,
       "hadith": [
         {
           "n": 603,
@@ -32276,6 +32276,40 @@
             "narrator": "",
             "text": "ʿAli ibn ʿAbd Allah narrated to us: Sufyan narrated to us: al-Zuhri narrated to us, from Mahmud ibn al-Rabiʿ, from ʿUbadah ibn al-Samit, that Allah’s Messenger ﷺ said, ‘There is no prayer for one who does not recite the Opening of the Book.’",
             "source": "Project translation from the Arabic text, Sultanate edition 1/151–152 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 757,
+          "bab": {
+            "ar": "باب وجوب القراءة للإمام والمأموم في الصلوات كلها في الحضر والسفر وما يجهر فيها وما يخافت",
+            "en": "Recitation is required of the imam and those following him in all prayers, at home and when travelling, whether recitation is aloud or quiet"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ قَالَ: حَدَّثَنَا يَحْيَى، عَنْ عُبَيْدِ اللهِ قَالَ: حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ",
+          "matn": "أَنَّ رَسُولَ اللهِ ﷺ دَخَلَ الْمَسْجِدَ، فَدَخَلَ رَجُلٌ فَصَلَّى، فَسَلَّمَ عَلَى النَّبِيِّ ﷺ، فَرَدَّ وَقَالَ: ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ. فَرَجَعَ يُصَلِّي كَمَا صَلَّى، ثُمَّ جَاءَ فَسَلَّمَ عَلَى النَّبِيِّ ﷺ، فَقَالَ: ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ. ثَلَاثًا، فَقَالَ: وَالَّذِي بَعَثَكَ بِالْحَقِّ، مَا أُحْسِنُ غَيْرَهُ فَعَلِّمْنِي، فَقَالَ: إِذَا قُمْتَ إِلَى الصَّلَاةِ، فَكَبِّرْ ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ جَالِسًا، وَافْعَلْ ذَلِكَ فِي صَلَاتِكَ كُلِّهَا",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٥٧، السلطانية ١/١٥٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 757, Sultanate edition 1/152"
+          },
+          "en": {
+            "narrator": "",
+            "text": "Muhammad ibn Bashshar narrated to us: Yahya narrated to us, from ʿUbayd Allah, who said: Saʿid ibn Abi Saʿid narrated to me, from his father, from Abu Hurayrah, that the Messenger of Allah ﷺ entered the mosque. A man came in, prayed, and greeted the Prophet ﷺ. He returned the greeting and said, ‘Go back and pray, for you have not prayed.’ The man went back and prayed as he had before, then came and greeted the Prophet ﷺ, who said, ‘Go back and pray, for you have not prayed.’ This happened three times. The man said, ‘By Him who sent you with the truth, I know no other way to pray, so teach me.’ He said, ‘When you stand for prayer, say the takbir. Then recite what you can of the Qur’an. Then bow until you are still in bowing. Then rise until you are standing upright. Then prostrate until you are still in prostration. Then rise until you are still sitting. Do that throughout your prayer.’",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/152 and the Yunini witness."
           },
           "audio": {
             "reader": {
