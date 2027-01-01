@@ -135,7 +135,7 @@ const mail = `mailto:helghareeb@gmail.com?subject=${encodeURIComponent(`${book.a
   )}
 
   <details class="hadith-card__en" open={lang === 'en'}>
-    <summary>{t.english}</summary>
+    <summary>{t.english}{!h.projectTranslation && h.sourceEnglishStatus === 'review' && <span class="hadith-card__review">{t.review}</span>}</summary>
     {h.projectTranslation && (
       <section class="hadith-card__slot" data-project-translation>
         <h4>{t.projectTranslation}<span class="hadith-card__review">{t.review}</span></h4>

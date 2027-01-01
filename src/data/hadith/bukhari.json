@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 746,
+      "last": 747,
       "hadith": [
         {
           "n": 603,
@@ -31936,6 +31936,40 @@
             "narrator": "",
             "text": "Narrated Abu Ma`mar: We asked Khabbab whether Allah's Messenger (ﷺ) used to recite (the Qur'an) in the Zuhr and the `Asr prayers. He replied in the affirmative. We said, \"How did you come to know about it?\" He said, \"By the movement of his beard.\"",
             "source": "Sunnah.com: https://sunnah.com/bukhari:746"
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 747,
+          "bab": {
+            "ar": "باب رفع البصر إلى الإمام في الصلاة",
+            "en": "Raising one's gaze toward the imam during prayer"
+          },
+          "isnad": "حدَّثنا حَجَّاجٌ حدَّثنا شُعْبَةُ قالَ أَنْبَأَنا أبو إِسْحاقَ قالَ سَمِعْتُ عَبْدَ اللَّهِ بنَ يَزِيدَ يَخْطُبُ قالَ حَدَّثَنا البَرَاءُ وَكانَ غَيْرَ كَذُوبٍ",
+          "matn": "أَنَّهُمْ كانُوا إذا صَلَّوْا مَعَ النَّبِيِّ ﷺ فَرَفَعَ رَأسَهُ مِنَ الرُّكُوعِ قامُوا قِيامًا حَتَّى يَرَوْنَهُ قَدْ سَجَدَ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٤٧، السلطانية ١/١٥٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 747, Sultanate edition 1/150"
+          },
+          "en": {
+            "narrator": "",
+            "text": "Hajjaj narrated to us: Shuʿbah narrated to us, saying: Abu Ishaq informed us: I heard ʿAbd Allah ibn Yazid delivering a sermon in which he said: Al-Baraʾ narrated to us — and he was no liar. When they prayed with the Prophet ﷺ and he raised his head from bowing, they remained standing until they saw that he had prostrated.",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
           },
           "audio": {
             "reader": {
