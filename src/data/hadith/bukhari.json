@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 748,
+      "last": 749,
       "hadith": [
         {
           "n": 603,
@@ -32003,6 +32003,40 @@
           "en": {
             "narrator": "",
             "text": "Ismaʿil narrated to us: Malik narrated to me, from Zayd ibn Aslam, from ʿAtaʾ ibn Yasar, from ʿAbd Allah ibn ʿAbbas (may Allah be pleased with them both), who said: The sun was eclipsed in the time of Allah’s Messenger ﷺ, and he prayed. They said, ‘Messenger of Allah, we saw you reach for something where you were standing, and then we saw you step back.’ He said, ‘I was shown Paradise and reached for a bunch of grapes from it. Had I taken it, you would have eaten from it as long as this world lasts.’",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 749,
+          "bab": {
+            "ar": "باب رفع البصر إلى الإمام في الصلاة",
+            "en": "Raising one's gaze toward the imam during prayer"
+          },
+          "isnad": "حَدَّثَنَا مُحَمَّدُ بْنُ سِنَانٍ قَالَ: حَدَّثَنَا فُلَيْحٌ قَالَ: حَدَّثَنَا هِلَالُ بْنُ عَلِيٍّ، عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ",
+          "matn": "صَلَّى لَنَا النَّبِيُّ ﷺ، ثُمَّ رَقَا الْمِنْبَرَ فَأَشَارَ بِيَدَيْهِ قِبَلَ قِبْلَةِ الْمَسْجِدِ، ثُمَّ قَالَ: لَقَدْ رَأَيْتُ الْآنَ مُنْذُ صَلَّيْتُ لَكُمُ الصَّلَاةَ، الْجَنَّةَ وَالنَّارَ مُمَثَّلَتَيْنِ فِي قِبْلَةِ هَذَا الْجِدَارِ، فَلَمْ أَرَ كَالْيَوْمِ فِي الْخَيْرِ وَالشَّرِّ. ثَلَاثًا",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٤٩، السلطانية ١/١٥٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 749, Sultanate edition 1/150"
+          },
+          "en": {
+            "narrator": "",
+            "text": "Muhammad ibn Sinan narrated to us: Fulayh narrated to us: Hilal ibn ʿAli narrated to us, from Anas ibn Malik, who said: The Prophet ﷺ led us in prayer, then mounted the pulpit and gestured with both hands in the direction of the mosque’s qiblah. Then he said, ‘Just now, since I led you in prayer, I saw Paradise and Hell portrayed before me in the direction of this wall. I have never seen anything like what I saw today in goodness and evil.’ He repeated this three times.",
             "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
           },
           "audio": {
