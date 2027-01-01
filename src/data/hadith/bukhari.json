@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 755,
+      "last": 756,
       "hadith": [
         {
           "n": 603,
@@ -32242,6 +32242,40 @@
             "narrator": "",
             "text": "Musa narrated to us: Abu ʿAwanah narrated to us: ʿAbd al-Malik ibn ʿUmayr narrated to us, from Jabir ibn Samurah, who said: The people of Kufah complained about Saʿd to ʿUmar (may Allah be pleased with him), so he removed Saʿd and appointed ʿAmmar over them. They went so far in their complaint as to say that Saʿd did not pray properly. ʿUmar sent for him and said, ‘Abu Ishaq, these people claim that you do not pray properly.’ Abu Ishaq replied, ‘By Allah, I used to lead them in prayer as Allah’s Messenger ﷺ prayed, without departing from his manner. In the night prayer I stand longer in the first two units and make the last two shorter.’ ʿUmar said, ‘That is what I expected of you, Abu Ishaq.’ He sent a man, or some men, with him to Kufah to ask its people about him. They left no mosque without asking about him. The people spoke well of him until the inquiry reached a mosque of Banu ʿAbs. A man named Usamah ibn Qatadah, known as Abu Saʿdah, stood and said, ‘Since you have asked us so earnestly, Saʿd does not go out with the military detachment, does not distribute shares equally, and does not judge fairly.’ Saʿd said, ‘By Allah, I shall pray for three things: O Allah, if this servant of Yours is lying and stood up for show and reputation, prolong his life and his poverty and expose him to trials.’ Afterward, when asked, the man would say, ‘I am an old man afflicted by trials. Saʿd’s prayer has befallen me.’ ʿAbd al-Malik said, ‘I saw him later. His eyebrows had drooped over his eyes from old age, and he would accost young women in the streets and wink at them.’",
             "source": "Project translation from the Arabic text, Sultanate edition 1/151 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 756,
+          "bab": {
+            "ar": "باب وجوب القراءة للإمام والمأموم في الصلوات كلها في الحضر والسفر وما يجهر فيها وما يخافت",
+            "en": "Recitation is required of the imam and those following him in all prayers, at home and when travelling, whether recitation is aloud or quiet"
+          },
+          "isnad": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ قَالَ: حَدَّثَنَا سُفْيَانُ قَالَ: حَدَّثَنَا الزُّهْرِيُّ، عَنْ مَحْمُودِ بْنِ الرَّبِيعِ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ : أَنَّ رَسُولَ اللهِ ﷺ قَالَ",
+          "matn": "لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٥٦، السلطانية ١/١٥١–١٥٢",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 756, Sultanate edition 1/151–152"
+          },
+          "en": {
+            "narrator": "",
+            "text": "ʿAli ibn ʿAbd Allah narrated to us: Sufyan narrated to us: al-Zuhri narrated to us, from Mahmud ibn al-Rabiʿ, from ʿUbadah ibn al-Samit, that Allah’s Messenger ﷺ said, ‘There is no prayer for one who does not recite the Opening of the Book.’",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/151–152 and the Yunini witness."
           },
           "audio": {
             "reader": {
