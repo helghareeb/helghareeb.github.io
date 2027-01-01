@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 752,
+      "last": 753,
       "hadith": [
         {
           "n": 603,
@@ -32140,6 +32140,40 @@
             "narrator": "",
             "text": "Qutaybah narrated to us: Sufyan narrated to us, from al-Zuhri, from ʿUrwah, from ʿAʾishah, who reported that the Prophet ﷺ prayed wearing a patterned khamisah cloak. He said, ‘The patterns on this distracted me. Take it to Abu Jahm and bring me a plain woollen cloak.’",
             "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 753,
+          "bab": {
+            "ar": "باب هل يلتفت لأمر ينزل به أو يرى شيئًا أو بصاقًا في القبلة",
+            "en": "Looking aside when something happens or when one sees something or spittle in the direction of prayer"
+          },
+          "isnad": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ قَالَ: حَدَّثَنَا لَيْثٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ",
+          "matn": "«أَنَّهُ رَأَى النَّبِيُّ ﷺ نُخَامَةً فِي قِبْلَةِ الْمَسْجِدِ وَهُوَ يُصَلِّي بَيْنَ يَدَيِ النَّاسِ فَحَتَّهَا، ثُمَّ قَالَ حِينَ انْصَرَفَ: إِنَّ أَحَدَكُمْ إِذَا كَانَ فِي الصَّلَاةِ فَإِنَّ اللهَ قِبَلَ وَجْهِهِ، فَلَا يَتَنَخَّمَنَّ أَحَدٌ قِبَلَ وَجْهِهِ فِي الصَّلَاةِ.» رَوَاهُ مُوسَى بْنُ عُقْبَةَ وَابْنُ أَبِي رَوَّادٍ عَنْ نَافِعٍ.",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٥٣، السلطانية ١/١٥١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 753, Sultanate edition 1/151"
+          },
+          "en": {
+            "narrator": "",
+            "text": "Qutaybah ibn Saʿid narrated to us: Layth narrated to us, from Nafiʿ, from Ibn ʿUmar, that the Prophet ﷺ saw phlegm on the qiblah side of the mosque while he was leading the people in prayer, and scraped it off. When he finished, he said, ‘When one of you is praying, Allah is before him, so no one should spit in front of himself during prayer.’ Musa ibn ʿUqbah and Ibn Abi Rawwad also narrated it from Nafiʿ.",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/151 and the Yunini witness."
           },
           "audio": {
             "reader": {
