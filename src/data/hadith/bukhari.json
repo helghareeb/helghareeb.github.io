@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 753,
+      "last": 754,
       "hadith": [
         {
           "n": 603,
@@ -32173,6 +32173,40 @@
           "en": {
             "narrator": "",
             "text": "Qutaybah ibn Saʿid narrated to us: Layth narrated to us, from Nafiʿ, from Ibn ʿUmar, that the Prophet ﷺ saw phlegm on the qiblah side of the mosque while he was leading the people in prayer, and scraped it off. When he finished, he said, ‘When one of you is praying, Allah is before him, so no one should spit in front of himself during prayer.’ Musa ibn ʿUqbah and Ibn Abi Rawwad also narrated it from Nafiʿ.",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/151 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 754,
+          "bab": {
+            "ar": "باب هل يلتفت لأمر ينزل به أو يرى شيئًا أو بصاقًا في القبلة",
+            "en": "Looking aside when something happens or when one sees something or spittle in the direction of prayer"
+          },
+          "isnad": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ قَالَ: حَدَّثَنَا لَيْثُ بْنُ سَعْدٍ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ قَالَ: أَخْبَرَنِي أَنَسٌ قَالَ",
+          "matn": "بَيْنَمَا الْمُسْلِمُونَ فِي صَلَاةِ الْفَجْرِ، لَمْ يَفْجَأْهُمْ إِلَّا رَسُولُ اللهِ ﷺ كَشَفَ سِتْرَ حُجْرَةِ عَائِشَةَ، فَنَظَرَ إِلَيْهِمْ وَهُمْ صُفُوفٌ، فَتَبَسَّمَ يَضْحَكُ، وَنَكَصَ أَبُو بَكْرٍ رضي الله عنه عَلَى عَقِبَيْهِ؛ لِيَصِلَ لَهُ الصَّفَّ، فَظَنَّ أَنَّهُ يُرِيدُ الْخُرُوجَ، وَهَمَّ الْمُسْلِمُونَ أَنْ يَفْتَتِنُوا فِي صَلَاتِهِمْ، فَأَشَارَ إِلَيْهِمْ: أَتِمُّوا صَلَاتَكُمْ. فَأَرْخَى السِّتْرَ، وَتُوُفِّيَ مِنْ آخِرِ ذَلِكَ الْيَوْمِ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٥٤، السلطانية ١/١٥١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 754, Sultanate edition 1/151"
+          },
+          "en": {
+            "narrator": "",
+            "text": "Yahya ibn Bukayr narrated to us: Layth ibn Saʿd narrated to us, from ʿUqayl, from Ibn Shihab, who said: Anas informed me, saying: While the Muslims were at the dawn prayer, Allah’s Messenger ﷺ surprised them by drawing aside the curtain of ʿAʾishah’s room. He looked at them standing in rows and smiled with delight. Abu Bakr (may Allah be pleased with him) stepped back to make room for him in the row, thinking he intended to come out. The Muslims nearly lost their composure in prayer, but he motioned to them, ‘Complete your prayer.’ He let the curtain fall and died later that day.",
             "source": "Project translation from the Arabic text, Sultanate edition 1/151 and the Yunini witness."
           },
           "audio": {
