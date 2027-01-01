@@ -27,6 +27,8 @@ export type Hadith = {
   sharh: { ar: string; source?: string } | null;
   fawaid: { ar: string }[];
   notesStatus?: 'review' | 'approved';
+  hadithTextStatus?: 'review' | 'approved';
+  sourceEnglishStatus?: 'review' | 'approved';
   projectTranslation?: ProjectTranslation;
   quran?: QuranQuote[];
   chapterQuran?: QuranCitation | QuranCitation[];
@@ -35,7 +37,7 @@ export type Hadith = {
 export type Kitab = { slug: string; ar: string; en: string; first: number; last: number; hadith: Hadith[] };
 export type Book = { book: { id: string; ar: string; en: string }; kutub: Kitab[] };
 
-type Notes = Record<string, { status: 'review' | 'approved'; sharh?: string; source?: string; fawaid?: string[]; quran?: QuranQuote[]; chapterQuran?: QuranCitation | QuranCitation[]; glossQuran?: QuranCitation; projectTranslation?: ProjectTranslation } | string>;
+type Notes = Record<string, { status: 'review' | 'approved'; hadithTextStatus?: 'review' | 'approved'; sourceEnglishStatus?: 'review' | 'approved'; sharh?: string; source?: string; fawaid?: string[]; quran?: QuranQuote[]; chapterQuran?: QuranCitation | QuranCitation[]; glossQuran?: QuranCitation; projectTranslation?: ProjectTranslation } | string>;
 
 /** Merge the hand-written commentary and benefits (src/data/hadith/notes/<book>.json) into the records. */
 function withNotes(book: Book, notes: Notes): Book {
@@ -46,6 +48,8 @@ function withNotes(book: Book, notes: Notes): Book {
       if (n.sharh) h.sharh = { ar: n.sharh, ...(n.source ? { source: n.source } : {}) };
       if (n.fawaid) h.fawaid = n.fawaid.map((ar) => ({ ar }));
       h.notesStatus = n.status;
+      if (n.hadithTextStatus) h.hadithTextStatus = n.hadithTextStatus;
+      if (n.sourceEnglishStatus) h.sourceEnglishStatus = n.sourceEnglishStatus;
       if (n.quran) h.quran = n.quran;
       if (n.chapterQuran) h.chapterQuran = n.chapterQuran;
       if (n.glossQuran) h.glossQuran = n.glossQuran;

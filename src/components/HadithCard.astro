@@ -82,6 +82,7 @@ const mail = `mailto:helghareeb@gmail.com?subject=${encodeURIComponent(`${book.a
   )}
 
   <div class="hadith-card__text" dir="rtl" lang="ar">
+    {h.hadithTextStatus === 'review' && <p class="content-card__meta"><span class="hadith-card__review">{t.review}</span></p>}
     {h.isnad && (
       <p class="hadith-card__isnad">
         <HadithText text={h.isnad} gharib={h.gharib} quran={h.quran} />
@@ -142,7 +143,7 @@ const mail = `mailto:helghareeb@gmail.com?subject=${encodeURIComponent(`${book.a
         <p class="content-card__meta" dir="ltr" lang="en">{h.projectTranslation.source}</p>
       </section>
     )}
-    {h.projectTranslation && <h4>{t.sourceTranslation}</h4>}
+    {h.projectTranslation && <h4>{t.sourceTranslation}{h.sourceEnglishStatus === 'review' && <span class="hadith-card__review">{t.review}</span>}</h4>}
     <p dir="ltr" lang="en">{h.en.narrator && <strong>Narrated {h.en.narrator}: </strong>}{h.en.text}</p>
     <p class="content-card__meta" dir="ltr">{h.en.source}</p>
   </details>
