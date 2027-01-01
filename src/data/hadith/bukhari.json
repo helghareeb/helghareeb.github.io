@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 751,
+      "last": 752,
       "hadith": [
         {
           "n": 603,
@@ -32105,6 +32105,40 @@
           "en": {
             "narrator": "",
             "text": "Musaddad narrated to us: Abu al-Ahwas narrated to us: Ashʿath ibn Sulaym narrated to us, from his father, from Masruq, from ʿAʾishah, who said: I asked Allah’s Messenger ﷺ about looking aside during prayer. He said, ‘It is a theft by which Satan steals a portion of the servant’s prayer.’",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 752,
+          "bab": {
+            "ar": "باب الالتفات في الصلاة",
+            "en": "Looking aside during prayer"
+          },
+          "isnad": "حَدَّثَنَا قُتَيْبَةُ قَالَ: حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ",
+          "matn": "أَنَّ النَّبِيَّ ﷺ صَلَّى فِي خَمِيصَةٍ لَهَا أَعْلَامٌ فَقَالَ: شَغَلَتْنِي أَعْلَامُ هَذِهِ، اذْهَبُوا بِهَا إِلَى أَبِي جَهْمٍ، وَأْتُونِي بِأَنْبِجَانِيَّةٍ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٥٢، السلطانية ١/١٥٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 752, Sultanate edition 1/150"
+          },
+          "en": {
+            "narrator": "",
+            "text": "Qutaybah narrated to us: Sufyan narrated to us, from al-Zuhri, from ʿUrwah, from ʿAʾishah, who reported that the Prophet ﷺ prayed wearing a patterned khamisah cloak. He said, ‘The patterns on this distracted me. Take it to Abu Jahm and bring me a plain woollen cloak.’",
             "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
           },
           "audio": {
