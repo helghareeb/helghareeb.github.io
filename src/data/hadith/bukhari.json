@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 749,
+      "last": 750,
       "hadith": [
         {
           "n": 603,
@@ -32037,6 +32037,40 @@
           "en": {
             "narrator": "",
             "text": "Muhammad ibn Sinan narrated to us: Fulayh narrated to us: Hilal ibn ʿAli narrated to us, from Anas ibn Malik, who said: The Prophet ﷺ led us in prayer, then mounted the pulpit and gestured with both hands in the direction of the mosque’s qiblah. Then he said, ‘Just now, since I led you in prayer, I saw Paradise and Hell portrayed before me in the direction of this wall. I have never seen anything like what I saw today in goodness and evil.’ He repeated this three times.",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 750,
+          "bab": {
+            "ar": "باب رفع البصر إلى السماء في الصلاة",
+            "en": "Raising one’s gaze toward the sky during prayer"
+          },
+          "isnad": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ قَالَ: أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ قَالَ: حَدَّثَنَا ابْنُ أَبِي عَرُوبَةَ قَالَ: حَدَّثَنَا قَتَادَةُ: أَنَّ أَنَسَ بْنَ مَالِكٍ حَدَّثَهُمْ قَالَ: قَالَ النَّبِيُّ ﷺ",
+          "matn": "مَا بَالُ أَقْوَامٍ يَرْفَعُونَ أَبْصَارَهُمْ إِلَى السَّمَاءِ فِي صَلَاتِهِمْ؟ فَاشْتَدَّ قَوْلُهُ فِي ذَلِكَ، حَتَّى قَالَ: لَيَنْتَهُنَّ عَنْ ذَلِكَ، أَوْ لَتُخْطَفَنَّ أَبْصَارُهُمْ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٥٠، السلطانية ١/١٥٠",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 750, Sultanate edition 1/150"
+          },
+          "en": {
+            "narrator": "",
+            "text": "ʿAli ibn ʿAbd Allah narrated to us: Yahya ibn Saʿid informed us: Ibn Abi ʿArubah narrated to us: Qatadah narrated to us that Anas ibn Malik told them: The Prophet ﷺ said, ‘What is the matter with people who raise their eyes toward the sky during their prayers?’ He spoke more sternly about it until he said, ‘They must stop doing that, or their sight will surely be snatched away.’",
             "source": "Project translation from the Arabic text, Sultanate edition 1/150 and the Yunini witness."
           },
           "audio": {
