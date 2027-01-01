@@ -25829,7 +25829,7 @@
       "ar": "كتاب الأذان",
       "en": "Call to Prayers",
       "first": 603,
-      "last": 754,
+      "last": 755,
       "hadith": [
         {
           "n": 603,
@@ -32207,6 +32207,40 @@
           "en": {
             "narrator": "",
             "text": "Yahya ibn Bukayr narrated to us: Layth ibn Saʿd narrated to us, from ʿUqayl, from Ibn Shihab, who said: Anas informed me, saying: While the Muslims were at the dawn prayer, Allah’s Messenger ﷺ surprised them by drawing aside the curtain of ʿAʾishah’s room. He looked at them standing in rows and smiled with delight. Abu Bakr (may Allah be pleased with him) stepped back to make room for him in the row, thinking he intended to come out. The Muslims nearly lost their composure in prayer, but he motioned to them, ‘Complete your prayer.’ He let the curtain fall and died later that day.",
+            "source": "Project translation from the Arabic text, Sultanate edition 1/151 and the Yunini witness."
+          },
+          "audio": {
+            "reader": {
+              "ar": "",
+              "en": ""
+            },
+            "id": null,
+            "player": null
+          },
+          "video": null,
+          "sharh": null,
+          "fawaid": []
+        },
+        {
+          "n": 755,
+          "bab": {
+            "ar": "باب وجوب القراءة للإمام والمأموم في الصلوات كلها في الحضر والسفر وما يجهر فيها وما يخافت",
+            "en": "Recitation is required of the imam and those following him in all prayers, at home and when travelling, whether recitation is aloud or quiet"
+          },
+          "isnad": "حَدَّثَنَا مُوسَى قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ قَالَ: حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ عُمَيْرٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ قَالَ",
+          "matn": "شَكَا أَهْلُ الْكُوفَةِ سَعْدًا إِلَى عُمَرَ رضي الله عنه، فَعَزَلَهُ وَاسْتَعْمَلَ عَلَيْهِمْ عَمَّارًا، فَشَكَوْا حَتَّى ذَكَرُوا أَنَّهُ لَا يُحْسِنُ يُصَلِّي، فَأَرْسَلَ إِلَيْهِ فَقَالَ: يَا أَبَا إِسْحَاقَ، إِنَّ هَؤُلَاءِ يَزْعُمُونَ أَنَّكَ لَا تُحْسِنُ تُصَلِّي؟ قَالَ أَبُو إِسْحَاقَ: أَمَّا أَنَا، وَاللهِ فَإِنِّي كُنْتُ أُصَلِّي بِهِمْ صَلَاةَ رَسُولِ اللهِ ﷺ مَا أَخْرِمُ عَنْهَا، أُصَلِّي صَلَاةَ الْعِشَاءِ، فَأَرْكُدُ فِي الْأُولَيَيْنِ، وَأُخِفُّ فِي الْأُخْرَيَيْنِ. قَالَ: ذَاكَ الظَّنُّ بِكَ يَا أَبَا إِسْحَاقَ. فَأَرْسَلَ مَعَهُ رَجُلًا، أَوْ رِجَالًا، إِلَى الْكُوفَةِ فَسَأَلَ عَنْهُ أَهْلَ الْكُوفَةِ، وَلَمْ يَدَعْ مَسْجِدًا إِلَّا سَأَلَ عَنْهُ، وَيُثْنُونَ مَعْرُوفًا، حَتَّى دَخَلَ مَسْجِدًا لِبَنِي عَبْسٍ، فَقَامَ رَجُلٌ مِنْهُمْ يُقَالُ لَهُ: أُسَامَةُ بْنُ قَتَادَةَ، يُكْنَى أَبَا سَعْدَةَ قَالَ: أَمَّا إِذْ نَشَدْتَنَا فَإِنَّ سَعْدًا كَانَ لَا يَسِيرُ بِالسَّرِيَّةِ، وَلَا يَقْسِمُ بِالسَّوِيَّةِ، وَلَا يَعْدِلُ فِي الْقَضِيَّةِ، قَالَ سَعْدٌ: أَمَا وَاللهِ لَأَدْعُوَنَّ بِثَلَاثٍ: اللَّهُمَّ إِنْ كَانَ عَبْدُكَ هَذَا كَاذِبًا، قَامَ رِيَاءً وَسُمْعَةً، فَأَطِلْ عُمْرَهُ، وَأَطِلْ فَقْرَهُ، وَعَرِّضْهُ بِالْفِتَنِ. وَكَانَ بَعْدُ إِذَا سُئِلَ يَقُولُ: شَيْخٌ كَبِيرٌ مَفْتُونٌ، أَصَابَتْنِي دَعْوَةُ سَعْدٍ قَالَ عَبْدُ الْمَلِكِ فَأَنَا رَأَيْتُهُ بَعْدُ قَدْ سَقَطَ حَاجِبَاهُ عَلَى عَيْنَيْهِ مِنَ الْكِبَرِ، وَإِنَّهُ لَيَتَعَرَّضُ لِلْجَوَارِي فِي الطُّرُقِ يَغْمِزُهُنَّ",
+          "grade": {
+            "ar": "",
+            "en": ""
+          },
+          "gharib": [],
+          "takhrij": {
+            "ar": "صحيح البخاري، كتاب الأذان، حديث رقم ٧٥٥، السلطانية ١/١٥١",
+            "en": "Sahih al-Bukhari, Call to Prayers, hadith 755, Sultanate edition 1/151"
+          },
+          "en": {
+            "narrator": "",
+            "text": "Musa narrated to us: Abu ʿAwanah narrated to us: ʿAbd al-Malik ibn ʿUmayr narrated to us, from Jabir ibn Samurah, who said: The people of Kufah complained about Saʿd to ʿUmar (may Allah be pleased with him), so he removed Saʿd and appointed ʿAmmar over them. They went so far in their complaint as to say that Saʿd did not pray properly. ʿUmar sent for him and said, ‘Abu Ishaq, these people claim that you do not pray properly.’ Abu Ishaq replied, ‘By Allah, I used to lead them in prayer as Allah’s Messenger ﷺ prayed, without departing from his manner. In the night prayer I stand longer in the first two units and make the last two shorter.’ ʿUmar said, ‘That is what I expected of you, Abu Ishaq.’ He sent a man, or some men, with him to Kufah to ask its people about him. They left no mosque without asking about him. The people spoke well of him until the inquiry reached a mosque of Banu ʿAbs. A man named Usamah ibn Qatadah, known as Abu Saʿdah, stood and said, ‘Since you have asked us so earnestly, Saʿd does not go out with the military detachment, does not distribute shares equally, and does not judge fairly.’ Saʿd said, ‘By Allah, I shall pray for three things: O Allah, if this servant of Yours is lying and stood up for show and reputation, prolong his life and his poverty and expose him to trials.’ Afterward, when asked, the man would say, ‘I am an old man afflicted by trials. Saʿd’s prayer has befallen me.’ ʿAbd al-Malik said, ‘I saw him later. His eyebrows had drooped over his eyes from old age, and he would accost young women in the streets and wink at them.’",
             "source": "Project translation from the Arabic text, Sultanate edition 1/151 and the Yunini witness."
           },
           "audio": {
